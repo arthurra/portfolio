@@ -7,68 +7,79 @@
     })
     return str
   }
-  export type Maybe<T> = T | null;
+  import type { TinaMarkdownContent } from 'tinacms/dist/rich-text';
+/** Internal type. DO NOT USE DIRECTLY. */
+type Exact<T extends { [key: string]: unknown }> = { [K in keyof T]: T[K] };
+/** Internal type. DO NOT USE DIRECTLY. */
+export type Incremental<T> = T | { [P in keyof T]?: P extends ' $fragmentName' | '__typename' ? T[P] : never };
+export type Maybe<T> = T | null;
 export type InputMaybe<T> = Maybe<T>;
-export type Exact<T extends { [key: string]: unknown }> = { [K in keyof T]: T[K] };
-export type MakeOptional<T, K extends keyof T> = Omit<T, K> & { [SubKey in K]?: Maybe<T[SubKey]> };
-export type MakeMaybe<T, K extends keyof T> = Omit<T, K> & { [SubKey in K]: Maybe<T[SubKey]> };
 /** All built-in and custom scalars, mapped to their actual values */
 export type Scalars = {
-  ID: string;
-  String: string;
-  Boolean: boolean;
-  Int: number;
-  Float: number;
+  ID: { input: string; output: string; }
+  String: { input: string; output: string; }
+  Boolean: { input: boolean; output: boolean; }
+  Int: { input: number; output: number; }
+  Float: { input: number; output: number; }
   /** References another document, used as a foreign key */
-  Reference: any;
-  JSON: any;
+  Reference: { input: any; output: any; }
+  JSON: { input: any; output: any; }
+  /** A rich-text document, renderable by TinaMarkdown */
+  RichText: { input: TinaMarkdownContent; output: TinaMarkdownContent; }
 };
 
 export type SystemInfo = {
   __typename?: 'SystemInfo';
-  filename: Scalars['String'];
-  title?: Maybe<Scalars['String']>;
-  basename: Scalars['String'];
-  breadcrumbs: Array<Scalars['String']>;
-  path: Scalars['String'];
-  relativePath: Scalars['String'];
-  extension: Scalars['String'];
-  template: Scalars['String'];
+  filename: Scalars['String']['output'];
+  title?: Maybe<Scalars['String']['output']>;
+  basename: Scalars['String']['output'];
+  hasReferences?: Maybe<Scalars['Boolean']['output']>;
+  breadcrumbs: Array<Scalars['String']['output']>;
+  path: Scalars['String']['output'];
+  relativePath: Scalars['String']['output'];
+  extension: Scalars['String']['output'];
+  template: Scalars['String']['output'];
   collection: Collection;
 };
 
 
 export type SystemInfoBreadcrumbsArgs = {
-  excludeExtension?: InputMaybe<Scalars['Boolean']>;
+  excludeExtension?: InputMaybe<Scalars['Boolean']['input']>;
+};
+
+export type Folder = {
+  __typename?: 'Folder';
+  name: Scalars['String']['output'];
+  path: Scalars['String']['output'];
 };
 
 export type PageInfo = {
   __typename?: 'PageInfo';
-  hasPreviousPage: Scalars['Boolean'];
-  hasNextPage: Scalars['Boolean'];
-  startCursor: Scalars['String'];
-  endCursor: Scalars['String'];
+  hasPreviousPage: Scalars['Boolean']['output'];
+  hasNextPage: Scalars['Boolean']['output'];
+  startCursor: Scalars['String']['output'];
+  endCursor: Scalars['String']['output'];
 };
 
 export type Node = {
-  id: Scalars['ID'];
+  id: Scalars['ID']['output'];
 };
 
 export type Document = {
-  id: Scalars['ID'];
+  id: Scalars['ID']['output'];
   _sys?: Maybe<SystemInfo>;
-  _values: Scalars['JSON'];
+  _values: Scalars['JSON']['output'];
 };
 
 /** A relay-compliant pagination connection */
 export type Connection = {
-  totalCount: Scalars['Float'];
+  totalCount: Scalars['Float']['output'];
   pageInfo: PageInfo;
 };
 
 export type Query = {
   __typename?: 'Query';
-  getOptimizedQuery?: Maybe<Scalars['String']>;
+  getOptimizedQuery?: Maybe<Scalars['String']['output']>;
   collection: Collection;
   collections: Array<Collection>;
   node: Node;
@@ -81,52 +92,52 @@ export type Query = {
 
 
 export type QueryGetOptimizedQueryArgs = {
-  queryString: Scalars['String'];
+  queryString: Scalars['String']['input'];
 };
 
 
 export type QueryCollectionArgs = {
-  collection?: InputMaybe<Scalars['String']>;
+  collection?: InputMaybe<Scalars['String']['input']>;
 };
 
 
 export type QueryNodeArgs = {
-  id?: InputMaybe<Scalars['String']>;
+  id?: InputMaybe<Scalars['String']['input']>;
 };
 
 
 export type QueryDocumentArgs = {
-  collection?: InputMaybe<Scalars['String']>;
-  relativePath?: InputMaybe<Scalars['String']>;
+  collection?: InputMaybe<Scalars['String']['input']>;
+  relativePath?: InputMaybe<Scalars['String']['input']>;
 };
 
 
 export type QueryServiceArgs = {
-  relativePath?: InputMaybe<Scalars['String']>;
+  relativePath?: InputMaybe<Scalars['String']['input']>;
 };
 
 
 export type QueryServiceConnectionArgs = {
-  before?: InputMaybe<Scalars['String']>;
-  after?: InputMaybe<Scalars['String']>;
-  first?: InputMaybe<Scalars['Float']>;
-  last?: InputMaybe<Scalars['Float']>;
-  sort?: InputMaybe<Scalars['String']>;
+  before?: InputMaybe<Scalars['String']['input']>;
+  after?: InputMaybe<Scalars['String']['input']>;
+  first?: InputMaybe<Scalars['Float']['input']>;
+  last?: InputMaybe<Scalars['Float']['input']>;
+  sort?: InputMaybe<Scalars['String']['input']>;
   filter?: InputMaybe<ServiceFilter>;
 };
 
 
 export type QueryCase_StudyArgs = {
-  relativePath?: InputMaybe<Scalars['String']>;
+  relativePath?: InputMaybe<Scalars['String']['input']>;
 };
 
 
 export type QueryCase_StudyConnectionArgs = {
-  before?: InputMaybe<Scalars['String']>;
-  after?: InputMaybe<Scalars['String']>;
-  first?: InputMaybe<Scalars['Float']>;
-  last?: InputMaybe<Scalars['Float']>;
-  sort?: InputMaybe<Scalars['String']>;
+  before?: InputMaybe<Scalars['String']['input']>;
+  after?: InputMaybe<Scalars['String']['input']>;
+  first?: InputMaybe<Scalars['Float']['input']>;
+  last?: InputMaybe<Scalars['Float']['input']>;
+  sort?: InputMaybe<Scalars['String']['input']>;
   filter?: InputMaybe<Case_StudyFilter>;
 };
 
@@ -137,73 +148,75 @@ export type DocumentFilter = {
 
 export type DocumentConnectionEdges = {
   __typename?: 'DocumentConnectionEdges';
-  cursor: Scalars['String'];
+  cursor: Scalars['String']['output'];
   node?: Maybe<DocumentNode>;
 };
 
 export type DocumentConnection = Connection & {
   __typename?: 'DocumentConnection';
   pageInfo: PageInfo;
-  totalCount: Scalars['Float'];
+  totalCount: Scalars['Float']['output'];
   edges?: Maybe<Array<Maybe<DocumentConnectionEdges>>>;
 };
 
 export type Collection = {
   __typename?: 'Collection';
-  name: Scalars['String'];
-  slug: Scalars['String'];
-  label?: Maybe<Scalars['String']>;
-  path: Scalars['String'];
-  format?: Maybe<Scalars['String']>;
-  matches?: Maybe<Scalars['String']>;
-  templates?: Maybe<Array<Maybe<Scalars['JSON']>>>;
-  fields?: Maybe<Array<Maybe<Scalars['JSON']>>>;
+  name: Scalars['String']['output'];
+  slug: Scalars['String']['output'];
+  label?: Maybe<Scalars['String']['output']>;
+  path: Scalars['String']['output'];
+  format?: Maybe<Scalars['String']['output']>;
+  matches?: Maybe<Scalars['String']['output']>;
+  templates?: Maybe<Array<Maybe<Scalars['JSON']['output']>>>;
+  fields?: Maybe<Array<Maybe<Scalars['JSON']['output']>>>;
   documents: DocumentConnection;
 };
 
 
 export type CollectionDocumentsArgs = {
-  before?: InputMaybe<Scalars['String']>;
-  after?: InputMaybe<Scalars['String']>;
-  first?: InputMaybe<Scalars['Float']>;
-  last?: InputMaybe<Scalars['Float']>;
-  sort?: InputMaybe<Scalars['String']>;
+  before?: InputMaybe<Scalars['String']['input']>;
+  after?: InputMaybe<Scalars['String']['input']>;
+  first?: InputMaybe<Scalars['Float']['input']>;
+  last?: InputMaybe<Scalars['Float']['input']>;
+  sort?: InputMaybe<Scalars['String']['input']>;
   filter?: InputMaybe<DocumentFilter>;
+  folder?: InputMaybe<Scalars['String']['input']>;
 };
 
-export type DocumentNode = Service | Case_Study;
+export type DocumentNode = Service | Case_Study | Folder;
 
 export type ServiceTags = {
   __typename?: 'ServiceTags';
-  name?: Maybe<Scalars['String']>;
+  name?: Maybe<Scalars['String']['output']>;
 };
 
 export type Service = Node & Document & {
   __typename?: 'Service';
-  active?: Maybe<Scalars['Boolean']>;
-  name?: Maybe<Scalars['String']>;
-  permalink?: Maybe<Scalars['String']>;
-  title: Scalars['String'];
-  description?: Maybe<Scalars['String']>;
-  frame_url?: Maybe<Scalars['String']>;
-  services_tagline?: Maybe<Scalars['String']>;
+  layout?: Maybe<Scalars['String']['output']>;
+  active?: Maybe<Scalars['Boolean']['output']>;
+  name?: Maybe<Scalars['String']['output']>;
+  permalink?: Maybe<Scalars['String']['output']>;
+  title: Scalars['String']['output'];
+  description?: Maybe<Scalars['String']['output']>;
+  frame_url?: Maybe<Scalars['String']['output']>;
+  services_tagline?: Maybe<Scalars['String']['output']>;
   tags?: Maybe<Array<Maybe<ServiceTags>>>;
-  order?: Maybe<Scalars['Float']>;
-  id: Scalars['ID'];
+  order?: Maybe<Scalars['Float']['output']>;
+  id: Scalars['ID']['output'];
   _sys: SystemInfo;
-  _values: Scalars['JSON'];
-};
-
-export type BooleanFilter = {
-  eq?: InputMaybe<Scalars['Boolean']>;
-  exists?: InputMaybe<Scalars['Boolean']>;
+  _values: Scalars['JSON']['output'];
 };
 
 export type StringFilter = {
-  startsWith?: InputMaybe<Scalars['String']>;
-  eq?: InputMaybe<Scalars['String']>;
-  exists?: InputMaybe<Scalars['Boolean']>;
-  in?: InputMaybe<Array<InputMaybe<Scalars['String']>>>;
+  startsWith?: InputMaybe<Scalars['String']['input']>;
+  eq?: InputMaybe<Scalars['String']['input']>;
+  exists?: InputMaybe<Scalars['Boolean']['input']>;
+  in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+};
+
+export type BooleanFilter = {
+  eq?: InputMaybe<Scalars['Boolean']['input']>;
+  exists?: InputMaybe<Scalars['Boolean']['input']>;
 };
 
 export type ServiceTagsFilter = {
@@ -211,16 +224,17 @@ export type ServiceTagsFilter = {
 };
 
 export type NumberFilter = {
-  lt?: InputMaybe<Scalars['Float']>;
-  lte?: InputMaybe<Scalars['Float']>;
-  gte?: InputMaybe<Scalars['Float']>;
-  gt?: InputMaybe<Scalars['Float']>;
-  eq?: InputMaybe<Scalars['Float']>;
-  exists?: InputMaybe<Scalars['Boolean']>;
-  in?: InputMaybe<Array<InputMaybe<Scalars['Float']>>>;
+  lt?: InputMaybe<Scalars['Float']['input']>;
+  lte?: InputMaybe<Scalars['Float']['input']>;
+  gte?: InputMaybe<Scalars['Float']['input']>;
+  gt?: InputMaybe<Scalars['Float']['input']>;
+  eq?: InputMaybe<Scalars['Float']['input']>;
+  exists?: InputMaybe<Scalars['Boolean']['input']>;
+  in?: InputMaybe<Array<InputMaybe<Scalars['Float']['input']>>>;
 };
 
 export type ServiceFilter = {
+  layout?: InputMaybe<StringFilter>;
   active?: InputMaybe<BooleanFilter>;
   name?: InputMaybe<StringFilter>;
   permalink?: InputMaybe<StringFilter>;
@@ -234,68 +248,73 @@ export type ServiceFilter = {
 
 export type ServiceConnectionEdges = {
   __typename?: 'ServiceConnectionEdges';
-  cursor: Scalars['String'];
+  cursor: Scalars['String']['output'];
   node?: Maybe<Service>;
 };
 
 export type ServiceConnection = Connection & {
   __typename?: 'ServiceConnection';
   pageInfo: PageInfo;
-  totalCount: Scalars['Float'];
+  totalCount: Scalars['Float']['output'];
   edges?: Maybe<Array<Maybe<ServiceConnectionEdges>>>;
 };
 
 export type Case_StudyServicesTags = {
   __typename?: 'Case_studyServicesTags';
-  name?: Maybe<Scalars['String']>;
+  name?: Maybe<Scalars['String']['output']>;
 };
 
 export type Case_StudyServices = {
   __typename?: 'Case_studyServices';
-  name?: Maybe<Scalars['String']>;
-  timeline?: Maybe<Scalars['String']>;
+  name?: Maybe<Scalars['String']['output']>;
+  timeline?: Maybe<Scalars['String']['output']>;
   tags?: Maybe<Array<Maybe<Case_StudyServicesTags>>>;
 };
 
 export type Case_StudyTags = {
   __typename?: 'Case_studyTags';
-  name?: Maybe<Scalars['String']>;
+  name?: Maybe<Scalars['String']['output']>;
 };
 
 export type Case_StudySolutions = {
   __typename?: 'Case_studySolutions';
-  title?: Maybe<Scalars['String']>;
-  description?: Maybe<Scalars['String']>;
-  media?: Maybe<Scalars['String']>;
+  title?: Maybe<Scalars['String']['output']>;
+  description?: Maybe<Scalars['String']['output']>;
+  media?: Maybe<Scalars['String']['output']>;
 };
 
 export type Case_Study = Node & Document & {
   __typename?: 'Case_study';
-  title: Scalars['String'];
-  description?: Maybe<Scalars['String']>;
-  cover_image?: Maybe<Scalars['String']>;
-  illustration?: Maybe<Scalars['String']>;
-  color?: Maybe<Scalars['String']>;
-  category?: Maybe<Scalars['String']>;
+  title: Scalars['String']['output'];
+  description?: Maybe<Scalars['String']['output']>;
+  problem?: Maybe<Scalars['String']['output']>;
+  role?: Maybe<Scalars['String']['output']>;
+  outcome?: Maybe<Scalars['String']['output']>;
+  cover_image?: Maybe<Scalars['String']['output']>;
+  card_image?: Maybe<Scalars['String']['output']>;
+  illustration?: Maybe<Scalars['String']['output']>;
+  color?: Maybe<Scalars['String']['output']>;
+  category?: Maybe<Scalars['String']['output']>;
   services?: Maybe<Array<Maybe<Case_StudyServices>>>;
-  testimonial?: Maybe<Scalars['String']>;
-  cite?: Maybe<Scalars['String']>;
-  icon?: Maybe<Scalars['String']>;
+  testimonial?: Maybe<Scalars['String']['output']>;
+  cite?: Maybe<Scalars['String']['output']>;
+  icon?: Maybe<Scalars['String']['output']>;
   tags?: Maybe<Array<Maybe<Case_StudyTags>>>;
-  size?: Maybe<Scalars['String']>;
-  aspect?: Maybe<Scalars['String']>;
-  visible?: Maybe<Scalars['Boolean']>;
+  size?: Maybe<Scalars['String']['output']>;
+  aspect?: Maybe<Scalars['String']['output']>;
+  grid_order?: Maybe<Scalars['Float']['output']>;
+  visible?: Maybe<Scalars['Boolean']['output']>;
   solutions?: Maybe<Array<Maybe<Case_StudySolutions>>>;
-  id: Scalars['ID'];
+  id: Scalars['ID']['output'];
   _sys: SystemInfo;
-  _values: Scalars['JSON'];
+  _values: Scalars['JSON']['output'];
 };
 
 export type ImageFilter = {
-  startsWith?: InputMaybe<Scalars['String']>;
-  eq?: InputMaybe<Scalars['String']>;
-  exists?: InputMaybe<Scalars['Boolean']>;
-  in?: InputMaybe<Array<InputMaybe<Scalars['String']>>>;
+  startsWith?: InputMaybe<Scalars['String']['input']>;
+  eq?: InputMaybe<Scalars['String']['input']>;
+  exists?: InputMaybe<Scalars['Boolean']['input']>;
+  in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
 };
 
 export type Case_StudyServicesTagsFilter = {
@@ -321,7 +340,11 @@ export type Case_StudySolutionsFilter = {
 export type Case_StudyFilter = {
   title?: InputMaybe<StringFilter>;
   description?: InputMaybe<StringFilter>;
+  problem?: InputMaybe<StringFilter>;
+  role?: InputMaybe<StringFilter>;
+  outcome?: InputMaybe<StringFilter>;
   cover_image?: InputMaybe<ImageFilter>;
+  card_image?: InputMaybe<ImageFilter>;
   illustration?: InputMaybe<ImageFilter>;
   color?: InputMaybe<StringFilter>;
   category?: InputMaybe<StringFilter>;
@@ -332,20 +355,21 @@ export type Case_StudyFilter = {
   tags?: InputMaybe<Case_StudyTagsFilter>;
   size?: InputMaybe<StringFilter>;
   aspect?: InputMaybe<StringFilter>;
+  grid_order?: InputMaybe<NumberFilter>;
   visible?: InputMaybe<BooleanFilter>;
   solutions?: InputMaybe<Case_StudySolutionsFilter>;
 };
 
 export type Case_StudyConnectionEdges = {
   __typename?: 'Case_studyConnectionEdges';
-  cursor: Scalars['String'];
+  cursor: Scalars['String']['output'];
   node?: Maybe<Case_Study>;
 };
 
 export type Case_StudyConnection = Connection & {
   __typename?: 'Case_studyConnection';
   pageInfo: PageInfo;
-  totalCount: Scalars['Float'];
+  totalCount: Scalars['Float']['output'];
   edges?: Maybe<Array<Maybe<Case_StudyConnectionEdges>>>;
 };
 
@@ -355,6 +379,7 @@ export type Mutation = {
   updateDocument: DocumentNode;
   deleteDocument: DocumentNode;
   createDocument: DocumentNode;
+  createFolder: DocumentNode;
   updateService: Service;
   createService: Service;
   updateCase_study: Case_Study;
@@ -363,59 +388,65 @@ export type Mutation = {
 
 
 export type MutationAddPendingDocumentArgs = {
-  collection: Scalars['String'];
-  relativePath: Scalars['String'];
-  template?: InputMaybe<Scalars['String']>;
+  collection: Scalars['String']['input'];
+  relativePath: Scalars['String']['input'];
+  template?: InputMaybe<Scalars['String']['input']>;
 };
 
 
 export type MutationUpdateDocumentArgs = {
-  collection?: InputMaybe<Scalars['String']>;
-  relativePath: Scalars['String'];
+  collection?: InputMaybe<Scalars['String']['input']>;
+  relativePath: Scalars['String']['input'];
   params: DocumentUpdateMutation;
 };
 
 
 export type MutationDeleteDocumentArgs = {
-  collection?: InputMaybe<Scalars['String']>;
-  relativePath: Scalars['String'];
+  collection?: InputMaybe<Scalars['String']['input']>;
+  relativePath: Scalars['String']['input'];
 };
 
 
 export type MutationCreateDocumentArgs = {
-  collection?: InputMaybe<Scalars['String']>;
-  relativePath: Scalars['String'];
+  collection?: InputMaybe<Scalars['String']['input']>;
+  relativePath: Scalars['String']['input'];
   params: DocumentMutation;
 };
 
 
+export type MutationCreateFolderArgs = {
+  collection?: InputMaybe<Scalars['String']['input']>;
+  relativePath: Scalars['String']['input'];
+};
+
+
 export type MutationUpdateServiceArgs = {
-  relativePath: Scalars['String'];
+  relativePath: Scalars['String']['input'];
   params: ServiceMutation;
 };
 
 
 export type MutationCreateServiceArgs = {
-  relativePath: Scalars['String'];
+  relativePath: Scalars['String']['input'];
   params: ServiceMutation;
 };
 
 
 export type MutationUpdateCase_StudyArgs = {
-  relativePath: Scalars['String'];
+  relativePath: Scalars['String']['input'];
   params: Case_StudyMutation;
 };
 
 
 export type MutationCreateCase_StudyArgs = {
-  relativePath: Scalars['String'];
+  relativePath: Scalars['String']['input'];
   params: Case_StudyMutation;
 };
 
 export type DocumentUpdateMutation = {
   service?: InputMaybe<ServiceMutation>;
   case_study?: InputMaybe<Case_StudyMutation>;
-  relativePath?: InputMaybe<Scalars['String']>;
+  relativePath?: InputMaybe<Scalars['String']['input']>;
 };
 
 export type DocumentMutation = {
@@ -424,103 +455,200 @@ export type DocumentMutation = {
 };
 
 export type ServiceTagsMutation = {
-  name?: InputMaybe<Scalars['String']>;
+  name?: InputMaybe<Scalars['String']['input']>;
 };
 
 export type ServiceMutation = {
-  active?: InputMaybe<Scalars['Boolean']>;
-  name?: InputMaybe<Scalars['String']>;
-  permalink?: InputMaybe<Scalars['String']>;
-  title?: InputMaybe<Scalars['String']>;
-  description?: InputMaybe<Scalars['String']>;
-  frame_url?: InputMaybe<Scalars['String']>;
-  services_tagline?: InputMaybe<Scalars['String']>;
+  layout?: InputMaybe<Scalars['String']['input']>;
+  active?: InputMaybe<Scalars['Boolean']['input']>;
+  name?: InputMaybe<Scalars['String']['input']>;
+  permalink?: InputMaybe<Scalars['String']['input']>;
+  title?: InputMaybe<Scalars['String']['input']>;
+  description?: InputMaybe<Scalars['String']['input']>;
+  frame_url?: InputMaybe<Scalars['String']['input']>;
+  services_tagline?: InputMaybe<Scalars['String']['input']>;
   tags?: InputMaybe<Array<InputMaybe<ServiceTagsMutation>>>;
-  order?: InputMaybe<Scalars['Float']>;
+  order?: InputMaybe<Scalars['Float']['input']>;
 };
 
 export type Case_StudyServicesTagsMutation = {
-  name?: InputMaybe<Scalars['String']>;
+  name?: InputMaybe<Scalars['String']['input']>;
 };
 
 export type Case_StudyServicesMutation = {
-  name?: InputMaybe<Scalars['String']>;
-  timeline?: InputMaybe<Scalars['String']>;
+  name?: InputMaybe<Scalars['String']['input']>;
+  timeline?: InputMaybe<Scalars['String']['input']>;
   tags?: InputMaybe<Array<InputMaybe<Case_StudyServicesTagsMutation>>>;
 };
 
 export type Case_StudyTagsMutation = {
-  name?: InputMaybe<Scalars['String']>;
+  name?: InputMaybe<Scalars['String']['input']>;
 };
 
 export type Case_StudySolutionsMutation = {
-  title?: InputMaybe<Scalars['String']>;
-  description?: InputMaybe<Scalars['String']>;
-  media?: InputMaybe<Scalars['String']>;
+  title?: InputMaybe<Scalars['String']['input']>;
+  description?: InputMaybe<Scalars['String']['input']>;
+  media?: InputMaybe<Scalars['String']['input']>;
 };
 
 export type Case_StudyMutation = {
-  title?: InputMaybe<Scalars['String']>;
-  description?: InputMaybe<Scalars['String']>;
-  cover_image?: InputMaybe<Scalars['String']>;
-  illustration?: InputMaybe<Scalars['String']>;
-  color?: InputMaybe<Scalars['String']>;
-  category?: InputMaybe<Scalars['String']>;
+  title?: InputMaybe<Scalars['String']['input']>;
+  description?: InputMaybe<Scalars['String']['input']>;
+  problem?: InputMaybe<Scalars['String']['input']>;
+  role?: InputMaybe<Scalars['String']['input']>;
+  outcome?: InputMaybe<Scalars['String']['input']>;
+  cover_image?: InputMaybe<Scalars['String']['input']>;
+  card_image?: InputMaybe<Scalars['String']['input']>;
+  illustration?: InputMaybe<Scalars['String']['input']>;
+  color?: InputMaybe<Scalars['String']['input']>;
+  category?: InputMaybe<Scalars['String']['input']>;
   services?: InputMaybe<Array<InputMaybe<Case_StudyServicesMutation>>>;
-  testimonial?: InputMaybe<Scalars['String']>;
-  cite?: InputMaybe<Scalars['String']>;
-  icon?: InputMaybe<Scalars['String']>;
+  testimonial?: InputMaybe<Scalars['String']['input']>;
+  cite?: InputMaybe<Scalars['String']['input']>;
+  icon?: InputMaybe<Scalars['String']['input']>;
   tags?: InputMaybe<Array<InputMaybe<Case_StudyTagsMutation>>>;
-  size?: InputMaybe<Scalars['String']>;
-  aspect?: InputMaybe<Scalars['String']>;
-  visible?: InputMaybe<Scalars['Boolean']>;
+  size?: InputMaybe<Scalars['String']['input']>;
+  aspect?: InputMaybe<Scalars['String']['input']>;
+  grid_order?: InputMaybe<Scalars['Float']['input']>;
+  visible?: InputMaybe<Scalars['Boolean']['input']>;
   solutions?: InputMaybe<Array<InputMaybe<Case_StudySolutionsMutation>>>;
 };
 
-export type ServicePartsFragment = { __typename?: 'Service', active?: boolean | null, name?: string | null, permalink?: string | null, title: string, description?: string | null, frame_url?: string | null, services_tagline?: string | null, order?: number | null, tags?: Array<{ __typename: 'ServiceTags', name?: string | null } | null> | null };
+export type StringFilter = {
+  startsWith?: string | null | undefined;
+  eq?: string | null | undefined;
+  exists?: boolean | null | undefined;
+  in?: Array<string | null | undefined> | null | undefined;
+};
 
-export type Case_StudyPartsFragment = { __typename?: 'Case_study', title: string, description?: string | null, cover_image?: string | null, illustration?: string | null, color?: string | null, category?: string | null, testimonial?: string | null, cite?: string | null, icon?: string | null, size?: string | null, aspect?: string | null, visible?: boolean | null, services?: Array<{ __typename: 'Case_studyServices', name?: string | null, timeline?: string | null, tags?: Array<{ __typename: 'Case_studyServicesTags', name?: string | null } | null> | null } | null> | null, tags?: Array<{ __typename: 'Case_studyTags', name?: string | null } | null> | null, solutions?: Array<{ __typename: 'Case_studySolutions', title?: string | null, description?: string | null, media?: string | null } | null> | null };
+export type BooleanFilter = {
+  eq?: boolean | null | undefined;
+  exists?: boolean | null | undefined;
+};
+
+export type ServiceTagsFilter = {
+  name?: StringFilter | null | undefined;
+};
+
+export type NumberFilter = {
+  lt?: number | null | undefined;
+  lte?: number | null | undefined;
+  gte?: number | null | undefined;
+  gt?: number | null | undefined;
+  eq?: number | null | undefined;
+  exists?: boolean | null | undefined;
+  in?: Array<number | null | undefined> | null | undefined;
+};
+
+export type ServiceFilter = {
+  layout?: StringFilter | null | undefined;
+  active?: BooleanFilter | null | undefined;
+  name?: StringFilter | null | undefined;
+  permalink?: StringFilter | null | undefined;
+  title?: StringFilter | null | undefined;
+  description?: StringFilter | null | undefined;
+  frame_url?: StringFilter | null | undefined;
+  services_tagline?: StringFilter | null | undefined;
+  tags?: ServiceTagsFilter | null | undefined;
+  order?: NumberFilter | null | undefined;
+};
+
+export type ImageFilter = {
+  startsWith?: string | null | undefined;
+  eq?: string | null | undefined;
+  exists?: boolean | null | undefined;
+  in?: Array<string | null | undefined> | null | undefined;
+};
+
+export type Case_StudyServicesTagsFilter = {
+  name?: StringFilter | null | undefined;
+};
+
+export type Case_StudyServicesFilter = {
+  name?: StringFilter | null | undefined;
+  timeline?: StringFilter | null | undefined;
+  tags?: Case_StudyServicesTagsFilter | null | undefined;
+};
+
+export type Case_StudyTagsFilter = {
+  name?: StringFilter | null | undefined;
+};
+
+export type Case_StudySolutionsFilter = {
+  title?: StringFilter | null | undefined;
+  description?: StringFilter | null | undefined;
+  media?: ImageFilter | null | undefined;
+};
+
+export type Case_StudyFilter = {
+  title?: StringFilter | null | undefined;
+  description?: StringFilter | null | undefined;
+  problem?: StringFilter | null | undefined;
+  role?: StringFilter | null | undefined;
+  outcome?: StringFilter | null | undefined;
+  cover_image?: ImageFilter | null | undefined;
+  card_image?: ImageFilter | null | undefined;
+  illustration?: ImageFilter | null | undefined;
+  color?: StringFilter | null | undefined;
+  category?: StringFilter | null | undefined;
+  services?: Case_StudyServicesFilter | null | undefined;
+  testimonial?: StringFilter | null | undefined;
+  cite?: StringFilter | null | undefined;
+  icon?: StringFilter | null | undefined;
+  tags?: Case_StudyTagsFilter | null | undefined;
+  size?: StringFilter | null | undefined;
+  aspect?: StringFilter | null | undefined;
+  grid_order?: NumberFilter | null | undefined;
+  visible?: BooleanFilter | null | undefined;
+  solutions?: Case_StudySolutionsFilter | null | undefined;
+};
+
+export type ServicePartsFragment = { __typename: 'Service', layout: string | null, active: boolean | null, name: string | null, permalink: string | null, title: string, description: string | null, frame_url: string | null, services_tagline: string | null, order: number | null, tags: Array<{ __typename: 'ServiceTags', name: string | null } | null> | null };
+
+export type Case_StudyPartsFragment = { __typename: 'Case_study', title: string, description: string | null, problem: string | null, role: string | null, outcome: string | null, cover_image: string | null, card_image: string | null, illustration: string | null, color: string | null, category: string | null, testimonial: string | null, cite: string | null, icon: string | null, size: string | null, aspect: string | null, grid_order: number | null, visible: boolean | null, services: Array<{ __typename: 'Case_studyServices', name: string | null, timeline: string | null, tags: Array<{ __typename: 'Case_studyServicesTags', name: string | null } | null> | null } | null> | null, tags: Array<{ __typename: 'Case_studyTags', name: string | null } | null> | null, solutions: Array<{ __typename: 'Case_studySolutions', title: string | null, description: string | null, media: string | null } | null> | null };
 
 export type ServiceQueryVariables = Exact<{
-  relativePath: Scalars['String'];
+  relativePath: string;
 }>;
 
 
-export type ServiceQuery = { __typename?: 'Query', service: { __typename?: 'Service', id: string, active?: boolean | null, name?: string | null, permalink?: string | null, title: string, description?: string | null, frame_url?: string | null, services_tagline?: string | null, order?: number | null, _sys: { __typename?: 'SystemInfo', filename: string, basename: string, breadcrumbs: Array<string>, path: string, relativePath: string, extension: string }, tags?: Array<{ __typename: 'ServiceTags', name?: string | null } | null> | null } };
+export type ServiceQuery = { service: { __typename: 'Service', id: string, layout: string | null, active: boolean | null, name: string | null, permalink: string | null, title: string, description: string | null, frame_url: string | null, services_tagline: string | null, order: number | null, _sys: { filename: string, basename: string, hasReferences: boolean | null, breadcrumbs: Array<string>, path: string, relativePath: string, extension: string }, tags: Array<{ __typename: 'ServiceTags', name: string | null } | null> | null } };
 
 export type ServiceConnectionQueryVariables = Exact<{
-  before?: InputMaybe<Scalars['String']>;
-  after?: InputMaybe<Scalars['String']>;
-  first?: InputMaybe<Scalars['Float']>;
-  last?: InputMaybe<Scalars['Float']>;
-  sort?: InputMaybe<Scalars['String']>;
-  filter?: InputMaybe<ServiceFilter>;
+  before?: string | null | undefined;
+  after?: string | null | undefined;
+  first?: number | null | undefined;
+  last?: number | null | undefined;
+  sort?: string | null | undefined;
+  filter?: ServiceFilter | null | undefined;
 }>;
 
 
-export type ServiceConnectionQuery = { __typename?: 'Query', serviceConnection: { __typename?: 'ServiceConnection', totalCount: number, pageInfo: { __typename?: 'PageInfo', hasPreviousPage: boolean, hasNextPage: boolean, startCursor: string, endCursor: string }, edges?: Array<{ __typename?: 'ServiceConnectionEdges', cursor: string, node?: { __typename?: 'Service', id: string, active?: boolean | null, name?: string | null, permalink?: string | null, title: string, description?: string | null, frame_url?: string | null, services_tagline?: string | null, order?: number | null, _sys: { __typename?: 'SystemInfo', filename: string, basename: string, breadcrumbs: Array<string>, path: string, relativePath: string, extension: string }, tags?: Array<{ __typename: 'ServiceTags', name?: string | null } | null> | null } | null } | null> | null } };
+export type ServiceConnectionQuery = { serviceConnection: { totalCount: number, pageInfo: { hasPreviousPage: boolean, hasNextPage: boolean, startCursor: string, endCursor: string }, edges: Array<{ cursor: string, node: { __typename: 'Service', id: string, layout: string | null, active: boolean | null, name: string | null, permalink: string | null, title: string, description: string | null, frame_url: string | null, services_tagline: string | null, order: number | null, _sys: { filename: string, basename: string, hasReferences: boolean | null, breadcrumbs: Array<string>, path: string, relativePath: string, extension: string }, tags: Array<{ __typename: 'ServiceTags', name: string | null } | null> | null } | null } | null> | null } };
 
 export type Case_StudyQueryVariables = Exact<{
-  relativePath: Scalars['String'];
+  relativePath: string;
 }>;
 
 
-export type Case_StudyQuery = { __typename?: 'Query', case_study: { __typename?: 'Case_study', id: string, title: string, description?: string | null, cover_image?: string | null, illustration?: string | null, color?: string | null, category?: string | null, testimonial?: string | null, cite?: string | null, icon?: string | null, size?: string | null, aspect?: string | null, visible?: boolean | null, _sys: { __typename?: 'SystemInfo', filename: string, basename: string, breadcrumbs: Array<string>, path: string, relativePath: string, extension: string }, services?: Array<{ __typename: 'Case_studyServices', name?: string | null, timeline?: string | null, tags?: Array<{ __typename: 'Case_studyServicesTags', name?: string | null } | null> | null } | null> | null, tags?: Array<{ __typename: 'Case_studyTags', name?: string | null } | null> | null, solutions?: Array<{ __typename: 'Case_studySolutions', title?: string | null, description?: string | null, media?: string | null } | null> | null } };
+export type Case_StudyQuery = { case_study: { __typename: 'Case_study', id: string, title: string, description: string | null, problem: string | null, role: string | null, outcome: string | null, cover_image: string | null, card_image: string | null, illustration: string | null, color: string | null, category: string | null, testimonial: string | null, cite: string | null, icon: string | null, size: string | null, aspect: string | null, grid_order: number | null, visible: boolean | null, _sys: { filename: string, basename: string, hasReferences: boolean | null, breadcrumbs: Array<string>, path: string, relativePath: string, extension: string }, services: Array<{ __typename: 'Case_studyServices', name: string | null, timeline: string | null, tags: Array<{ __typename: 'Case_studyServicesTags', name: string | null } | null> | null } | null> | null, tags: Array<{ __typename: 'Case_studyTags', name: string | null } | null> | null, solutions: Array<{ __typename: 'Case_studySolutions', title: string | null, description: string | null, media: string | null } | null> | null } };
 
 export type Case_StudyConnectionQueryVariables = Exact<{
-  before?: InputMaybe<Scalars['String']>;
-  after?: InputMaybe<Scalars['String']>;
-  first?: InputMaybe<Scalars['Float']>;
-  last?: InputMaybe<Scalars['Float']>;
-  sort?: InputMaybe<Scalars['String']>;
-  filter?: InputMaybe<Case_StudyFilter>;
+  before?: string | null | undefined;
+  after?: string | null | undefined;
+  first?: number | null | undefined;
+  last?: number | null | undefined;
+  sort?: string | null | undefined;
+  filter?: Case_StudyFilter | null | undefined;
 }>;
 
 
-export type Case_StudyConnectionQuery = { __typename?: 'Query', case_studyConnection: { __typename?: 'Case_studyConnection', totalCount: number, pageInfo: { __typename?: 'PageInfo', hasPreviousPage: boolean, hasNextPage: boolean, startCursor: string, endCursor: string }, edges?: Array<{ __typename?: 'Case_studyConnectionEdges', cursor: string, node?: { __typename?: 'Case_study', id: string, title: string, description?: string | null, cover_image?: string | null, illustration?: string | null, color?: string | null, category?: string | null, testimonial?: string | null, cite?: string | null, icon?: string | null, size?: string | null, aspect?: string | null, visible?: boolean | null, _sys: { __typename?: 'SystemInfo', filename: string, basename: string, breadcrumbs: Array<string>, path: string, relativePath: string, extension: string }, services?: Array<{ __typename: 'Case_studyServices', name?: string | null, timeline?: string | null, tags?: Array<{ __typename: 'Case_studyServicesTags', name?: string | null } | null> | null } | null> | null, tags?: Array<{ __typename: 'Case_studyTags', name?: string | null } | null> | null, solutions?: Array<{ __typename: 'Case_studySolutions', title?: string | null, description?: string | null, media?: string | null } | null> | null } | null } | null> | null } };
+export type Case_StudyConnectionQuery = { case_studyConnection: { totalCount: number, pageInfo: { hasPreviousPage: boolean, hasNextPage: boolean, startCursor: string, endCursor: string }, edges: Array<{ cursor: string, node: { __typename: 'Case_study', id: string, title: string, description: string | null, problem: string | null, role: string | null, outcome: string | null, cover_image: string | null, card_image: string | null, illustration: string | null, color: string | null, category: string | null, testimonial: string | null, cite: string | null, icon: string | null, size: string | null, aspect: string | null, grid_order: number | null, visible: boolean | null, _sys: { filename: string, basename: string, hasReferences: boolean | null, breadcrumbs: Array<string>, path: string, relativePath: string, extension: string }, services: Array<{ __typename: 'Case_studyServices', name: string | null, timeline: string | null, tags: Array<{ __typename: 'Case_studyServicesTags', name: string | null } | null> | null } | null> | null, tags: Array<{ __typename: 'Case_studyTags', name: string | null } | null> | null, solutions: Array<{ __typename: 'Case_studySolutions', title: string | null, description: string | null, media: string | null } | null> | null } | null } | null> | null } };
 
 export const ServicePartsFragmentDoc = gql`
     fragment ServiceParts on Service {
+  __typename
+  layout
   active
   name
   permalink
@@ -537,9 +665,14 @@ export const ServicePartsFragmentDoc = gql`
     `;
 export const Case_StudyPartsFragmentDoc = gql`
     fragment Case_studyParts on Case_study {
+  __typename
   title
   description
+  problem
+  role
+  outcome
   cover_image
+  card_image
   illustration
   color
   category
@@ -561,6 +694,7 @@ export const Case_StudyPartsFragmentDoc = gql`
   }
   size
   aspect
+  grid_order
   visible
   solutions {
     __typename
@@ -577,6 +711,7 @@ export const ServiceDocument = gql`
       _sys {
         filename
         basename
+        hasReferences
         breadcrumbs
         path
         relativePath
@@ -612,6 +747,7 @@ export const ServiceConnectionDocument = gql`
           _sys {
             filename
             basename
+            hasReferences
             breadcrumbs
             path
             relativePath
@@ -632,6 +768,7 @@ export const Case_StudyDocument = gql`
       _sys {
         filename
         basename
+        hasReferences
         breadcrumbs
         path
         relativePath
@@ -667,6 +804,7 @@ export const Case_StudyConnectionDocument = gql`
           _sys {
             filename
             basename
+            hasReferences
             breadcrumbs
             path
             relativePath
@@ -683,17 +821,17 @@ export const Case_StudyConnectionDocument = gql`
 export type Requester<C= {}> = <R, V>(doc: DocumentNode, vars?: V, options?: C) => Promise<R>
   export function getSdk<C>(requester: Requester<C>) {
     return {
-      service(variables: ServiceQueryVariables, options?: C): Promise<{data: ServiceQuery, variables: ServiceQueryVariables, query: string}> {
-        return requester<{data: ServiceQuery, variables: ServiceQueryVariables, query: string}, ServiceQueryVariables>(ServiceDocument, variables, options);
+      service(variables: ServiceQueryVariables, options?: C): Promise<{data: ServiceQuery, errors?: { message: string, locations: { line: number, column: number }[], path: string[] }[], variables: ServiceQueryVariables, query: string}> {
+        return requester<{data: ServiceQuery, errors?: { message: string, locations: { line: number, column: number }[], path: string[] }[], variables: ServiceQueryVariables, query: string}, ServiceQueryVariables>(ServiceDocument, variables, options);
       },
-    serviceConnection(variables?: ServiceConnectionQueryVariables, options?: C): Promise<{data: ServiceConnectionQuery, variables: ServiceConnectionQueryVariables, query: string}> {
-        return requester<{data: ServiceConnectionQuery, variables: ServiceConnectionQueryVariables, query: string}, ServiceConnectionQueryVariables>(ServiceConnectionDocument, variables, options);
+    serviceConnection(variables?: ServiceConnectionQueryVariables, options?: C): Promise<{data: ServiceConnectionQuery, errors?: { message: string, locations: { line: number, column: number }[], path: string[] }[], variables: ServiceConnectionQueryVariables, query: string}> {
+        return requester<{data: ServiceConnectionQuery, errors?: { message: string, locations: { line: number, column: number }[], path: string[] }[], variables: ServiceConnectionQueryVariables, query: string}, ServiceConnectionQueryVariables>(ServiceConnectionDocument, variables, options);
       },
-    case_study(variables: Case_StudyQueryVariables, options?: C): Promise<{data: Case_StudyQuery, variables: Case_StudyQueryVariables, query: string}> {
-        return requester<{data: Case_StudyQuery, variables: Case_StudyQueryVariables, query: string}, Case_StudyQueryVariables>(Case_StudyDocument, variables, options);
+    case_study(variables: Case_StudyQueryVariables, options?: C): Promise<{data: Case_StudyQuery, errors?: { message: string, locations: { line: number, column: number }[], path: string[] }[], variables: Case_StudyQueryVariables, query: string}> {
+        return requester<{data: Case_StudyQuery, errors?: { message: string, locations: { line: number, column: number }[], path: string[] }[], variables: Case_StudyQueryVariables, query: string}, Case_StudyQueryVariables>(Case_StudyDocument, variables, options);
       },
-    case_studyConnection(variables?: Case_StudyConnectionQueryVariables, options?: C): Promise<{data: Case_StudyConnectionQuery, variables: Case_StudyConnectionQueryVariables, query: string}> {
-        return requester<{data: Case_StudyConnectionQuery, variables: Case_StudyConnectionQueryVariables, query: string}, Case_StudyConnectionQueryVariables>(Case_StudyConnectionDocument, variables, options);
+    case_studyConnection(variables?: Case_StudyConnectionQueryVariables, options?: C): Promise<{data: Case_StudyConnectionQuery, errors?: { message: string, locations: { line: number, column: number }[], path: string[] }[], variables: Case_StudyConnectionQueryVariables, query: string}> {
+        return requester<{data: Case_StudyConnectionQuery, errors?: { message: string, locations: { line: number, column: number }[], path: string[] }[], variables: Case_StudyConnectionQueryVariables, query: string}, Case_StudyConnectionQueryVariables>(Case_StudyConnectionDocument, variables, options);
       }
     };
   }
@@ -702,35 +840,59 @@ export type Requester<C= {}> = <R, V>(doc: DocumentNode, vars?: V, options?: C) 
 // TinaSDK generated code
 import { createClient, TinaClient } from "tinacms/dist/client";
 
-const generateRequester = (client: TinaClient) => {
+const generateRequester = (
+  client: TinaClient,
+) => {
   const requester: (
     doc: any,
     vars?: any,
-    options?: any,
+    options?: {
+      branch?: string,
+      /**
+       * Aside from `method` and `body`, all fetch options are passed
+       * through to underlying fetch request
+       */
+      fetchOptions?: Omit<Parameters<typeof fetch>[1], 'body' | 'method'>,
+    },
     client
-  ) => Promise<any> = async (doc, vars, _options) => {
+  ) => Promise<any> = async (doc, vars, options) => {
+    let url = client.apiUrl
+    if (options?.branch) {
+      const index = client.apiUrl.lastIndexOf('/')
+      url = client.apiUrl.substring(0, index + 1) + options.branch
+    }
     const data = await client.request({
       query: doc,
       variables: vars,
-    });
+      url,
+    }, options)
 
-    return { data: data?.data, query: doc, variables: vars || {} };
-  };
+    return { data: data?.data, errors: data?.errors, query: doc, variables: vars || {} }
+  }
 
-  return requester;
-};
+  return requester
+}
 
 /**
  * @experimental this class can be used but may change in the future
  **/
 export const ExperimentalGetTinaClient = () =>
   getSdk(
-    generateRequester(createClient({ url: "http://localhost:4001/graphql", queries }))
-  );
+    generateRequester(
+      createClient({
+        url: "https://content.tinajs.io/4.1/content/22468546-c359-4bf1-99e7-d3cf8b6b6284/github/gh-pages",
+        queries,
+      })
+    )
+  )
 
-export const queries = (client: TinaClient) => {
-  const requester = generateRequester(client);
-  return getSdk(requester);
-};
+export const queries = (
+  client: TinaClient,
+) => {
+  const requester = generateRequester(client)
+  return getSdk(requester)
+}
+
+export type { Exact };
 
   

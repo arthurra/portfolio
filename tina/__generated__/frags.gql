@@ -1,4 +1,6 @@
 fragment ServiceParts on Service {
+  __typename
+  layout
   active
   name
   permalink
@@ -14,9 +16,14 @@ fragment ServiceParts on Service {
 }
 
 fragment Case_studyParts on Case_study {
+  __typename
   title
   description
+  problem
+  role
+  outcome
   cover_image
+  card_image
   illustration
   color
   category
@@ -38,6 +45,7 @@ fragment Case_studyParts on Case_study {
   }
   size
   aspect
+  grid_order
   visible
   solutions {
     __typename
