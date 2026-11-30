@@ -57,11 +57,10 @@ permalink: /resume/
         <p>2023 to 2025</p>
       </header>
       <div class="card__body">
-        <p class="u-mb-200">Hired full-time after Configure spent a year as a Ryan Arthur Digital client, where I ran the Auto Submittals and Configure Clipboards design sprints. Sole designer for Configure 2.0, an AI-assisted construction-procurement marketplace.</p>
+        <p class="u-mb-200">Hired full-time after Configure spent a year as a Ryan Arthur Digital client, where I ran the Configure Clipboards and Auto Submittals design sprints. Sole designer for Configure 2.0, an AI-assisted construction-procurement marketplace.</p>
         <ul class="u-mb-300">
           <li>Replaced manual bid leveling with Bid Day, covering Basis of Design setup, PDF quote import, multi-vendor comparison, and exportable selections, designed and shipped as Blazor and Razor components.</li>
-          <li>Took Configure Clipboards from a contract-year sprint demo to a shipped submittals workflow where stakeholders open a shared Clipboard by short code, suggest swaps, and send to order.</li>
-          <li>Designed the multi-sided Atlas marketplace, including manufacturer and supplier storefronts, search, professional networking, an activity feed, and SignalR-driven notifications with embedded CometChat.</li>
+          <li>Designed the multi-sided Atlas marketplace, including manufacturer and supplier storefronts, search, professional networking, an activity feed, real-time notifications, and the shell around an embedded chat.</li>
           <li>Designed Configure Assistant, the platform's AI product-recommendation chat, partnering with the AI team on a knowledge-graph backend built on ontoGPT and OpenAI function-calling.</li>
           <li>Built one design system across the 8-app Configure product suite (2020 to 2025), with about 450 Blazor components and roughly 44,000 lines of hand-authored CSS and SCSS, all in code with no Figma-to-production handoff.</li>
         </ul>
@@ -79,11 +78,11 @@ permalink: /resume/
         <p>2012 to 2022</p>
       </header>
       <div class="card__body">
-        <p class="u-mb-200">10 years at a custom-software consultancy designing B2B SaaS, enterprise, and 0-to-1 products across finance, pharma, manufacturing, AEC, aviation, and Web3.</p>
+        <p class="u-mb-200">10 years at a custom-software consultancy designing B2B SaaS, enterprise, and 0-to-1 products across finance, healthcare and pharma, manufacturing, AEC, EdTech, and Web3.</p>
         <ul class="u-mb-300">
           <li>Led design for a KLH Engineers offshoot from design sprint to proof of concept (Atlas), which secured more than $1.5M in seed funding and Autodesk buy-in, and spun out as the standalone Configure startup.</li>
           <li>Designed PRESTO for E-Beam Services, replacing paper work orders across 3 facilities in 3 states with no parallel run. The COO called it "functional software we could test."</li>
-          <li>Ran the discovery sprint for Mitratech's banking compliance tracker, producing the user story map and UI flow outline that anchored development.</li>
+          <li>Led discovery and design for Continuity's banking compliance platform (now part of Mitratech), producing the user story maps and UI flow outline that anchored development.</li>
           <li>Shipped front ends for Omnicare's real-time pharmacy-pricing platform (a CVS Health company) and the open-source BlockScout blockchain explorer for POA Network.</li>
           <li>Practiced a discovery-led process where user story mapping anchored every engagement and the "Design Sandwich" kept UX, development, and UI iterating together instead of handing off.</li>
         </ul>
@@ -126,10 +125,10 @@ permalink: /resume/
           <span class="tag">Prototyping</span>
           <span class="tag">Wireframing</span>
           <span class="tag">User Story Mapping</span>
+          <span class="tag">Journey Mapping</span>
           <span class="tag">Design Sprints</span>
           <span class="tag">Information Architecture</span>
           <span class="tag">Design Systems</span>
-          <span class="tag">Design Tokens</span>
           <span class="tag">Mobile-First Design</span>
         </div>
       </div>
