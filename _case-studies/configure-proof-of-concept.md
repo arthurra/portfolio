@@ -11,11 +11,13 @@ problem: >-
   could see, and no off-the-shelf tool connected the designers, contractors,
   and vendors doing the work.
 role: >-
-  I integrated with KLH's internal development team as the product's designer,
-  designing each feature directly in the app as Razor mockup pages and
-  shipping the production front end in HTML and CSS on the Blazor Server
-  stack, backed by a CSS token design system, user testing sessions, and
-  design documentation for the developers building against it.
+  I joined KLH's internal development team as the product's designer and
+  designed every feature directly in the app, as 68 Razor mockup pages on the
+  Blazor Server stack. In the first week I replaced Bootstrap with a CSS token
+  system I built, and I wrote nearly all of the app's CSS, including contrast
+  fixes to the color tokens. I documented it in a living style guide inside
+  the app for the developers, who connected the screens to data in the
+  production pages. User testing sessions shaped the work along the way.
 outcome: >-
   Configure secured over $1.5M in funding within its first year of development
   and earned industry buy-in from leaders including Autodesk.
@@ -28,12 +30,14 @@ services:
       - name: In-App Mockups
       - name: User Testing
       - name: Design Tokens
+      - name: Living Style Guide
   - name: Web Development
     timeline: 12 months
     tags:
       - name: HTML (Razor)
       - name: CSS
       - name: Blazor Server
+      - name: Accessibility
 testimonial: >-
   Established in 1955, KLH Engineers is a nationally ranked MEP engineering
   firm of do-ers, experimenters, and change-makers working to break down
