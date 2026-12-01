@@ -6,8 +6,11 @@ const branch =
 
 export default defineConfig({
   branch,
-  clientId: "22468546-c359-4bf1-99e7-d3cf8b6b6284", // Get this from tina.io
-  token: "109a83f40fadcb4e93b1a503679349fd7c113078", // Get this from tina.io
+  // The client ID is public (it ships in the admin bundle), so it can stay as a fallback.
+  clientId:
+    process.env.TINA_PUBLIC_CLIENT_ID || "22468546-c359-4bf1-99e7-d3cf8b6b6284",
+  // Read-only content token: set TINA_TOKEN locally and as a GitHub Actions secret.
+  token: process.env.TINA_TOKEN,
 
   build: {
     outputFolder: "admin",
@@ -28,6 +31,15 @@ export default defineConfig({
         label: "Services",
         path: "_services",
         fields: [
+          {
+            // Jekyll's _config.yml defaults already set this; kept so Tina doesn't drop it on save.
+            type: "string",
+            name: "layout",
+            label: "Layout",
+            ui: {
+              component: "hidden",
+            },
+          },
           {
             type: "boolean",
             name: "active",
@@ -117,10 +129,45 @@ export default defineConfig({
             },
           },
           {
+            type: "string",
+            name: "problem",
+            label: "The Problem",
+            description: "Plain text, shown in the problem card above the solutions.",
+            ui: {
+              component: "textarea",
+            },
+          },
+          {
+            type: "string",
+            name: "role",
+            label: "My Role",
+            description: "Plain text, shown in the role card next to the services.",
+            ui: {
+              component: "textarea",
+            },
+          },
+          {
+            type: "string",
+            name: "outcome",
+            label: "Outcome",
+            description: "Plain text, shown in the outcome section at the end.",
+            ui: {
+              component: "textarea",
+            },
+          },
+          {
             name: "cover_image",
             type: "image",
             label: "Cover Image",
             // upload images to same directory as content file
+            uploadDir: () => "/case-studies/thumbnails/",
+          },
+          {
+            name: "card_image",
+            type: "image",
+            label: "Card Image",
+            description:
+              "Optional. Replaces the cover image on the service page's case-study cards.",
             uploadDir: () => "/case-studies/thumbnails/",
           },
           {
@@ -308,6 +355,13 @@ export default defineConfig({
                 label: "Tall",
               },
             ],
+          },
+          {
+            type: "number",
+            name: "grid_order",
+            label: "Grid Order",
+            description:
+              "Optional. CSS order of this card in the service page's case-study grid (lower comes first).",
           },
           {
             type: "boolean",

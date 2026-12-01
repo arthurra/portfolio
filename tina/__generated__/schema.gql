@@ -5,16 +5,25 @@ scalar Reference
 """"""
 scalar JSON
 
+"""A rich-text document, renderable by TinaMarkdown"""
+scalar RichText
+
 type SystemInfo {
   filename: String!
   title: String
   basename: String!
+  hasReferences: Boolean
   breadcrumbs(excludeExtension: Boolean): [String!]!
   path: String!
   relativePath: String!
   extension: String!
   template: String!
   collection: Collection!
+}
+
+type Folder {
+  name: String!
+  path: String!
 }
 
 type PageInfo {
@@ -79,16 +88,17 @@ type Collection {
   matches: String
   templates: [JSON]
   fields: [JSON]
-  documents(before: String, after: String, first: Float, last: Float, sort: String, filter: DocumentFilter): DocumentConnection!
+  documents(before: String, after: String, first: Float, last: Float, sort: String, filter: DocumentFilter, folder: String): DocumentConnection!
 }
 
-union DocumentNode = Service | Case_study
+union DocumentNode = Service | Case_study | Folder
 
 type ServiceTags {
   name: String
 }
 
 type Service implements Node & Document {
+  layout: String
   active: Boolean
   name: String
   permalink: String
@@ -103,16 +113,16 @@ type Service implements Node & Document {
   _values: JSON!
 }
 
-input BooleanFilter {
-  eq: Boolean
-  exists: Boolean
-}
-
 input StringFilter {
   startsWith: String
   eq: String
   exists: Boolean
   in: [String]
+}
+
+input BooleanFilter {
+  eq: Boolean
+  exists: Boolean
 }
 
 input ServiceTagsFilter {
@@ -130,6 +140,7 @@ input NumberFilter {
 }
 
 input ServiceFilter {
+  layout: StringFilter
   active: BooleanFilter
   name: StringFilter
   permalink: StringFilter
@@ -175,7 +186,11 @@ type Case_studySolutions {
 type Case_study implements Node & Document {
   title: String!
   description: String
+  problem: String
+  role: String
+  outcome: String
   cover_image: String
+  card_image: String
   illustration: String
   color: String
   category: String
@@ -186,6 +201,7 @@ type Case_study implements Node & Document {
   tags: [Case_studyTags]
   size: String
   aspect: String
+  grid_order: Float
   visible: Boolean
   solutions: [Case_studySolutions]
   id: ID!
@@ -223,7 +239,11 @@ input Case_studySolutionsFilter {
 input Case_studyFilter {
   title: StringFilter
   description: StringFilter
+  problem: StringFilter
+  role: StringFilter
+  outcome: StringFilter
   cover_image: ImageFilter
+  card_image: ImageFilter
   illustration: ImageFilter
   color: StringFilter
   category: StringFilter
@@ -234,6 +254,7 @@ input Case_studyFilter {
   tags: Case_studyTagsFilter
   size: StringFilter
   aspect: StringFilter
+  grid_order: NumberFilter
   visible: BooleanFilter
   solutions: Case_studySolutionsFilter
 }
@@ -254,6 +275,7 @@ type Mutation {
   updateDocument(collection: String, relativePath: String!, params: DocumentUpdateMutation!): DocumentNode!
   deleteDocument(collection: String, relativePath: String!): DocumentNode!
   createDocument(collection: String, relativePath: String!, params: DocumentMutation!): DocumentNode!
+  createFolder(collection: String, relativePath: String!): DocumentNode!
   updateService(relativePath: String!, params: ServiceMutation!): Service!
   createService(relativePath: String!, params: ServiceMutation!): Service!
   updateCase_study(relativePath: String!, params: Case_studyMutation!): Case_study!
@@ -276,6 +298,7 @@ input ServiceTagsMutation {
 }
 
 input ServiceMutation {
+  layout: String
   active: Boolean
   name: String
   permalink: String
@@ -310,7 +333,11 @@ input Case_studySolutionsMutation {
 input Case_studyMutation {
   title: String
   description: String
+  problem: String
+  role: String
+  outcome: String
   cover_image: String
+  card_image: String
   illustration: String
   color: String
   category: String
@@ -321,6 +348,7 @@ input Case_studyMutation {
   tags: [Case_studyTagsMutation]
   size: String
   aspect: String
+  grid_order: Float
   visible: Boolean
   solutions: [Case_studySolutionsMutation]
 }

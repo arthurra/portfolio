@@ -7,6 +7,8 @@ export function gql(strings, ...args) {
 }
 export const ServicePartsFragmentDoc = gql`
     fragment ServiceParts on Service {
+  __typename
+  layout
   active
   name
   permalink
@@ -23,9 +25,14 @@ export const ServicePartsFragmentDoc = gql`
     `;
 export const Case_StudyPartsFragmentDoc = gql`
     fragment Case_studyParts on Case_study {
+  __typename
   title
   description
+  problem
+  role
+  outcome
   cover_image
+  card_image
   illustration
   color
   category
@@ -47,6 +54,7 @@ export const Case_StudyPartsFragmentDoc = gql`
   }
   size
   aspect
+  grid_order
   visible
   solutions {
     __typename
@@ -63,6 +71,7 @@ export const ServiceDocument = gql`
       _sys {
         filename
         basename
+        hasReferences
         breadcrumbs
         path
         relativePath
@@ -98,6 +107,7 @@ export const ServiceConnectionDocument = gql`
           _sys {
             filename
             basename
+            hasReferences
             breadcrumbs
             path
             relativePath
@@ -118,6 +128,7 @@ export const Case_StudyDocument = gql`
       _sys {
         filename
         basename
+        hasReferences
         breadcrumbs
         path
         relativePath
@@ -153,6 +164,7 @@ export const Case_StudyConnectionDocument = gql`
           _sys {
             filename
             basename
+            hasReferences
             breadcrumbs
             path
             relativePath
@@ -184,17 +196,28 @@ export function getSdk(requester) {
 }
 import { createClient } from "tinacms/dist/client";
 const generateRequester = (client) => {
-  const requester = async (doc, vars, _options) => {
+  const requester = async (doc, vars, options) => {
+    let url = client.apiUrl;
+    if (options?.branch) {
+      const index = client.apiUrl.lastIndexOf("/");
+      url = client.apiUrl.substring(0, index + 1) + options.branch;
+    }
     const data = await client.request({
       query: doc,
-      variables: vars
-    });
-    return { data: data?.data, query: doc, variables: vars || {} };
+      variables: vars,
+      url
+    }, options);
+    return { data: data?.data, errors: data?.errors, query: doc, variables: vars || {} };
   };
   return requester;
 };
 export const ExperimentalGetTinaClient = () => getSdk(
-  generateRequester(createClient({ url: "http://localhost:4001/graphql", queries }))
+  generateRequester(
+    createClient({
+      url: "https://content.tinajs.io/4.1/content/22468546-c359-4bf1-99e7-d3cf8b6b6284/github/gh-pages",
+      queries
+    })
+  )
 );
 export const queries = (client) => {
   const requester = generateRequester(client);
