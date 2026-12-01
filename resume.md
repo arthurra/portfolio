@@ -62,7 +62,7 @@ permalink: /resume/
           <li>Replaced manual bid leveling with Bid Day, covering Basis of Design setup, PDF quote import, multi-vendor comparison, and exportable selections, designed and shipped as Blazor and Razor components.</li>
           <li>Designed the multi-sided Atlas marketplace, including manufacturer and supplier storefronts, search, professional networking, an activity feed, real-time notifications, and the shell around an embedded chat.</li>
           <li>Designed Configure Assistant, the platform's AI product-recommendation chat, partnering with the AI team on a knowledge-graph backend built on ontoGPT and OpenAI function-calling.</li>
-          <li>Built one design system across the 8-app Configure product suite (2020 to 2025), with about 450 Blazor components and roughly 44,000 lines of hand-authored CSS and SCSS, all in code with no Figma-to-production handoff.</li>
+          <li>Built the design system in code across the Configure suite (2020 to 2025): an SCSS token foundation shared by Blazor and Flask apps, about 25,000 lines of hand-authored CSS and SCSS, and about 450 Blazor views and components, all in code with no Figma-to-production handoff.</li>
         </ul>
         <div class="tag-container">
           <div class="tag">Blazor / Razor</div>
