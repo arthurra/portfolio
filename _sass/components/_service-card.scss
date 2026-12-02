@@ -255,9 +255,10 @@
     }
 
     // Long tag lists wrap onto a second line instead of overflowing the card.
+    // Tags start at the column's left edge so every service's list lines up.
     .tag-container {
       flex-wrap: wrap;
-      justify-content: center;
+      justify-content: flex-start;
       width: 100%;
 
       @include mq(medium) {
