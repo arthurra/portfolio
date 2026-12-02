@@ -22,6 +22,12 @@
     .solution-card__body {
       padding-right: 150%;
       margin-right: -150%;
+
+      // In the stacked layout this pushed the page wider than the screen.
+      @include mq(medium) {
+        padding-right: 0;
+        margin-right: 0;
+      }
     }
   }
 
@@ -56,11 +62,10 @@
 
   &__description {
     @include small-text;
-    text-wrap: balance;
+    text-wrap: pretty;
 
     @include mq(medium) {
       font-size: var(--fs-400);
-      text-wrap: auto;
     }
   }
 

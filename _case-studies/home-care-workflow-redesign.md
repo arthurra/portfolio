@@ -15,7 +15,7 @@ problem: >-
   documentation as the compliance driver.
 role: >-
   I joined Launch Scout's team on AddnAide through my practice, Ryan Arthur
-  Digital, built the discovery boards, wireframed on desktop and at 390 px, and
+  Digital, built the discovery boards, wireframed for desktop and mobile, and
   then designed in the codebase inside AddnAide's existing design system. In my
   649 commits from January 16 to May 1, I wrote 56% of the app's HEEx template
   lines, 32% of its SCSS, and nearly all of its 44 Phoenix LiveView mockup
@@ -32,19 +32,18 @@ cover_image: /assets/images/case-studies/thumbnails/home-care-workflow-redesign-
 category: product design
 services:
   - name: UI Design
-    timeline: Jan to Mar 2026
+    timeline: 4 weeks
     tags:
       - name: Service Blueprints
-      - name: Story Mapping
       - name: Wireframes
       - name: Figma
   - name: Prototyping
-    timeline: Jan to Apr 2026
+    timeline: 4 weeks
     tags:
       - name: LiveView Mockups
       - name: Usability-Test Prototype
   - name: Web Development
-    timeline: Jan to May 2026
+    timeline: 7 weeks
     tags:
       - name: Phoenix LiveView
       - name: HEEx
@@ -68,29 +67,30 @@ solutions:
     description: >-
       AddnAide had already researched with its customers and internal staff
       and brought a profile of pain points by role. I organized them on a
-      FigJam board, then built a story map and three swimlane service
-      blueprints. This one follows an
+      FigJam board, then built three swimlane service blueprints. This one follows an
       appointment from scheduling to a submitted time entry, with what the
       aide and the employer do in the top lanes, what goes wrong in red, and
       what we could do about it in yellow. Two clusters stood out right away,
       the approval loop and location tracking.
     media: /assets/images/case-studies/home-care-workflow-redesign-service-blueprint.png
-  - title: time entry story map
+  - title: visit calendar wireframes
     description: >-
-      The story map laid every state a time entry passes through, from
-      requested to pulled for payroll, next to the actions that move it,
-      including the change-request loop between employer and aide. At our
-      January 23 retro, a developer wrote, "Having a designer is always super
-      helpful," and my ideas for the next round were
-      to bring the whole team into discovery and break it into bite-sized
-      concepts.
-    media: /assets/images/case-studies/home-care-workflow-redesign-time-entry-story-map.png
+      The existing appointments page put a month calendar under budget cards
+      that couldn't explain themselves, and the math broke in five-week
+      months. My first wireframes reworked it into a week view with a budget
+      report underneath, broken down by aide, because, as I noted on the
+      frame, we'd need every aide tied to a client to work out the hours
+      left. The per-aide report stayed a proposal. At our first retro the
+      developers credited this round of wireframes with the team's shared
+      understanding, and one wrote, "Having a designer is always super
+      helpful."
+    media: /assets/images/case-studies/home-care-workflow-redesign-visit-calendar-wireframes.png
   - title: visit timer wireframes
     description: >-
       The aide's dashboard puts the visit timer first, with the verification
       method, a clock-out reminder, and pending visits they can approve, edit,
-      or deny in one tap. I drew it on desktop and at 390 px wide, because aides
-      do this work in the field. My commits from January 23 to February 4 build
+      or deny in one tap. I drew it for desktop and mobile, because aides do
+      this work in the field. My commits from January 23 to February 4 build
       these cards one for one.
     media: /assets/images/case-studies/home-care-workflow-redesign-visit-timer-wireframes.png
   - title: time entry review
@@ -112,20 +112,13 @@ solutions:
       and the screens show the budget bar and location check now living on
       the visit timer.
     media: /assets/images/case-studies/home-care-workflow-redesign-usability-test-prototype.png
-  - title: platform admin wireframes
+  - title: mockup to production
     description: >-
       The multi-tenant platform needed admin areas for funders, services,
       fiscal management providers, agreements, and system alerts. I
-      wireframed them in two rounds, adding search and filters in the second.
-      Edit Funder shows how much one record ties together: contract dates,
-      providers, packages, services, and a region tree. The region tree stayed
-      a proposal; the rest of the funder record shipped on April 8.
-    media: /assets/images/case-studies/home-care-workflow-redesign-platform-admin-wireframes.png
-  - title: mockup to production
-    description: >-
-      From the wireframes I built each admin area as a dev-only LiveView
-      mockup route, so the team could click through real pages before any
-      data existed. On March 18 and 19 I committed mockups for five areas,
+      wireframed them in two rounds, then built each one as a dev-only
+      LiveView mockup route, so the team could click through real pages
+      before any data existed. On March 18 and 19 I committed mockups for five areas,
       and each became a production page between April 3 and May 1, two to six
       weeks later.
     media: /assets/images/case-studies/home-care-workflow-redesign-mockup-to-production.png

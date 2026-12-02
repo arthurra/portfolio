@@ -48,7 +48,7 @@ tags:
   - name: Construction
 visible: true
 size: large
-grid_order: 4
+grid_order: 5
 aspect: tall
 solutions:
   - title: project workspace

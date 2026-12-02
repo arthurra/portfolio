@@ -55,7 +55,7 @@ tags:
   - name: EdTech
 visible: true
 size: featured
-grid_order: 3
+grid_order: 4
 solutions:
   - title: ux audit
     description: >-

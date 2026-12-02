@@ -29,7 +29,7 @@ cover_image: /assets/images/case-studies/thumbnails/supplier-promotions-thumbnai
 category: product design
 services:
   - name: UI Design
-    timeline: Sept 2023 to Mar 2024
+    timeline: 6 weeks
     tags:
       - name: Wireframes
       - name: Mockups
@@ -38,7 +38,7 @@ services:
       - name: Customer Feedback
       - name: In-Browser Mockups
   - name: Web Development
-    timeline: Sept 2023 to Mar 2024
+    timeline: 4 months
     tags:
       - name: HTML (Razor)
       - name: HTML (Jinja)
@@ -54,7 +54,7 @@ tags:
   - name: E-commerce
 visible: true
 size: small
-grid_order: 7
+grid_order: 8
 solutions:
   - title: three kinds of expertise
     description: >-

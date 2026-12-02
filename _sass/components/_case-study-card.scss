@@ -67,6 +67,7 @@
     max-width: 15ch;
     color: var(--color-text-700);
     text-align: end;
+    text-wrap: balance;
     z-index: 2;
 
     @include mq(medium) {
