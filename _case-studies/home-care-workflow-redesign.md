@@ -55,7 +55,7 @@ testimonial: >-
   paid through the Council's programs for older adults.
 cite: "Council on Aging of Southwest Ohio"
 icon: "\U0001F4CB"
-color: yellow
+color: blue
 tags:
   - name: Healthcare
 visible: true

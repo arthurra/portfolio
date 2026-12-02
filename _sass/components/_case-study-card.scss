@@ -162,7 +162,7 @@
         height: auto;
         left: -100%;
         right: auto;
-        transform-origin: center;
+        transform-origin: top;
         scale: 85%;
         translate: 65% calc(var(--space-200) * -1);
       }
@@ -185,7 +185,15 @@
       top: 100%;
       left: 100%;
       rotate: -30deg;
-      translate: -75% -85%;
+      // Sits low and to the right, so the big white title stays on the card's
+      // color rather than on a light screenshot.
+      translate: -58% -52%;
+
+      // The featured card is much shorter on phones, so the screen tucks
+      // further into the corner.
+      @include mq(small) {
+        translate: -42% -30%;
+      }
     }
 
     .case-study-card:hover & {
