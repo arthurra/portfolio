@@ -4,10 +4,14 @@ description: >-
   Seeing data update in real time empowered sales associates to engineer the
   best deals possible.
 problem: >-
-  Institutional pharmacy pricing at Omnicare moved through spreadsheets emailed
-  around the department. Files went stale, edits were hard to trace, and sales
-  associates had no shared place to compare pricing or see the effect of a
-  change in real time.
+  Omnicare supplies pharmacy services to nursing homes and other long-term
+  care facilities, and every account's pricing is a stack of contract terms:
+  brand and generic drugs priced off AWP or WAC with a modifier and a dispense
+  fee, set state by state, plus over-the-counter lists, compounds and special
+  pricing groups. That pricing moved through spreadsheets emailed around the
+  department. Files went stale, edits were hard to trace, and sales associates
+  had no shared place to compare pricing or see the effect of a change in real
+  time.
 role: >-
   I designed the sales analysis tool and shipped the production front end in
   HTML with Slim and Sass, partnering with engineering across the engagement.
@@ -31,11 +35,11 @@ services:
 testimonial: >-
   Providing comprehensive pharmaceutical services to skilled nursing, assisted
   living and other chronic care institutions across the United States
-cite: "Omnicare, a CVS Health company"
+cite: Omnicare
 icon: "\U0001F9EE"
 color: red
 tags:
-  - name: Accounting
+  - name: Healthcare
 visible: true
 size: small
 grid_order: 2
@@ -65,6 +69,20 @@ solutions:
       in real-time. This allowed them to fine-tune prices for their customers
       with increased speed and accuracy.
     media: /assets/images/case-studies/sales-analysis-pricing-summary-expanded.png
+  - title: From Upload to Answer
+    description: >-
+      The whole loop in one pass: start a pricing, upload the account's files,
+      then dial a modifier and watch the variance and grand total update as you
+      type. Sales associates could try a deal structure in seconds instead of
+      rebuilding a spreadsheet.
+    media: /assets/images/case-studies/sales-analysis-sales-analysis-slide.gif
+  - title: Save Scenario Wireframes
+    description: >-
+      Save Scenario lets an associate keep one set of numbers while trying
+      another. I wireframed a Save Scenario flow with numbered steps and notes
+      for the developers: save from the report header, name the scenario, and
+      land back on the file with a confirmation.
+    media: /assets/images/case-studies/sales-analysis-save-scenario-wireframes.png
   - title: Pricing Contract Terms
     description: >-
       When you need to dive into the data, you can drill down to the value for
