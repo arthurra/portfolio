@@ -32,7 +32,7 @@ tags:
   - name: Healthcare
 size: large
 aspect: wide
-grid_order: 8
+grid_order: 9
 visible: true
 solutions:
   - title: generated wireframes
