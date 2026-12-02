@@ -42,7 +42,7 @@ testimonial: >-
   firm of do-ers, experimenters, and change-makers working to break down
   industry silos and create a more collaborative, efficient way to build.
 cite: KLH Engineers
-icon: "\U0001F3D7"
+icon: "\U0001F3D7\uFE0F"
 color: orange
 tags:
   - name: Construction

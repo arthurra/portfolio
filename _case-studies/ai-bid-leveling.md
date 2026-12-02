@@ -44,7 +44,7 @@ testimonial: >-
   Empowering building designers and contractors to easily compare, specify and
   purchase products by connecting them with local suppliers
 cite: "Configure, Inc."
-icon: "\U00002696"
+icon: "\U00002696\uFE0F"
 color: red
 tags:
   - name: Construction
