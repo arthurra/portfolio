@@ -279,10 +279,11 @@
       &[data-color="#{$color}"]:not(.case-study-card--large) {
         background-color: var(--color-#{$color}-300);
 
-        // Same tags as the large tiles: light tint, dark text.
+        // White tags with text in the tile's color, one shade deeper (400)
+        // so small tag text clears 4.5:1 on white.
         .tag {
-          color: var(--color-text-700);
-          background-color: var(--color-#{$color}-100);
+          color: var(--color-#{$color}-400);
+          background-color: #fff;
         }
       }
     }
