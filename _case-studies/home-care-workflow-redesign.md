@@ -59,9 +59,8 @@ color: yellow
 tags:
   - name: Healthcare
 visible: true
-size: large
+size: featured
 grid_order: 1
-aspect: wide
 solutions:
   - title: service blueprint
     description: >-
