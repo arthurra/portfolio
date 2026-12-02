@@ -278,6 +278,12 @@
       // coming later in the file lets this one win.
       &[data-color="#{$color}"]:not(.case-study-card--large) {
         background-color: var(--color-#{$color}-300);
+
+        // Same tags as the large tiles: light tint, dark text.
+        .tag {
+          color: var(--color-text-700);
+          background-color: var(--color-#{$color}-100);
+        }
       }
     }
     align-items: start;
