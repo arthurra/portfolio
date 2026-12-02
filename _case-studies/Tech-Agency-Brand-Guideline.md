@@ -3,20 +3,19 @@ title: Tech Agency Brand Guide
 description: >-
   This project presents a brand concept for Launch Scout, a tech agency focused
   on custom software solutions. The core of the brand identity is a logo that
-  blends a spaceship and an eye. Although it wasn't ultimately selected, it was
-  a strong contender for the final design.
+  blends a spaceship and an eye. The concept wasn't selected.
 problem: >-
   Launch Scout, a tech agency building custom software, needed a brand identity
   that read as both credible and creative. The work called for a logo system,
   type, color, and the guidelines to keep it consistent across digital and
   print.
 role: >-
-  I designed the brand concept end to end, from the logomark and the logotype
-  set in a modified Gilroy ExtraBold to the alignment and layout variations, the
-  color system, and the typographic hierarchy and applications.
+  I designed the logo concept and the brand guide around it, from the logomark
+  and the logotype set in a modified Gilroy ExtraBold to the alignment and
+  layout variations, the color system, the typographic hierarchy, and the
+  application mockups.
 outcome: >-
-  The concept was a strong contender for the final brand but wasn't ultimately
-  selected.
+  The concept wasn't selected, and Launch Scout kept its existing wordmark.
 cover_image: >-
   /assets/images/case-studies/thumbnails/tech-agency-brand-guidelines-thumbnial.webp
 illustration: >-
@@ -25,7 +24,7 @@ color: purple
 category: branding
 services:
   - name: Brand Identity
-    timeline: 2 weeks
+    timeline: 1 week
     tags:
       - name: Brand Guide
       - name: Visual Identity
@@ -40,79 +39,46 @@ visible: true
 solutions:
   - title: Logo
     description: >-
-      The logo concept for Launch Scout is a visual distillation of the
-      company's name and mission. The logomark, a combination of a spaceship and
-      an eye, is a deliberate choice. The spaceship represents the "launching"
-      of innovative new ideas and custom software solutions, while the eye
-      symbolizes the "scouting" for problems and opportunities within the tech
-      landscape. This dual-meaning mark creates a memorable and distinctive
-      brand asset. The accompanying logotype, a modified version of Gilroy
-      ExtraBold, was selected for its clean, geometric forms that project a
-      sense of modernity and stability.
+      The logomark combines a spaceship and an eye. The spaceship stands for
+      launching new ideas and custom software, and the eye for scouting the
+      problems and opportunities worth solving. I paired it with a logotype in
+      a modified Gilroy ExtraBold, chosen for its clean, geometric forms.
     media: /assets/images/case-studies/launch-scout-logo.png
   - title: Alignment
     description: >-
-      I meticulously defined the alignment and whitespace to ensure the logo
-      maintains its integrity and impact across all applications. The inclusion
-      of horizontal, vertical, and knockout variations demonstrates a
-      forward-thinking approach, ensuring the brand is versatile and adaptable
-      to any platform or medium.
+      I aligned the wordmark to the center circle of the logomark and set the
+      clear space around the logo to a square the size of the capital S, so the
+      mark keeps its breathing room wherever it lands.
     media: /assets/images/case-studies/launch-scout-alignment.png
   - title: Layout Variations
     description: >-
-      I developed a series of horizontal and vertical logo layouts to ensure
-      that the Launch Scout brand can be effectively represented in any space,
-      whether it's the narrow masthead of a website, the circular profile icon
-      on social media, or a tall banner ad. This isn't just a matter of
-      aesthetics; it's a strategic decision that guarantees the brand's
-      visibility and impact across all platforms, from digital to print.
+      I drew horizontal and vertical lockups in full color and in knockout, so
+      the logo fits a narrow website header, a square social avatar, or a tall
+      banner without being squeezed.
     media: /assets/images/case-studies/launch-scout-layout.png
   - title: Color Palette
     description: >-
-      The color palette was strategically chosen to reinforce Launch Scout's
-      brand identity. We anchored the palette with a deep purple and navy, which
-      are associated with innovation, authority, and professionalism. These core
-      colors establish a foundation of trust and expertise, crucial for a tech
-      agency. To inject a sense of dynamism and creativity, we introduced a
-      secondary palette of vibrant hues like yellow, fuchsia, and coral. These
-      colors are used as accents to highlight key information and create visual
-      interest without compromising the brand's professional tone. 
+      Purple and navy anchor the palette and carry the brand's credibility. A
+      secondary set of yellow, fuchsia, coral, seafoam, blue, and indigo brings
+      energy to accents and highlights without taking over.
     media: /assets/images/case-studies/launch-scout-colors.png
   - title: Color Combinations
     description: >-
-      The palette is designed to be a strategic balance of opposing forces. The
-      use of deep primary colors like purple and navy establishes a credible and
-      professional foundation, essential for a trustworthy tech agency. This
-      serious tone is then complemented by the introduction of vibrant secondary
-      accents, such as yellow, fuchsia, and coral. This combination creates a
-      sophisticated and approachable brand, demonstrating that Launch Scout is
-      both an authoritative leader and a creative, dynamic partner in the custom
-      software space.
+      I set the mark on each palette color, as filled tiles and as standalone
+      icons in every color.
     media: /assets/images/case-studies/launch-scout-combinations.png
   - title: Typography
     description: >-
-      The typographic system was designed to create a clear visual hierarchy and
-      project a confident, modern tone. We chose Gilroy ExtraBold for titles to
-      give them weight and prominence, immediately grabbing the reader's
-      attention. Gilroy Light was used for subtitles to provide a sense of
-      sophistication and visual relief, guiding the eye smoothly through the
-      content. For body copy, I selected Inter Medium, a highly readable
-      sans-serif font optimized for digital screens. The deliberate pairing of
-      these fonts ensures that the brand's messaging is not only visually
-      consistent but also effortlessly legible, communicating expertise and
-      attention to detail at every level.
+      Gilroy ExtraBold sets the headlines, Gilroy Light the subtitles, and
+      Inter Medium the body copy. The two Gilroy weights give the hierarchy
+      its contrast, and Inter keeps longer passages easy to read on screen.
     media: /assets/images/case-studies/launch-scout-typography.png
   - title: Applications
     description: >-
-      The application mockups were created to illustrate the brand's cohesive
-      presence in the real world. By displaying the logo on various materials,
-      including stationery, business cards, outdoor signage, and mugs, I
-      demonstrate the adaptability and strength of the visual identity. This
-      section serves as a proof of concept, demonstrating how the brand extends
-      beyond the digital realm and can be consistently and effectively applied
-      across various touchpoints. This level of detail in brand application
-      reassures clients that the visual solution is not just an idea but a
-      practical and well-thought-out system built for long-term success.
+      To see the concept in use, I placed the logo on mockups of stationery,
+      business cards, outdoor and sidewalk signs, a roll-up banner, mugs, and a
+      hoodie. They are presentation mockups for a concept that wasn't chosen,
+      not materials that were produced.
     media: /assets/images/case-studies/launch-scout-applications.png
 ---
 
