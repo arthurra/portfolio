@@ -41,7 +41,7 @@ tags:
   - name: Technology
 visible: true
 size: small
-grid_order: 6
+grid_order: 13
 solutions:
   - title: Blockchain Summary
     description: >-

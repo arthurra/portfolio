@@ -38,7 +38,7 @@ tags:
   - name: Accounting
 visible: true
 size: small
-grid_order: 1
+grid_order: 2
 solutions:
   - title: Pricing List
     description: >-
