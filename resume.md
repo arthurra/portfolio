@@ -38,7 +38,7 @@ permalink: /resume/
         <ul class="u-mb-300">
           <li>Led discovery for a private-pay pilot, a new line of business for AddnAide's home-healthcare platform, from kickoff to a clickable product in 3 weeks. Real users logged into the prototype for remote testing recorded in PostHog.</li>
           <li>Before the pilot, redesigned AddnAide's time-entry, review, and admin workflows, shipping every mockup as a full-fidelity Phoenix LiveView prototype, mobile-first for aides in the field, with EVV and compliance flows built so the compliant path is the easy path.</li>
-          <li>Cut 128 user stories to 49 must-haves using success metrics set with the client in discovery, then estimated each one from the existing code. The pilot landed at about 235 hours against 240 contracted.</li>
+          <li>Cut the pilot to 48 required cards of 53 with a boundary rule I wrote and applied card by card with the client, then estimated each one from the existing code: a 237.5-hour midpoint against 240 developer hours.</li>
           <li>Built 17 Phoenix LiveView screens in 5 days from 27 generated HTML wireframes, which were regenerated 9 times in 8 days. Wireframes, estimates, and tests all came from the same user story.</li>
           <li>Had a draft ready each morning from a Claude Code pipeline of 7 AI agents and skills, linked to the project board via MCP. People made every decision and sent all client work.</li>
           <li>Won a NASA Tournament Lab challenge with a ground control station interface that let one operator monitor and control multiple autonomous aircraft.</li>
