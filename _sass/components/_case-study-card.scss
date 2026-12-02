@@ -62,6 +62,13 @@
     }
   }
 
+  // Tags sit above the thumbnail, like the title, when a large screen reaches
+  // the bottom of the card.
+  .tag-container {
+    position: relative;
+    z-index: 2;
+  }
+
   &__title {
     position: relative;
     max-width: 15ch;
@@ -129,15 +136,29 @@
       transform-origin: top;
     }
 
+    // Sized by height so a landscape screen fills a tall card the way it fills
+    // a wide one; a portrait thumbnail comes out about as wide as the card.
     .case-study-card--large[data-aspect="tall"] & {
-      translate: 50% 25%;
+      width: auto;
+      max-width: none;
+      height: 75%;
+      // Offset by the card's width, not the image's, so portrait and
+      // landscape thumbnails land in the same spot, clear of the title.
+      left: -45%;
+      translate: 0 8%;
 
       @include mq(medium) {
         scale: 1;
-        translate: 85% 0;
+        left: -15%;
+        translate: 0 0;
       }
 
+      // On phones the tall card spans the row like a wide one, so size it by
+      // width again.
       @include mq(small) {
+        width: 100%;
+        height: auto;
+        left: -100%;
         scale: 85%;
         translate: 65% calc(var(--space-200) * -1);
       }

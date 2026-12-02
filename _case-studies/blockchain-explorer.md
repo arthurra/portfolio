@@ -55,7 +55,7 @@ tags:
   - name: Web3
 visible: true
 size: small
-grid_order: 11
+grid_order: 12
 solutions:
   - title: layout exploration
     description: >-
