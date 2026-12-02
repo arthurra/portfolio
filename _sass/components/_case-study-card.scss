@@ -97,6 +97,14 @@
       object-fit: contain;
     }
 
+    // On the narrowest phones the cards shrink and the title wraps higher,
+    // so a smaller illustration tucked into the corner keeps it off the title.
+    @media only screen and (max-width: 24em) {
+      scale: 50%;
+      top: 0;
+      left: -4rem;
+    }
+
     .case-study-card:hover & {
       rotate: -5deg;
       scale: 1.15;
