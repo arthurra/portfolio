@@ -17,7 +17,7 @@ role: >-
   system I built, and I wrote nearly all of the app's CSS, including contrast
   fixes to the color tokens. I documented it in a living style guide inside
   the app for the developers, who connected the screens to data in the
-  production pages. User testing sessions shaped the work along the way.
+  production pages.
 outcome: >-
   Configure secured over $1.5M in funding within its first year of development
   and earned industry buy-in from leaders including Autodesk.
@@ -28,7 +28,6 @@ services:
     timeline: 12 months
     tags:
       - name: In-App Mockups
-      - name: User Testing
       - name: Design Tokens
       - name: Living Style Guide
   - name: Web Development
@@ -43,13 +42,13 @@ testimonial: >-
   firm of do-ers, experimenters, and change-makers working to break down
   industry silos and create a more collaborative, efficient way to build.
 cite: KLH Engineers
-icon: "\U0001F3D7"
+icon: "\U0001F3D7\uFE0F"
 color: orange
 tags:
   - name: Construction
 visible: true
 size: large
-grid_order: 3
+grid_order: 5
 aspect: tall
 solutions:
   - title: project workspace

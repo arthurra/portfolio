@@ -1,0 +1,12 @@
+<svg width="280" height="280" viewBox="0 0 280 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+<!-- A price tag tilted up and to the right, sized like the other small-card art so it bleeds past the top left and stays clear of the title. -->
+<g transform="translate(138,120) rotate(-40) translate(-120,-100)">
+<path d="M44,60L120,20L224,20C232.837,20 240,27.163 240,36L240,164C240,172.837 232.837,180 224,180L120,180L44,140C36.268,135.93 36,128 36,120L36,80C36,72 36.268,64.07 44,60Z" style="fill:rgb(120,30,118);" transform="translate(-16,8)"/>
+        <path d="M44,60L120,20L224,20C232.837,20 240,27.163 240,36L240,164C240,172.837 232.837,180 224,180L120,180L44,140C36.268,135.93 36,128 36,120L36,80C36,72 36.268,64.07 44,60Z" style="fill:rgb(250,206,248);" transform="translate(-24,0)"/>
+        <circle cx="52" cy="100" r="14" style="fill:rgb(120,30,118);"/>
+        <circle cx="52" cy="100" r="7" style="fill:white;"/>
+        <circle cx="128" cy="70" r="16" style="fill:rgb(196,72,192);"/>
+        <circle cx="184" cy="130" r="16" style="fill:rgb(196,72,192);"/>
+        <path d="M187.5,52.5C190.5,55.5 190.5,60.5 187.5,63.5L135.5,140.5C132.5,143.5 127.5,143.5 124.5,140.5C121.5,137.5 121.5,132.5 124.5,129.5L176.5,52.5C179.5,49.5 184.5,49.5 187.5,52.5Z" style="fill:rgb(196,72,192);"/>
+</g>
+</svg>

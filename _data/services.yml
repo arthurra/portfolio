@@ -18,8 +18,8 @@
     - name: html
     - name: css
     - name: javascript
-    - name: webflow
-    - name: wordpress
+    - name: phoenix liveview
+    - name: claude code
 - name: Logo Design
   category: branding
   tags:

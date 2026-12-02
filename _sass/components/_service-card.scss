@@ -22,6 +22,7 @@
   &__title {
     max-width: 75%;
     text-align: end;
+    text-wrap: balance;
   }
 
   &__illustration {
@@ -188,6 +189,10 @@
     @include mq(small) {
       flex-wrap: wrap;
       justify-content: center;
+      // Longer values ("1 to 2 weeks per sprint") wrap instead of widening the page.
+      white-space: normal;
+      text-align: center;
+      text-wrap: balance;
     }
 
     &::before {
@@ -249,8 +254,12 @@
       }
     }
 
+    // Long tag lists wrap onto a second line instead of overflowing the card.
+    // Tags start at the column's left edge so every service's list lines up.
     .tag-container {
-      width: 50%;
+      flex-wrap: wrap;
+      justify-content: flex-start;
+      width: 100%;
 
       @include mq(medium) {
         grid-area: tags;

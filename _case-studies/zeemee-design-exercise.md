@@ -54,8 +54,9 @@ color: purple
 tags:
   - name: EdTech
 visible: true
-size: featured
-grid_order: 2
+size: large
+aspect: wide
+grid_order: 1
 solutions:
   - title: ux audit
     description: >-

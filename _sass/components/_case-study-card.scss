@@ -62,11 +62,19 @@
     }
   }
 
+  // Tags sit above the thumbnail, like the title, when a large screen reaches
+  // the bottom of the card.
+  .tag-container {
+    position: relative;
+    z-index: 2;
+  }
+
   &__title {
     position: relative;
     max-width: 15ch;
     color: var(--color-text-700);
     text-align: end;
+    text-wrap: balance;
     z-index: 2;
 
     @include mq(medium) {
@@ -96,6 +104,14 @@
       object-fit: contain;
     }
 
+    // On the narrowest phones the cards shrink and the title wraps higher,
+    // so a smaller illustration tucked into the corner keeps it off the title.
+    @media only screen and (max-width: 24em) {
+      scale: 50%;
+      top: 0;
+      left: -4rem;
+    }
+
     .case-study-card:hover & {
       rotate: -5deg;
       scale: 1.15;
@@ -120,15 +136,33 @@
       transform-origin: top;
     }
 
+    // Sized by height so a landscape screen fills a tall card the way it fills
+    // a wide one; a portrait thumbnail comes out about as wide as the card.
     .case-study-card--large[data-aspect="tall"] & {
-      translate: 50% 25%;
+      width: auto;
+      max-width: none;
+      height: 75%;
+      // Anchored by its right edge, so only the screen's top right corner
+      // shows, whether the thumbnail is portrait or landscape.
+      left: auto;
+      right: 22%;
+      transform-origin: top right;
+      translate: 0 12%;
 
       @include mq(medium) {
         scale: 1;
-        translate: 85% 0;
+        right: 35%;
+        translate: 0 0;
       }
 
+      // On phones the tall card spans the row like a wide one, so size it by
+      // width again.
       @include mq(small) {
+        width: 100%;
+        height: auto;
+        left: -100%;
+        right: auto;
+        transform-origin: top;
         scale: 85%;
         translate: 65% calc(var(--space-200) * -1);
       }
@@ -148,10 +182,18 @@
     }
 
     .case-study-card--featured & {
-      top: 100%;
+      top: 95%;
       left: 100%;
       rotate: -30deg;
-      translate: -75% -85%;
+      // Sits low and to the right, so the big white title stays on the card's
+      // color rather than on a light screenshot.
+      translate: -58% -52%;
+
+      // The featured card is much shorter on phones, so the screen tucks
+      // further into the corner.
+      @include mq(small) {
+        translate: -42% -30%;
+      }
     }
 
     .case-study-card:hover & {
@@ -229,12 +271,30 @@
   &--featured {
     grid-column: span 2;
     grid-row: span 2;
+
+    // A deeper shade than the other cards, so the big white title clears 3:1.
+    @each $color, $shade in $colors {
+      // :not() matches the specificity of the shared color rule above, and
+      // coming later in the file lets this one win.
+      &[data-color="#{$color}"]:not(.case-study-card--large) {
+        background-color: var(--color-#{$color}-300);
+
+        // White tags with text in the tile's color, one shade deeper (400)
+        // so small tag text clears 4.5:1 on white.
+        .tag {
+          color: var(--color-#{$color}-400);
+          background-color: #fff;
+        }
+      }
+    }
     align-items: start;
     justify-content: start;
     padding: var(--space-200);
     background-image: url(../images/topo-contour.svg);
     background-size: 600px 600px;
     background-blend-mode: overlay;
+    // Lets the title size itself to the card (cqi units below).
+    container-type: inline-size;
 
     @include mq(small) {
       aspect-ratio: unset;
@@ -242,14 +302,16 @@
 
     .case-study-card__title {
       @include h2;
-      font-size: var(--fs-900);
+      // Capped by the card's width so the longest word ("WORKFLOW") still fits
+      // on narrow cards; on desktop the cap never applies.
+      font-size: min(var(--fs-900), 19cqi);
       line-height: 0.9;
       text-align: start;
       text-shadow: var(--text-shadow-700);
       color: #fff;
 
       @include mq(small) {
-        font-size: var(--fs-800);
+        font-size: min(var(--fs-800), 19cqi);
       }
     }
   }
