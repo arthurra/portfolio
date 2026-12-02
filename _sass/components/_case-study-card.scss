@@ -269,6 +269,8 @@
     background-image: url(../images/topo-contour.svg);
     background-size: 600px 600px;
     background-blend-mode: overlay;
+    // Lets the title size itself to the card (cqi units below).
+    container-type: inline-size;
 
     @include mq(small) {
       aspect-ratio: unset;
@@ -276,14 +278,16 @@
 
     .case-study-card__title {
       @include h2;
-      font-size: var(--fs-900);
+      // Capped by the card's width so the longest word ("WORKFLOW") still fits
+      // on narrow cards; on desktop the cap never applies.
+      font-size: min(var(--fs-900), 19cqi);
       line-height: 0.9;
       text-align: start;
       text-shadow: var(--text-shadow-700);
       color: #fff;
 
       @include mq(small) {
-        font-size: var(--fs-800);
+        font-size: min(var(--fs-800), 19cqi);
       }
     }
   }
