@@ -51,7 +51,7 @@ tags:
   - name: AI
 visible: true
 size: large
-grid_order: 10
+grid_order: 12
 aspect: tall
 solutions:
   - title: skinny mvp

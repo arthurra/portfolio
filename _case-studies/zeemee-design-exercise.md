@@ -56,7 +56,7 @@ tags:
 visible: true
 size: large
 aspect: wide
-grid_order: 4
+grid_order: 1
 solutions:
   - title: ux audit
     description: >-
