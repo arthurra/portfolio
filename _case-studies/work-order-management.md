@@ -40,7 +40,7 @@ tags:
   - name: Manufacturing
 visible: true
 size: large
-grid_order: 4
+grid_order: 12
 aspect: wide
 solutions:
   - title: jobs list
