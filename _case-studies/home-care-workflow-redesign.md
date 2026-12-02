@@ -60,7 +60,7 @@ tags:
   - name: Healthcare
 visible: true
 size: featured
-grid_order: 1
+grid_order: 4
 solutions:
   - title: service blueprint
     description: >-

@@ -42,7 +42,7 @@ icon: "\U0001F6A6"
 color: blue
 visible: true
 size: small
-grid_order: 9
+grid_order: 11
 solutions:
   - title: Bus Detective search
     description: >-

@@ -43,7 +43,7 @@ tags:
   - name: Construction
 visible: true
 size: small
-grid_order: 13
+grid_order: 7
 solutions:
   - title: user story map
     description: >-

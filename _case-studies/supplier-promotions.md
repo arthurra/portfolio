@@ -54,7 +54,7 @@ tags:
   - name: E-commerce
 visible: true
 size: small
-grid_order: 7
+grid_order: 9
 solutions:
   - title: three kinds of expertise
     description: >-
