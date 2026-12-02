@@ -33,14 +33,14 @@ cover_image: /assets/images/case-studies/thumbnails/design-sprints-thumbnail.png
 category: product design
 services:
   - name: UI Design
-    timeline: 1 to 3 weeks per sprint
+    timeline: 1 to 2 weeks per sprint
     tags:
       - name: Story Mapping
       - name: Journey Mapping
       - name: UI Flow Outline
       - name: Wireframes
   - name: Prototyping
-    timeline: Within each sprint
+    timeline: About 1 week per sprint
     tags:
       - name: Adobe XD
       - name: Figma
@@ -51,6 +51,10 @@ services:
       - name: SCSS
       - name: Design Tokens
       - name: Accessibility
+testimonial_heading: In the client's words
+testimonial: >-
+  Everyone or no one is currently managing the calendar.
+cite: "IPC's event process documentation, before the sprint"
 icon: "\U0001F4DD"
 color: green
 tags:
@@ -60,7 +64,7 @@ tags:
   - name: Supply Chain
 visible: true
 size: small
-grid_order: 10
+grid_order: 3
 solutions:
   - title: story map
     description: >-

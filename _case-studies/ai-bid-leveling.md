@@ -27,14 +27,14 @@ cover_image: /assets/images/case-studies/thumbnails/ai-bid-leveling-thumbnail.pn
 category: product design
 services:
   - name: UI Design
-    timeline: 4 months
+    timeline: 6 weeks
     tags:
       - name: UI Flow Outline
       - name: Wireframes
       - name: MVP Scoping
       - name: Figma
   - name: Web Development
-    timeline: 4 months
+    timeline: 5 months
     tags:
       - name: HTML (Razor)
       - name: CSS
@@ -51,15 +51,18 @@ tags:
   - name: AI
 visible: true
 size: large
-grid_order: 11
+grid_order: 12
 aspect: wide
 solutions:
   - title: skinny mvp
     description: >-
-      On December 4, 2024, I wireframed Bid Day twice. A 22-frame extended set
-      covered projects, the Basis of Design, and manual entry forms. Next to it
-      I made an 8-frame skinny MVP that does one job: import quotes, process
-      them, review them, and pick the winners.
+      Before drawing the whole product, I asked what a contractor needs on
+      bid day and nothing more. The answer was a short path: bring in the
+      quotes, let the system read them, check what it found, and pick a winner
+      for each line. I wireframed that path as a skinny MVP right next to a
+      fuller version with projects, the Basis of Design, and manual entry, so
+      the team could see what we'd be putting off and agree on what to build
+      first.
     media: /assets/images/case-studies/ai-bid-leveling-skinny-mvp.png
   - title: comparison exploration
     description: >-

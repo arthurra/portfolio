@@ -6,6 +6,8 @@
   line-height: 1.6;
   letter-spacing: normal;
   text-transform: none;
+  // Avoids orphans and ragged endings. Firefox ignores it and wraps normally.
+  text-wrap: pretty;
 }
 
 body {
