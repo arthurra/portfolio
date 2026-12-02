@@ -271,6 +271,15 @@
   &--featured {
     grid-column: span 2;
     grid-row: span 2;
+
+    // A deeper shade than the other cards, so the big white title clears 3:1.
+    @each $color, $shade in $colors {
+      // :not() matches the specificity of the shared color rule above, and
+      // coming later in the file lets this one win.
+      &[data-color="#{$color}"]:not(.case-study-card--large) {
+        background-color: var(--color-#{$color}-300);
+      }
+    }
     align-items: start;
     justify-content: start;
     padding: var(--space-200);
