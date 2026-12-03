@@ -34,7 +34,7 @@ solutions:
     description: 'KLH reviewed the flow outline, numbered the areas to build first, and pointed out missing features like analytics, an activity feed, and purchase orders. We scoped the project using the same document we designed from, so nothing was missed.'
     media: /assets/images/case-studies/atlas-design-sprint-client-priorities.png
   - title: wireframes
-    description: 'Low-fidelity wireframes gave every screen in the flow a desktop and a mobile layout before any visual design. Keeping them gray and structural kept the conversations with KLH focused on what each screen does, not what it looks like.'
+    description: 'Low-fidelity wireframes provided both desktop and mobile layouts for every screen before adding any visual design. By keeping them simple and gray, we focused discussions with KLH on each screen''s function instead of its appearance.'
     media: /assets/images/case-studies/atlas-design-sprint-wireframes.png
   - title: mobile wireframes
     description: 'Every detail page also got a mobile layout, so the people on a quote could keep up away from their desks. On a phone, a quote splits into overview, products, and comments tabs, with the main sections one tap away.'
