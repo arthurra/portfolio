@@ -49,7 +49,7 @@ solutions:
     description: 'The activity feed addresses KLH''s feedback from the flow outline. New quotes, added products, and related questions all appear in one stream, and answers like "what''s the power draw on that?" are shown next to the product instead of buried in email.'
     media: /assets/images/case-studies/atlas-design-sprint-activity-feed-mockup.png
   - title: style guide
-    description: 'A visual style guide documented the color palette, typography, icons, and UI elements from buttons to alerts, so the design language could stay consistent as Atlas grew from 15 mockups into a full product.'
+    description: 'A visual style guide recorded the color palette, typography, icons, and UI elements from buttons to alerts. This helped keep the design language consistent as Atlas grew from 15 mockups into a full product.'
     media: /assets/images/case-studies/atlas-design-sprint-style-guide.png
 ---
 
