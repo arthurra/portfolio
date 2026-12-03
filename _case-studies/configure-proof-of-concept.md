@@ -35,7 +35,7 @@ solutions:
     description: 'In Configure, everything starts with a project. The workspace gathers a project''s products, requests, and quotes in one place. Each request lists its collaborators and vendors up front, making it clear who is involved.'
     media: /assets/images/case-studies/configure-proof-of-concept-project-workspace.png
   - title: product search
-    description: 'Contractors search a live catalog by keyword, product series, and distance from the job site. Spec sheets and Revit files download straight from a result card, which used to mean finding the right rep and waiting on an email.'
+    description: 'Contractors can search a live catalog by keyword, product series, and distance from the job site. Spec sheets and Revit files are available for direct download from each result card. Before, this meant finding the right rep and waiting for an email.'
     media: /assets/images/case-studies/configure-proof-of-concept-product-search.png
   - title: product details
     description: 'A product page carries the manufacturer''s full description, attribute tables, equipment tags, and unit pricing on one screen. This is the same information that once lived across PDF catalogs, now structured and searchable.'
