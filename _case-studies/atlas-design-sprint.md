@@ -28,7 +28,7 @@ solutions:
     description: 'Story mapping sessions with KLH''s estimators, designers, and vendor experts broke down the Atlas concept into all the tasks the marketplace needed. Each user group had its own map, and tasks were organized into prioritized releases for the first six months of development. The map ended with 14 outcomes that defined the sprint''s success.'
     media: /assets/images/case-studies/atlas-design-sprint-user-story-map.png
   - title: ui flow outline
-    description: 'The story map became a UI flow outline naming every screen in Atlas and the actions that carry a user between them. Iterating on a workflow here costs minutes instead of development sprints, so we could test and discard ideas quickly before drawing a single screen.'
+    description: 'The story map turned into a UI flow outline that listed every screen in Atlas and the actions connecting them. Making changes at this stage took only minutes, so we could quickly test and drop ideas before designing any screens.'
     media: /assets/images/case-studies/atlas-design-sprint-ui-flow-outline.png
   - title: client priorities
     description: 'KLH marked up the flow outline themselves, numbering the areas to build first and calling out what was missing, like analytics, an activity feed, and purchase orders. Scoping happened on the same artifact we designed from, so nothing got lost in translation.'
