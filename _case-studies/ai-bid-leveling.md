@@ -37,7 +37,7 @@ solutions:
     description: 'Before designing the full product, I focused on what a contractor actually needs on bid day. The process was simple: upload the quotes, let the system read them, check the results, and pick a winner for each line. I wireframed this as a skinny MVP alongside a more complete version with projects, the Basis of Design, and manual entry, so the team could see what we were postponing and agree on what to build first.'
     media: /assets/images/case-studies/ai-bid-leveling-skinny-mvp.png
   - title: comparison exploration
-    description: 'I worked through six rounds of the comparison model in Figma. An early matrix put equipment tags in rows and vendors in columns, and a later round tried a drill-in per tag that listed every vendor''s price for one item. The drill-in was dropped, and the matrix is what shipped.'
+    description: 'I went through six rounds of the comparison model in Figma. Early on, I used a matrix with equipment tags as rows and vendors as columns. Later, I tried a drill-in for each tag to show every vendor''s price for one item, but we dropped that idea. The matrix is what shipped.'
     media: /assets/images/case-studies/ai-bid-leveling-comparison-exploration.png
   - title: price score
     description: 'The December wireframes rated each vendor''s product with a Price Score slider, from Average to Very Good, and price-rank arrows in the matrix. Red chips flagged where a quote strayed from the schedule, like a unit quoted at 8000 CFM or with gas heat. Those chips turned out to be the part worth keeping.'
