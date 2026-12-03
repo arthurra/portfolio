@@ -47,7 +47,7 @@ solutions:
     description: 'A request collects the documents, deadline, and collaborators for a need into one form. What was once an email thread with attachments is now a trackable record with a due date.'
     media: /assets/images/case-studies/configure-proof-of-concept-create-a-request.png
   - title: request details
-    description: 'Vendors answer a request with quotes that all land in the same thread. Status flags make the state of each quote readable at a glance, and the original ask stays pinned at the top, so a months-long procurement conversation lives in one place instead of an inbox.'
+    description: 'Vendors respond to a request with quotes that all appear in the same thread. Status flags make each quote''s state easy to see, and the original request stays pinned at the top. This keeps a months-long procurement conversation in one place instead of scattered across emails.'
     media: /assets/images/case-studies/configure-proof-of-concept-request-details.png
   - title: quote details
     description: 'A quote breaks down its products, additional line items, and package pricing, with approve and reject actions right on the page. Comparing vendors stopped meaning reconciling differently formatted PDFs by hand.'
