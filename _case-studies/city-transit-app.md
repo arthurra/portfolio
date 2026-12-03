@@ -37,7 +37,7 @@ solutions:
     description: 'Each stop displays the next buses on a simple timeline. Live predictions show how many minutes away the bus is, and if Metro isn''t tracking a bus yet, it says "scheduled" so riders know what to expect.'
     media: /assets/images/case-studies/city-transit-bus-detective-arrivals.png
   - title: favorite stops
-    description: 'Most riders use the same few stops every day. A heart on any result saves it to Favorite Stops, one tap from the home screen.'
+    description: 'Most riders use the same stops every day. Tapping the heart on any result saves it to Favorite Stops, making it just one tap away from the home screen.'
     media: /assets/images/case-studies/city-transit-bus-detective-favorites.png
   - title: city transit dashboard
     description: 'For the grant bid, the same idea grew to the whole city. The dashboard shows the next departures nearby for buses, the streetcar and Red Bike, and a timeline compares the ways to reach a popular destination.'
