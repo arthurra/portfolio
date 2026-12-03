@@ -52,7 +52,7 @@ solutions:
     description: Each stop lists every line that serves it and lets riders buy their fare before the bus arrives.
     media: /assets/images/case-studies/city-transit-bus-stop.png
   - title: stop schedule
-    description: 'Scrolling down after picking a line shows its upcoming arrivals, carrying Bus Detective''s timeline into the new app.'
+    description: 'After you pick a line, scrolling down shows its upcoming arrivals, bringing Bus Detective''s timeline feature into the new app.'
     media: /assets/images/case-studies/city-transit-stop-schedule.png
 ---
 
