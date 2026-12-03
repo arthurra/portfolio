@@ -50,7 +50,7 @@ solutions:
     description: 'Each address on the chain has its own page that shows all its activity, including a full transaction history. Color cues separate different transaction types, and links let users explore each block, transaction, and address as they go.'
     media: /assets/images/case-studies/blockchain-address-transactions.png
   - title: token transfers
-    description: 'One transaction can hold several token transfers. I grouped them into a single ledger so nobody has to dig for them, and each group expands to the full list or collapses to save space.'
+    description: A single transaction can include several token transfers. I grouped these into one ledger so users don't have to search for them. Each group can expand to show the full list or collapse to save space.
     media: /assets/images/case-studies/blockchain-address-tokens.png
   - title: token holdings
     description: 'Each address also breaks down the tokens it holds. The list can be searched, which matters for addresses holding a long list of tokens.'
