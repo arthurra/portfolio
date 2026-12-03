@@ -53,7 +53,7 @@ solutions:
     description: 'A quote lists its products, extra line items, and package pricing, with approve and reject actions right on the page. Comparing vendors no longer means manually reconciling differently formatted PDFs.'
     media: /assets/images/case-studies/configure-proof-of-concept-quote-details.png
   - title: vendor product management
-    description: 'Vendors maintain their own catalog through a built-in PIM, with tabs for attributes, configurations, rules, accessories, and applications. Accurate data comes straight from the source, and the same records power the configurator''s rules.'
+    description: 'Vendors manage their own catalog using a built-in PIM, with tabs for attributes, configurations, rules, accessories, and applications. Accurate data comes directly from the source, and these records also drive the configurator''s rules.'
     media: /assets/images/case-studies/configure-proof-of-concept-vendor-product-management.png
 ---
 
