@@ -44,7 +44,7 @@ solutions:
     description: 'New blocks appear on the home page as they''re mined, and each new transaction fades in at the top of its list. This way, the page shows the network in motion without needing to refresh. I adjusted the timing over several rounds to keep the motion smooth, even with a new block every few seconds.'
     media: /assets/images/case-studies/blockchain-explorer-real-time-blocks.gif
   - title: loading states
-    description: 'A block can be mined before the explorer has finished importing it. Rather than leave a gap, its row appears right away with a spinner and "Block Mined, awaiting import..." and fills in when the data lands. Lists that are still loading show placeholder rows, and I replaced Bootstrap''s default spinner with one drawn for BlockScout.'
+    description: 'Sometimes a block is mined before the explorer finishes importing it. Instead of leaving a gap, its row shows up right away with a spinner and the message "Block Mined, awaiting import..." The details fill in when the data arrives. Lists that are still loading show placeholder rows. I also replaced Bootstrap''s default spinner with a custom one for BlockScout.'
     media: /assets/images/case-studies/blockchain-explorer-loading-states.gif
   - title: address transactions
     description: 'Every address on the chain has its own page that records all of its activity, with a complete history of transactions to browse. Color cues set the transaction types apart, and links let people drill into each block, transaction, and address along the way.'
