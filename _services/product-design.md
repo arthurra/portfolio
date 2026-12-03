@@ -1,14 +1,15 @@
 ---
 layout: service
-permalink: "/"
-order: 1
+active: true
 name: product design
+permalink: /
+title: 'Digital products, from story map to shipped code'
+description: 'I’ve spent 14 years designing digital products with small, focused teams, always starting from the user’s story. My process begins with story mapping and talking to stakeholders, then moves into prototyping in the browser with the build team. Now, I also use AI agents I’ve built to speed up discovery, turning weeks of work into just days.'
+frame_url: 'https://my.spline.design/clonercubesimplecopy-bb630613937366454aab26e86c0a12b7/'
+services-tagline: 'How I work with a build team, from discovery all the way to shipping front-end code'
 tags:
   - name: UI/UX
   - name: Web Development
-title: Digital products, story-mapped and built in the browser
-description: 14 years designing digital products inside small, mighty teams, from the user's story up. Every engagement starts with story mapping and stakeholder interviews, then moves into browser prototyping alongside the build team, now paired with AI agents I author that compress weeks of discovery into days.
-frame_url: https://my.spline.design/clonercubesimplecopy-bb630613937366454aab26e86c0a12b7/
-services-tagline: How I work with a build team, from discovery through shipped front-end code
-active: true
+order: 1
 ---
+
