@@ -34,7 +34,7 @@ solutions:
     description: 'Bus Detective began with a simple question at the bus stop. Riders enter a cross street and see matching stops, each showing color-coded route numbers to make the right direction easy to find.'
     media: /assets/images/case-studies/city-transit-bus-detective-search.png
   - title: real-time arrivals
-    description: 'A stop shows the next buses on a simple timeline. Live predictions read as minutes away, and anything Metro isn''t tracking yet says "scheduled," so riders know how much to trust it.'
+    description: 'Each stop displays the next buses on a simple timeline. Live predictions show how many minutes away the bus is, and if Metro isn''t tracking a bus yet, it says "scheduled" so riders know what to expect.'
     media: /assets/images/case-studies/city-transit-bus-detective-arrivals.png
   - title: favorite stops
     description: 'Most riders use the same few stops every day. A heart on any result saves it to Favorite Stops, one tap from the home screen.'
