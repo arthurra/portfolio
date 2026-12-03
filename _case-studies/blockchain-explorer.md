@@ -47,7 +47,7 @@ solutions:
     description: 'Sometimes a block is mined before the explorer finishes importing it. Instead of leaving a gap, its row shows up right away with a spinner and the message "Block Mined, awaiting import..." The details fill in when the data arrives. Lists that are still loading show placeholder rows. I also replaced Bootstrap''s default spinner with a custom one for BlockScout.'
     media: /assets/images/case-studies/blockchain-explorer-loading-states.gif
   - title: address transactions
-    description: 'Every address on the chain has its own page that records all of its activity, with a complete history of transactions to browse. Color cues set the transaction types apart, and links let people drill into each block, transaction, and address along the way.'
+    description: 'Each address on the chain has its own page that shows all its activity, including a full transaction history. Color cues separate different transaction types, and links let users explore each block, transaction, and address as they go.'
     media: /assets/images/case-studies/blockchain-address-transactions.png
   - title: token transfers
     description: 'One transaction can hold several token transfers. I grouped them into a single ledger so nobody has to dig for them, and each group expands to the full list or collapses to save space.'
