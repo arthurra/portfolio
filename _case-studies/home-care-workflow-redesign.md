@@ -59,8 +59,9 @@ color: blue
 tags:
   - name: Healthcare
 visible: true
-size: featured
-grid_order: 4
+size: large
+grid_order: 9
+aspect: wide
 solutions:
   - title: service blueprint
     description: >-

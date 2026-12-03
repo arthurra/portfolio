@@ -31,9 +31,8 @@ cite: Council on Aging of Southwest Ohio
 icon: "\U0001F3E1"
 tags:
   - name: Healthcare
-size: large
-aspect: wide
-grid_order: 9
+size: featured
+grid_order: 4
 visible: true
 solutions:
   - title: story map and scope cut
