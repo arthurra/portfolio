@@ -43,7 +43,7 @@ solutions:
     description: 'High-fidelity mockups applied the Atlas brand to the approved structure. The products page offers contractors a searchable catalog with photos, ratings, and real pricing, replacing the static PDF spec sheets common in the industry.'
     media: /assets/images/case-studies/atlas-design-sprint-products-mockup.png
   - title: quote details mockup
-    description: 'Quote details gathers products, request documents, line items, and package pricing into one record both parties can read. Comments sit alongside the numbers, so negotiation happens next to the quote instead of in a separate inbox.'
+    description: 'Quote details combine products, request documents, line items, and package pricing into one record that both parties can access. Comments appear next to the numbers, so negotiation happens right by the quote instead of in a separate inbox.'
     media: /assets/images/case-studies/atlas-design-sprint-quote-details-mockup.png
   - title: activity feed mockup
     description: 'The activity feed answers KLH''s callout from the flow outline. New quotes, added products, and questions about them show up in one stream, and the answer to "what''s the power draw on that?" lives next to the product instead of in someone''s email.'
