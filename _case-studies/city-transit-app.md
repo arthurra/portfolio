@@ -31,7 +31,7 @@ grid_order: 11
 visible: true
 solutions:
   - title: Bus Detective search
-    description: 'Bus Detective started from one question at the curb. Riders type a cross street and get the matching stops, each with its color-coded route numbers, so the right direction is easy to spot.'
+    description: 'Bus Detective began with a simple question at the bus stop. Riders enter a cross street and see matching stops, each showing color-coded route numbers to make the right direction easy to find.'
     media: /assets/images/case-studies/city-transit-bus-detective-search.png
   - title: real-time arrivals
     description: 'A stop shows the next buses on a simple timeline. Live predictions read as minutes away, and anything Metro isn''t tracking yet says "scheduled," so riders know how much to trust it.'
