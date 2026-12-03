@@ -40,7 +40,7 @@ solutions:
     description: 'Most riders use the same stops every day. Tapping the heart on any result saves it to Favorite Stops, making it just one tap away from the home screen.'
     media: /assets/images/case-studies/city-transit-bus-detective-favorites.png
   - title: city transit dashboard
-    description: 'For the grant bid, the same idea grew to the whole city. The dashboard shows the next departures nearby for buses, the streetcar and Red Bike, and a timeline compares the ways to reach a popular destination.'
+    description: 'For the grant bid, this idea expanded into a citywide dashboard. The dashboard displays the next nearby departures for buses, the streetcar, and Red Bike, and includes a timeline to compare ways to reach popular destinations.'
     media: /assets/images/case-studies/city-transit-dashboard.png
   - title: route suggestion
     description: 'On a game night, the companion app plans a trip that mixes driving, parking, walking and the streetcar, and warns about traffic before you leave.'
