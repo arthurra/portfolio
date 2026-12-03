@@ -43,7 +43,7 @@ solutions:
     description: 'For the grant bid, this idea expanded into a citywide dashboard. The dashboard displays the next nearby departures for buses, the streetcar, and Red Bike, and includes a timeline to compare ways to reach popular destinations.'
     media: /assets/images/case-studies/city-transit-dashboard.png
   - title: route suggestion
-    description: 'On a game night, the companion app plans a trip that mixes driving, parking, walking and the streetcar, and warns about traffic before you leave.'
+    description: 'On game nights, the companion app can plan a trip that combines driving, parking, walking, and the streetcar, and it warns about traffic before you leave.'
     media: /assets/images/case-studies/city-transit-route-suggestion.png
   - title: nearby transit options
     description: 'Riders can explore everything close by on a map or in a list, from bus stops and streetcar stations to bike docks, parking and ride hailing.'
