@@ -32,7 +32,7 @@ grid_order: 5
 visible: true
 solutions:
   - title: project workspace
-    description: 'Everything in Configure hangs off a project. The workspace collects a project''s products, requests, and quotes in one place, and every request shows its collaborators and vendors up front so it''s obvious who is in the conversation.'
+    description: 'In Configure, everything starts with a project. The workspace gathers a project''s products, requests, and quotes in one place. Each request lists its collaborators and vendors up front, making it clear who is involved.'
     media: /assets/images/case-studies/configure-proof-of-concept-project-workspace.png
   - title: product search
     description: 'Contractors search a live catalog by keyword, product series, and distance from the job site. Spec sheets and Revit files download straight from a result card, which used to mean finding the right rep and waiting on an email.'
