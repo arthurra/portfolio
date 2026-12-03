@@ -53,7 +53,7 @@ solutions:
     description: A single transaction can include several token transfers. I grouped these into one ledger so users don't have to search for them. Each group can expand to show the full list or collapse to save space.
     media: /assets/images/case-studies/blockchain-address-tokens.png
   - title: token holdings
-    description: 'Each address also breaks down the tokens it holds. The list can be searched, which matters for addresses holding a long list of tokens.'
+    description: 'Each address also shows a breakdown of the tokens it holds. The list is searchable, which is helpful for addresses with many tokens.'
     media: /assets/images/case-studies/blockchain-token-holdings-modal.png
   - title: mobile
     description: 'Hashes are long and phone screens aren''t. I reworked the block, transaction, and address layouts for small screens so each tile stacks its hash, addresses, and value instead of squeezing them onto one line, and the live animations run on phones too.'
