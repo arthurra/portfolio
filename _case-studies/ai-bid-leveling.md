@@ -55,7 +55,7 @@ solutions:
     description: 'This is where the plan changed. Reliable pricing data was hard to get, so we couldn''t rely on a Price Score. Instead, we focused on a question the data could answer: does each quoted product fit the design? Every price in the Compare matrix became a Low, Medium, or High risk pill. Categories that no quote covers are listed at the top, and the selection total updates as the buyer picks winners.'
     media: /assets/images/case-studies/ai-bid-leveling-risk-pills.png
   - title: risk reasons
-    description: 'Selecting a row slides out panels that set the Basis of Design beside every vendor''s package. A risky package gets a red border and a written reason for each flagged product, like an air handler quoted at 6,000 CFM against 8,000 scheduled. A pill says how worried to be, and the reason says why, so the buyer can trust or challenge it.'
+    description: 'When you select a row, panels slide out to show the Basis of Design next to each vendor''s package. Risky packages get a red border and a written reason for each flagged product, such as an air handler quoted at 6,000 CFM when 8,000 was scheduled. A pill shows the level of concern, and the reason explains why, so the buyer can trust it or challenge it.'
     media: /assets/images/case-studies/ai-bid-leveling-risk-reasons.png
   - title: summary report
     description: 'The AI summary report pulls the whole project into one page: what the schedule asked for, what each quote covered, where the risks are, and a recommended award. I laid out the report from real model output in Figma first, then built it as summary cards that render the model''s markdown. The comparison exports to CSV or JSON when the team is ready to award.'
