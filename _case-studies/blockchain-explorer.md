@@ -41,7 +41,7 @@ solutions:
     description: 'The home page is the main place for network activity. It shows key performance stats at the top, with the latest blocks and transactions listed below.'
     media: /assets/images/case-studies/blockchain-summary.png
   - title: real-time blocks
-    description: 'New blocks slide onto the home page as they''re mined, and each new transaction fades in at the top of its list, so the page shows the network moving without a refresh. I tuned the timing over several rounds so the motion stayed smooth with a new block every few seconds.'
+    description: 'New blocks appear on the home page as they''re mined, and each new transaction fades in at the top of its list. This way, the page shows the network in motion without needing to refresh. I adjusted the timing over several rounds to keep the motion smooth, even with a new block every few seconds.'
     media: /assets/images/case-studies/blockchain-explorer-real-time-blocks.gif
   - title: loading states
     description: 'A block can be mined before the explorer has finished importing it. Rather than leave a gap, its row appears right away with a spinner and "Block Mined, awaiting import..." and fills in when the data lands. Lists that are still loading show placeholder rows, and I replaced Bootstrap''s default spinner with one drawn for BlockScout.'
