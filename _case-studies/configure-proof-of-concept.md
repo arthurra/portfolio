@@ -41,7 +41,7 @@ solutions:
     description: 'A product page shows the manufacturer''s full description, attribute tables, equipment tags, and unit pricing all on one screen. This information, once scattered across PDF catalogs, is now structured and searchable.'
     media: /assets/images/case-studies/configure-proof-of-concept-product-details.png
   - title: product configurator
-    description: 'Building products are rarely bought off the shelf. The configurator walks a user through each parameter of a product code and highlights the valid options at every step, so a correct, orderable code comes out the other end without a call to the manufacturer.'
+    description: 'Building products are rarely bought off the shelf. The configurator guides users through each parameter of a product code and highlights valid options at every step. This way, users get a correct, orderable code without needing to call the manufacturer.'
     media: /assets/images/case-studies/configure-proof-of-concept-product-configurator.png
   - title: create a request
     description: 'A request gathers the documents, deadline, and collaborators for a need into one form. What used to be an email thread with attachments becomes a trackable record with a due date.'
