@@ -38,7 +38,7 @@ solutions:
     description: 'Contractors can search a live catalog by keyword, product series, and distance from the job site. Spec sheets and Revit files are available for direct download from each result card. Before, this meant finding the right rep and waiting for an email.'
     media: /assets/images/case-studies/configure-proof-of-concept-product-search.png
   - title: product details
-    description: 'A product page carries the manufacturer''s full description, attribute tables, equipment tags, and unit pricing on one screen. This is the same information that once lived across PDF catalogs, now structured and searchable.'
+    description: 'A product page shows the manufacturer''s full description, attribute tables, equipment tags, and unit pricing all on one screen. This information, once scattered across PDF catalogs, is now structured and searchable.'
     media: /assets/images/case-studies/configure-proof-of-concept-product-details.png
   - title: product configurator
     description: 'Building products are rarely bought off the shelf. The configurator walks a user through each parameter of a product code and highlights the valid options at every step, so a correct, orderable code comes out the other end without a call to the manufacturer.'
