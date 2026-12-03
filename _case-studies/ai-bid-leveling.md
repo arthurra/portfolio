@@ -34,7 +34,7 @@ grid_order: 12
 visible: true
 solutions:
   - title: skinny mvp
-    description: 'Before drawing the whole product, I asked what a contractor needs on bid day and nothing more. The answer was a short path: bring in the quotes, let the system read them, check what it found, and pick a winner for each line. I wireframed that path as a skinny MVP right next to a fuller version with projects, the Basis of Design, and manual entry, so the team could see what we''d be putting off and agree on what to build first.'
+    description: 'Before designing the full product, I focused on what a contractor actually needs on bid day. The process was simple: upload the quotes, let the system read them, check the results, and pick a winner for each line. I wireframed this as a skinny MVP alongside a more complete version with projects, the Basis of Design, and manual entry, so the team could see what we were postponing and agree on what to build first.'
     media: /assets/images/case-studies/ai-bid-leveling-skinny-mvp.png
   - title: comparison exploration
     description: 'I worked through six rounds of the comparison model in Figma. An early matrix put equipment tags in rows and vendors in columns, and a later round tried a drill-in per tag that listed every vendor''s price for one item. The drill-in was dropped, and the matrix is what shipped.'
