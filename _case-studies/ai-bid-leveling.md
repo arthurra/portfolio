@@ -46,7 +46,7 @@ solutions:
     description: 'Each comparison begins with an upload, and the AI can only process what it receives. Document Guidelines are shown on the upload form, explaining which file types work, how to trim quotes to the relevant pages, and that clean product tables give the best results. From here on, each screen shows the shipped app with sample data.'
     media: /assets/images/case-studies/ai-bid-leveling-document-guidelines.png
   - title: basis of design
-    description: 'The Basis of Design tab lists every tagged item pulled from the engineer''s schedule, grouped by source file. Opening a tag shows its details beside the original PDF, so anyone can check the extraction against the page it came from.'
+    description: 'The Basis of Design tab lists every tagged item from the engineer''s schedule, grouped by source file. When you open a tag, its details appear next to the original PDF, so anyone can check the extraction against the source page.'
     media: /assets/images/case-studies/ai-bid-leveling-basis-of-design.png
   - title: quote details
     description: 'Each quote opens to an AI-written summary of what it covers and leaves out, then its packages with prices and risk notes, next to the quote PDF. Flagged lines carry a warning icon, so the estimator reads the lines that need attention first.'
