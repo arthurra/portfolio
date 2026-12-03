@@ -37,7 +37,7 @@ solutions:
     description: 'Low-fidelity wireframes provided both desktop and mobile layouts for every screen before adding any visual design. By keeping them simple and gray, we focused discussions with KLH on each screen''s function instead of its appearance.'
     media: /assets/images/case-studies/atlas-design-sprint-wireframes.png
   - title: mobile wireframes
-    description: 'Every detail page also got a mobile layout, so the people on a quote could keep up away from their desks. On a phone, a quote splits into overview, products, and comments tabs, with the main sections one tap away.'
+    description: 'Each detail page also had a mobile layout, so people working on a quote could stay updated even when away from their desks. On a phone, a quote is divided into overview, products, and comments tabs, making the main sections easy to reach.'
     media: /assets/images/case-studies/atlas-design-sprint-mobile-wireframes.png
   - title: products mockup
     description: 'High-fidelity mockups brought the Atlas brand to the validated structure. The products page gives contractors a searchable catalog with photos, ratings, and real pricing, replacing the static PDF spec sheets the industry runs on.'
