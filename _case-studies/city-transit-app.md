@@ -49,7 +49,7 @@ solutions:
     description: 'Riders can explore nearby options on a map or in a list, including bus stops, streetcar stations, bike docks, parking, and ride-hailing.'
     media: /assets/images/case-studies/city-transit-nearby-transit-options.png
   - title: bus stop
-    description: 'A stop lists every line that serves it, with a way to buy the fare before the bus arrives.'
+    description: Each stop lists every line that serves it and lets riders buy their fare before the bus arrives.
     media: /assets/images/case-studies/city-transit-bus-stop.png
   - title: stop schedule
     description: 'Scrolling down after picking a line shows its upcoming arrivals, carrying Bus Detective''s timeline into the new app.'
