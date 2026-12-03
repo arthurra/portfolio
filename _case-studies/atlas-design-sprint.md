@@ -46,7 +46,7 @@ solutions:
     description: 'Quote details combine products, request documents, line items, and package pricing into one record that both parties can access. Comments appear next to the numbers, so negotiation happens right by the quote instead of in a separate inbox.'
     media: /assets/images/case-studies/atlas-design-sprint-quote-details-mockup.png
   - title: activity feed mockup
-    description: 'The activity feed answers KLH''s callout from the flow outline. New quotes, added products, and questions about them show up in one stream, and the answer to "what''s the power draw on that?" lives next to the product instead of in someone''s email.'
+    description: 'The activity feed addresses KLH''s feedback from the flow outline. New quotes, added products, and related questions all appear in one stream, and answers like "what''s the power draw on that?" are shown next to the product instead of buried in email.'
     media: /assets/images/case-studies/atlas-design-sprint-activity-feed-mockup.png
   - title: style guide
     description: 'A visual style guide documented the color palette, typography, icons, and UI elements from buttons to alerts, so the design language could stay consistent as Atlas grew from 15 mockups into a full product.'
