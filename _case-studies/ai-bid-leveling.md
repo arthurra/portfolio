@@ -43,7 +43,7 @@ solutions:
     description: 'In December, the wireframes rated each vendor''s product with a Price Score slider, ranging from Average to Very Good, and included price-rank arrows in the matrix. Red chips flagged quotes that didn''t match the schedule, like a unit quoted at 8000 CFM or with gas heat. Those chips ended up being the most valuable feature.'
     media: /assets/images/case-studies/ai-bid-leveling-price-score.png
   - title: document guidelines
-    description: 'Every comparison starts with an upload, and the AI can only read what it is given. Document Guidelines sit right on the upload form and tell people which file types work, to trim quotes to the relevant pages, and that clean product tables get the best results. Each screen from here on shows the shipped app with invented sample data.'
+    description: 'Each comparison begins with an upload, and the AI can only process what it receives. Document Guidelines are shown on the upload form, explaining which file types work, how to trim quotes to the relevant pages, and that clean product tables give the best results. From here on, each screen shows the shipped app with sample data.'
     media: /assets/images/case-studies/ai-bid-leveling-document-guidelines.png
   - title: basis of design
     description: 'The Basis of Design tab lists every tagged item pulled from the engineer''s schedule, grouped by source file. Opening a tag shows its details beside the original PDF, so anyone can check the extraction against the page it came from.'
