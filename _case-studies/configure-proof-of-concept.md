@@ -50,7 +50,7 @@ solutions:
     description: 'Vendors respond to a request with quotes that all appear in the same thread. Status flags make each quote''s state easy to see, and the original request stays pinned at the top. This keeps a months-long procurement conversation in one place instead of scattered across emails.'
     media: /assets/images/case-studies/configure-proof-of-concept-request-details.png
   - title: quote details
-    description: 'A quote breaks down its products, additional line items, and package pricing, with approve and reject actions right on the page. Comparing vendors stopped meaning reconciling differently formatted PDFs by hand.'
+    description: 'A quote lists its products, extra line items, and package pricing, with approve and reject actions right on the page. Comparing vendors no longer means manually reconciling differently formatted PDFs.'
     media: /assets/images/case-studies/configure-proof-of-concept-quote-details.png
   - title: vendor product management
     description: 'Vendors maintain their own catalog through a built-in PIM, with tabs for attributes, configurations, rules, accessories, and applications. Accurate data comes straight from the source, and the same records power the configurator''s rules.'
