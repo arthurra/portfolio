@@ -44,7 +44,7 @@ solutions:
     description: 'Building products are rarely bought off the shelf. The configurator guides users through each parameter of a product code and highlights valid options at every step. This way, users get a correct, orderable code without needing to call the manufacturer.'
     media: /assets/images/case-studies/configure-proof-of-concept-product-configurator.png
   - title: create a request
-    description: 'A request gathers the documents, deadline, and collaborators for a need into one form. What used to be an email thread with attachments becomes a trackable record with a due date.'
+    description: 'A request collects the documents, deadline, and collaborators for a need into one form. What was once an email thread with attachments is now a trackable record with a due date.'
     media: /assets/images/case-studies/configure-proof-of-concept-create-a-request.png
   - title: request details
     description: 'Vendors answer a request with quotes that all land in the same thread. Status flags make the state of each quote readable at a glance, and the original ask stays pinned at the top, so a months-long procurement conversation lives in one place instead of an inbox.'
