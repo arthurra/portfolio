@@ -59,7 +59,7 @@ solutions:
     description: 'Hashes are long, but phone screens are small. I redesigned the block, transaction, and address layouts for mobile so each tile stacks its hash, addresses, and value instead of fitting them on one line. The live animations also work on phones.'
     media: /assets/images/case-studies/blockchain-explorer-mobile.gif
   - title: chain themes
-    description: 'Any Ethereum-style network can run its own BlockScout, so the interface had to take on other brands. Each theme is a small Sass variables file: a primary color for the header and highlights, a secondary for tooltips and the chart''s second line, a tertiary for links, and the network''s own logo. In October 2018 I designed and committed themes for ten networks, all running on the same templates.'
+    description: 'Any Ethereum-style network can run its own BlockScout, so the interface needed to match different brands. Each theme is a small Sass variables file with a primary color for the header and highlights, a secondary for tooltips and the chart''s second line, a tertiary for links, and the network''s logo. In October 2018, I designed and added themes for ten networks, all using the same templates.'
     media: /assets/images/case-studies/blockchain-explorer-chain-themes.png
 ---
 
