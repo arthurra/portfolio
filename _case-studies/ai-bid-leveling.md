@@ -40,7 +40,7 @@ solutions:
     description: 'I went through six rounds of the comparison model in Figma. Early on, I used a matrix with equipment tags as rows and vendors as columns. Later, I tried a drill-in for each tag to show every vendor''s price for one item, but we dropped that idea. The matrix is what shipped.'
     media: /assets/images/case-studies/ai-bid-leveling-comparison-exploration.png
   - title: price score
-    description: 'The December wireframes rated each vendor''s product with a Price Score slider, from Average to Very Good, and price-rank arrows in the matrix. Red chips flagged where a quote strayed from the schedule, like a unit quoted at 8000 CFM or with gas heat. Those chips turned out to be the part worth keeping.'
+    description: 'In December, the wireframes rated each vendor''s product with a Price Score slider, ranging from Average to Very Good, and included price-rank arrows in the matrix. Red chips flagged quotes that didn''t match the schedule, like a unit quoted at 8000 CFM or with gas heat. Those chips ended up being the most valuable feature.'
     media: /assets/images/case-studies/ai-bid-leveling-price-score.png
   - title: document guidelines
     description: 'Every comparison starts with an upload, and the AI can only read what it is given. Document Guidelines sit right on the upload form and tell people which file types work, to trim quotes to the relevant pages, and that clean product tables get the best results. Each screen from here on shows the shipped app with invented sample data.'
