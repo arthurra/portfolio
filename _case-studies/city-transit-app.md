@@ -46,7 +46,7 @@ solutions:
     description: 'On game nights, the companion app can plan a trip that combines driving, parking, walking, and the streetcar, and it warns about traffic before you leave.'
     media: /assets/images/case-studies/city-transit-route-suggestion.png
   - title: nearby transit options
-    description: 'Riders can explore everything close by on a map or in a list, from bus stops and streetcar stations to bike docks, parking and ride hailing.'
+    description: 'Riders can explore nearby options on a map or in a list, including bus stops, streetcar stations, bike docks, parking, and ride-hailing.'
     media: /assets/images/case-studies/city-transit-nearby-transit-options.png
   - title: bus stop
     description: 'A stop lists every line that serves it, with a way to buy the fare before the bus arrives.'
