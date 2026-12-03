@@ -49,7 +49,7 @@ solutions:
     description: 'The Basis of Design tab lists every tagged item from the engineer''s schedule, grouped by source file. When you open a tag, its details appear next to the original PDF, so anyone can check the extraction against the source page.'
     media: /assets/images/case-studies/ai-bid-leveling-basis-of-design.png
   - title: quote details
-    description: 'Each quote opens to an AI-written summary of what it covers and leaves out, then its packages with prices and risk notes, next to the quote PDF. Flagged lines carry a warning icon, so the estimator reads the lines that need attention first.'
+    description: 'Each quote opens with an AI-written summary of what it includes and what it leaves out, followed by its packages with prices and risk notes, shown next to the quote PDF. Flagged lines have a warning icon, so the estimator can focus on the lines that need attention first.'
     media: /assets/images/case-studies/ai-bid-leveling-quote-details.png
   - title: risk pills
     description: 'This is where the plan changed. Reliable pricing data was hard to get, so a Price Score couldn''t be trusted. We pivoted to the question the data could answer: does each quoted product fit the design? Every price in the Compare matrix became a Low, Medium, or High risk pill, with categories no quote covers called out at the top and a selection total that updates as the buyer picks winners.'
