@@ -52,7 +52,7 @@ solutions:
     description: 'Each quote opens with an AI-written summary of what it includes and what it leaves out, followed by its packages with prices and risk notes, shown next to the quote PDF. Flagged lines have a warning icon, so the estimator can focus on the lines that need attention first.'
     media: /assets/images/case-studies/ai-bid-leveling-quote-details.png
   - title: risk pills
-    description: 'This is where the plan changed. Reliable pricing data was hard to get, so a Price Score couldn''t be trusted. We pivoted to the question the data could answer: does each quoted product fit the design? Every price in the Compare matrix became a Low, Medium, or High risk pill, with categories no quote covers called out at the top and a selection total that updates as the buyer picks winners.'
+    description: 'This is where the plan changed. Reliable pricing data was hard to get, so we couldn''t rely on a Price Score. Instead, we focused on a question the data could answer: does each quoted product fit the design? Every price in the Compare matrix became a Low, Medium, or High risk pill. Categories that no quote covers are listed at the top, and the selection total updates as the buyer picks winners.'
     media: /assets/images/case-studies/ai-bid-leveling-risk-pills.png
   - title: risk reasons
     description: 'Selecting a row slides out panels that set the Basis of Design beside every vendor''s package. A risky package gets a red border and a written reason for each flagged product, like an air handler quoted at 6,000 CFM against 8,000 scheduled. A pill says how worried to be, and the reason says why, so the buyer can trust or challenge it.'
