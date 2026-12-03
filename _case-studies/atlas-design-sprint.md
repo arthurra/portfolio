@@ -31,7 +31,7 @@ solutions:
     description: 'The story map turned into a UI flow outline that listed every screen in Atlas and the actions connecting them. Making changes at this stage took only minutes, so we could quickly test and drop ideas before designing any screens.'
     media: /assets/images/case-studies/atlas-design-sprint-ui-flow-outline.png
   - title: client priorities
-    description: 'KLH marked up the flow outline themselves, numbering the areas to build first and calling out what was missing, like analytics, an activity feed, and purchase orders. Scoping happened on the same artifact we designed from, so nothing got lost in translation.'
+    description: 'KLH reviewed the flow outline, numbered the areas to build first, and pointed out missing features like analytics, an activity feed, and purchase orders. We scoped the project using the same document we designed from, so nothing was missed.'
     media: /assets/images/case-studies/atlas-design-sprint-client-priorities.png
   - title: wireframes
     description: 'Low-fidelity wireframes gave every screen in the flow a desktop and a mobile layout before any visual design. Keeping them gray and structural kept the conversations with KLH focused on what each screen does, not what it looks like.'
