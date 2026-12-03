@@ -40,7 +40,7 @@ solutions:
     description: 'Each detail page also had a mobile layout, so people working on a quote could stay updated even when away from their desks. On a phone, a quote is divided into overview, products, and comments tabs, making the main sections easy to reach.'
     media: /assets/images/case-studies/atlas-design-sprint-mobile-wireframes.png
   - title: products mockup
-    description: 'High-fidelity mockups brought the Atlas brand to the validated structure. The products page gives contractors a searchable catalog with photos, ratings, and real pricing, replacing the static PDF spec sheets the industry runs on.'
+    description: 'High-fidelity mockups applied the Atlas brand to the approved structure. The products page offers contractors a searchable catalog with photos, ratings, and real pricing, replacing the static PDF spec sheets common in the industry.'
     media: /assets/images/case-studies/atlas-design-sprint-products-mockup.png
   - title: quote details mockup
     description: 'Quote details gathers products, request documents, line items, and package pricing into one record both parties can read. Comments sit alongside the numbers, so negotiation happens next to the quote instead of in a separate inbox.'
