@@ -38,7 +38,7 @@ solutions:
     description: 'Before building, I tried out layouts in Illustrator, like a navigation sidebar next to the content and a dark rail for network stats. In the final explorer, navigation moved to a top bar, which gave long hashes the full width. It also kept the colored edge that helps you quickly tell different types of transactions apart. glance.'
     media: /assets/images/case-studies/blockchain-explorer-layout-exploration.png
   - title: blockchain summary
-    description: 'The home page is the hub for activity on the network. It shows the vital stats for the network''s performance up top, with the latest blocks and transactions underneath.'
+    description: 'The home page is the main place for network activity. It shows key performance stats at the top, with the latest blocks and transactions listed below.'
     media: /assets/images/case-studies/blockchain-summary.png
   - title: real-time blocks
     description: 'New blocks slide onto the home page as they''re mined, and each new transaction fades in at the top of its list, so the page shows the network moving without a refresh. I tuned the timing over several rounds so the motion stayed smooth with a new block every few seconds.'
