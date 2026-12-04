@@ -38,7 +38,7 @@ grid_order: 1
 visible: true
 solutions:
   - title: ux audit
-    description: 'The exercise opens with a cross-cutting audit of 72 screens across 12 workflows. It names what''s wrong, four visual eras, a too-quiet tab bar, empty states doing no work, a CTA color fighting the brand, then ranks the redesign bets by user and business impact and lands on the Admission Moment as the one to ship first.'
+    description: 'The project starts with a detailed audit of 72 screens across 12 workflows. It highlights issues like four different visual styles, a tab bar that''s too subtle, empty states that don''t help users, and a CTA color that clashes with the brand. I then ranked redesign ideas by their impact on users and the business, choosing the Admission Moment as the first to rebuild.'
     media: /assets/images/case-studies/zeemee-design-exercise-ux-audit.png
   - title: admission moment
     description: 'Getting admitted is the highest-emotion moment in the journey, and today it''s a verification modal that looks like "Move to Trash." The redesign replaces it with a full-screen, school-colored takeover and a shareable card sized for a story, then hands the student straight into the admitted-students chat. That''s free distribution at the highest-affinity moment in the funnel.'
