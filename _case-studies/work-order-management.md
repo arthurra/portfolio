@@ -37,7 +37,7 @@ solutions:
     description: 'A process that once involved lots of paperwork is now a single, easy-to-use form. Collecting this data early helps keep the workflow smooth. We only ask for a few key details at the start and suggest options to speed things up. By showing recently used data, we make it easier for users and save time searching for contact details already in the system.'
     media: /assets/images/case-studies/work-order-new-job-form.png
   - title: job products
-    description: 'Every job has a lot of moving parts. Here we can track all of the products that this job is for during the lifecycle of the job. Workers across several departments all see the same information at the same time, allowing them to work simultaneously. Users can add and update information as it comes in so that no one ever misses a beat.'
+    description: 'Each job involves many details. With this tool, we can track all products linked to a job throughout its lifecycle. Teams in different departments see the same information at once, so they can work together. Users can add or update details as they go, so nothing gets missed.'
     media: /assets/images/case-studies/work-order-job-products.png
   - title: job progress
     description: Products in a job could be split up across several work orders. This was especially difficult for managers to keep track of and optimize for. Visualizing how each product is distributed made it much easier to keep jobs organized and troubleshoot any potential bottlenecks.
