@@ -42,7 +42,7 @@ solutions:
     description: 'I used Gilroy ExtraBold for headlines, Gilroy Light for subtitles, and Inter Medium for body text. The two Gilroy weights create contrast in the hierarchy, and Inter makes longer text easy to read on screen.'
     media: /assets/images/case-studies/launch-scout-typography.png
   - title: Applications
-    description: 'To see the concept in use, I placed the logo on mockups of stationery, business cards, outdoor and sidewalk signs, a roll-up banner, mugs, and a hoodie. They are presentation mockups for a concept that wasn''t chosen, not materials that were produced.'
+    description: 'To show how the concept could work, I put the logo on mockups of stationery, business cards, outdoor and sidewalk signs, a roll-up banner, mugs, and a hoodie. These are just presentation mockups for a concept that was not chosen, not real materials.'
     media: /assets/images/case-studies/launch-scout-applications.png
 ---
 
