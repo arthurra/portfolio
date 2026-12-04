@@ -56,7 +56,7 @@ solutions:
     description: 'A story map turns the onboarding report into a practical plan: nine main columns written in the student''s voice, a clear goal to reach by May 1, and fourteen ranked assumptions organized into NOW, NEXT, and LATER, all timed with a real code freeze. This connects the audit to the roadmap.'
     media: /assets/images/case-studies/zeemee-design-exercise-story-map.png
   - title: design system
-    description: 'Underneath all of it sits a token-driven design system, built in code. Semantic color, type, spacing, elevation, motion, and radii tokens drive every component, so the deep-blue legacy button, the yellow chip, and the orange-text CTA the audit flagged collapse into one brand language. Every primitive is sized for a 44pt tap target and previewed in a phone frame.'
+    description: 'At the core is a token-driven design system, built directly in code. Semantic tokens for color, type, spacing, elevation, motion, and radii define every component, so elements like the deep-blue button, yellow chip, and orange-text CTA now share a unified brand style. Every element is sized for a 44pt tap target and shown in a phone frame.'
     media: /assets/images/case-studies/zeemee-design-exercise-design-system.png
 ---
 
