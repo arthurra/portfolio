@@ -50,7 +50,7 @@ solutions:
     description: 'The original Make Connections feature showed one card at a time, with no stack or sense of progress, making it feel more like a form than a discovery feed. I rebuilt it with a swipeable stack, a school switcher, shared-topic context, and a one-tap Wave, so finding friends feels natural and engaging.'
     media: /assets/images/case-studies/zeemee-design-exercise-friends-discovery.png
   - title: onboarding demo
-    description: 'The redesigned first-run flow, clickable end to end, following one student from splash to her first Wave reply. Numbered pins on every screen surface the tradeoffs, risks, validation gates, and metrics behind each decision, so the demo makes its own argument.'
+    description: 'The new first-run flow is fully clickable and follows one student from the splash screen to her first Wave reply. Numbered pins on each screen highlight the trade-offs, risks, validation steps, and metrics behind every decision, so the demo explains itself.'
     media: /assets/images/case-studies/zeemee-design-exercise-onboarding-demo.png
   - title: story map
     description: 'A story map turns the onboarding report into a plan you can ship: nine backbone columns in the student''s voice, a falsifiable outcome to hit by May 1, and fourteen ranked assumptions sliced into NOW, NEXT, and LATER around a real code freeze. It''s the bridge from audit to roadmap.'
