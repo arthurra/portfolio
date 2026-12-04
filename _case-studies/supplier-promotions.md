@@ -35,7 +35,7 @@ grid_order: 8
 visible: true
 solutions:
   - title: three kinds of expertise
-    description: 'Early on I wrote down, right beside the wireframes on the Figma canvas, what this page had to carry. The manufacturer knows how a product can be configured. The supplier knows whether the price and lead time are fair. The promoter knows why this product fits the problem. The final page gives each of them a column.'
+    description: 'Early in the process, I listed out what the page needed to show, right next to the wireframes in Figma. The manufacturer knows how a product can be configured. The supplier knows if the price and lead time are fair. The promoter knows why the product solves the problem. The final page gives each expert their own column.'
     media: /assets/images/case-studies/supplier-promotions-three-kinds-of-expertise.png
   - title: project to promotion
     description: 'Across about 90 gray wireframes, the page moved from a project page, to a product page, to a supplier-led opportunity page, and finally to a page led by the promoter. The promoter-led version is the one that shipped, with the promoter on the left, the product and its options in the center, and local suppliers on the right.'
