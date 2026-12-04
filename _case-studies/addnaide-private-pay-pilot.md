@@ -60,7 +60,7 @@ solutions:
     description: 'The program sets a minimum and maximum hourly rate, and each family and caregiver agrees on a rate within that range. A caregiver can accept the offer, suggest a different rate, or decline with an optional note. The caregiver''s response appears as a notification on the family''s dashboard.'
     media: /assets/images/case-studies/addnaide-private-pay-pilot-job-offer.png
   - title: visit timer
-    description: 'The late change shows up in a caregiver''s day here. She picks which program each visit counts against, and the hours draw down that program''s monthly budget, so a family''s publicly funded care and the care they pay for themselves never mix.'
+    description: 'The late change affects a caregiver''s day here. She chooses which program each visit counts toward, and the hours reduce that program''s monthly budget. This way, a family''s publicly funded care and their private-pay care never mix.'
     media: /assets/images/case-studies/addnaide-private-pay-pilot-visit-timer.png
 ---
 
