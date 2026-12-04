@@ -33,7 +33,7 @@ permalink: /resume/
         <h3>Product Designer and Founder, Ryan Arthur Digital</h3>
         <p>2022 to 2023, 2025 to Present</p>
       </header>
-      <div class="card__body">
+      <div class="card__body card__body--plain">
         <p class="u-mb-200">Independent practice partnering with founders, product teams, and agencies, owning research, UX, UI, prototyping, and front-end code.</p>
         <ul class="u-mb-300">
           <li>Led discovery for AddnAide's private-pay pilot, a new line of business for a home-healthcare workforce platform that had only served Medicaid and levy-funded care. Went from kickoff to a clickable product in 3 weeks, and real users logged into the prototype for remote testing recorded in PostHog.</li>
@@ -59,7 +59,7 @@ permalink: /resume/
         <h3>UX Engineer, Configure, Inc.</h3>
         <p>2023 to 2025</p>
       </header>
-      <div class="card__body">
+      <div class="card__body card__body--plain">
         <p class="u-mb-200">Hired full-time after Configure spent a year as a Ryan Arthur Digital client, where I ran the Configure Clipboards and Auto Submittals design sprints. Sole designer and primary UI author, alongside three engineers, for Configure 2.0, an AI-assisted construction-procurement marketplace.</p>
         <ul class="u-mb-300">
           <li>Designed and shipped Bid Day end to end to replace manual bid leveling, covering project setup, Basis of Design management, PDF quote import, multi-vendor comparison, and exportable selections, built as Blazor and Razor components.</li>
@@ -80,7 +80,7 @@ permalink: /resume/
         <h3>UX Designer, Launch Scout</h3>
         <p>2012 to 2022</p>
       </header>
-      <div class="card__body">
+      <div class="card__body card__body--plain">
         <p class="u-mb-200">10 years at a custom-software consultancy designing B2B SaaS, enterprise, and 0-to-1 products across finance, healthcare and pharma, manufacturing, AEC, EdTech, and Web3.</p>
         <ul class="u-mb-300">
           <li>Led design for a KLH Engineers offshoot from the first design sprint through Atlas, the proof of concept. The work secured more than $1.5M in seed funding in year one, drew buy-in from Autodesk, and spun out as the standalone Configure startup.</li>
@@ -105,7 +105,7 @@ permalink: /resume/
   <div class="container">
     <h2 class="u-mb-400">Education</h2>
     <div class="card">
-      <div class="card__body">
+      <div class="card__body card__body--plain">
         <h3>BSA Visual Communication</h3>
         <p>University of Cincinnati, DAAP. 2008 to 2013.</p>
       </div>
