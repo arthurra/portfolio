@@ -42,7 +42,7 @@ solutions:
     description: 'Each session ended with a decision, and every decision was logged with the date, who made it, and why, before it became a story card. The log kept us accountable when things changed. The process for how a family sets up care changed eleven times, moving from a wizard to the checklist we built, and each change included its reason.'
     media: /assets/images/case-studies/addnaide-private-pay-pilot-decision-log.png
   - title: agent workflow
-    description: 'Sessions ran during the day. Overnight, Claude agents I wrote read the meeting summaries, checked them against the board, drafted story cards from the new decisions, regenerated the wireframes, and wrote guides for the next morning. Each agent had a narrow job and a list of things it could not touch, and nothing reached the client unless a person sent it.'
+    description: 'We held sessions during the day. At night, Claude agents I built read the meeting summaries, checked them against the board, drafted story cards from new decisions, updated the wireframes, and wrote guides for the next morning. Each agent had a specific job and a list of things it couldn''t change. Nothing was sent to the client unless a person reviewed and sent it.'
     media: /assets/images/case-studies/addnaide-private-pay-pilot-agent-workflow.png
   - title: generated wireframes
     description: 'I outlined every screen in the pilot as what a person sees there and what they do, and Claude generated the HTML wireframes from those outlines. When a decision moved, I changed the outline and ran it again, which is how the set got through nine revisions in eight days. The card numbers under each screen tie it back to the story map and the estimate.'
