@@ -40,7 +40,7 @@ solutions:
     description: 'Each job involves many details. With this tool, we can track all products linked to a job throughout its lifecycle. Teams in different departments see the same information at once, so they can work together. Users can add or update details as they go, so nothing gets missed.'
     media: /assets/images/case-studies/work-order-job-products.png
   - title: job progress
-    description: Products in a job could be split up across several work orders. This was especially difficult for managers to keep track of and optimize for. Visualizing how each product is distributed made it much easier to keep jobs organized and troubleshoot any potential bottlenecks.
+    description: 'Sometimes, products in a job were split across several work orders, which made tracking and optimizing tough for managers. By showing how each product is distributed, it became much easier to keep jobs organized and spot any bottlenecks.'
     media: /assets/images/case-studies/work-order-job-progress.png
   - title: job history
     description: Access to accurate metrics is essential to ensuring everything is running smoothly. The status history visually represents when a job has progressed past each checkpoint. Seeing the timeline helps to evaluate the job process and identify opportunities to optimize.
