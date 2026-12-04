@@ -51,7 +51,7 @@ solutions:
     description: 'The UI flow outline lists every view and the actions someone can take before any screens are designed. For Applaud''s new Topics module, it separated employee messages, posts, and DMs from the HR admin dashboard, and we grayed out the stories we decided to defer.'
     media: /assets/images/case-studies/design-sprints-ui-flow-outline.png
   - title: wireframes
-    description: 'Gray wireframes give each view a layout while the conversation stays on what the screen does. For IPC''s event planning tool, the checklist groups a promotion''s tasks by stage, tracks progress, and flags a task with a warning when its due date is at risk.'
+    description: 'Gray wireframes show the layout of each view while keeping the focus on what the screen does. For IPC''s event planning tool, the checklist groups promotion tasks by stage, tracks progress, and flags tasks with a warning if their due date is at risk.'
     media: /assets/images/case-studies/design-sprints-wireframes.png
   - title: hi-fi mockups
     description: 'High-fidelity mockups brought the telemedicine platform''s patient side to life. Patients verify their identity with their name and date of birth, chat with their care team, and learn the conversation was encrypted when it ends.'
