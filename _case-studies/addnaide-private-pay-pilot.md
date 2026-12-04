@@ -36,7 +36,7 @@ grid_order: 4
 visible: true
 solutions:
   - title: story map and scope cut
-    description: 'The product owner''s first map sorted about 40 cards by system area, so I rebuilt it as nine activities in the order people do them, from a family signing up to staff keeping watch over the program. Before the scope session I wrote one rule: a card stays in the pilot only if the journey breaks without it, or if it closes a safety, compliance, or privacy risk. We applied it card by card, and the cards that missed moved to Fast Follow and Unscheduled releases instead of being deleted, which made the cut easier to agree to.'
+    description: 'The product owner''s first map sorted about 40 cards by system area, so I reorganized it into nine activities in the order people use them, from a family signing up to staff monitoring the program. Before the scope session, I set one rule: a card stays in the pilot only if the journey fails without it or if it addresses a safety, compliance, or privacy risk. We applied this rule to each card, and those that didn''t meet it moved to Fast Follow and Unscheduled releases instead of being deleted, making the cut easier to accept.'
     media: /assets/images/case-studies/addnaide-private-pay-pilot-story-map.png
   - title: decision log
     description: 'Every session ended on a decision, and every decision went into the log with a date, who made it, and why, before it became a story card. The log kept us honest when a call moved. How a family sets up care changed eleven times on its way from a wizard to the checklist we built, and each turn is there with its reason.'
