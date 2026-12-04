@@ -35,7 +35,7 @@ solutions:
     description: 'The high-fidelity wireframe used a dark UI and showed one vehicle in flight. It added a mode switcher for Fly, Plan, and Analyze, a Traffic View minimap, a picture-in-picture camera feed, and a status panel for GPS, signal strength, and battery.'
     media: /assets/images/case-studies/ground-control-station-hi-fi-wireframe.png
   - title: vehicle list
-    description: 'The biggest decision was replacing NASA''s ten stacked widgets with a compact vehicle list and a single details panel. Each row carries a type icon, a name, a strip of color-coded status icons, and one or two contextual actions, with default, selected, and multi-select states. The rows draw on a set of about 65 icons I designed in solid and light weights.'
+    description: 'The main change was to replace NASA''s ten stacked widgets with a compact vehicle list and a single details panel. Each row has a type icon, a name, a strip of color-coded status icons, and one or two contextual actions, with default, selected, and multi-select states. I designed about 65 icons in both solid and light styles for these rows.'
     media: /assets/images/case-studies/ground-control-station-vehicle-list.png
   - title: fly mode
     description: 'In the final Fly Mode screen, eleven vehicles share the outliner and the map. Every vehicle on the map carries a callout with its altitude and speed, so those numbers sit right beside each icon. The toolbar along the map''s left edge holds the selection and flight tools, and the Traffic View and camera windows float over the map.'
