@@ -53,7 +53,7 @@ solutions:
     description: 'The new first-run flow is fully clickable and follows one student from the splash screen to her first Wave reply. Numbered pins on each screen highlight the trade-offs, risks, validation steps, and metrics behind every decision, so the demo explains itself.'
     media: /assets/images/case-studies/zeemee-design-exercise-onboarding-demo.png
   - title: story map
-    description: 'A story map turns the onboarding report into a plan you can ship: nine backbone columns in the student''s voice, a falsifiable outcome to hit by May 1, and fourteen ranked assumptions sliced into NOW, NEXT, and LATER around a real code freeze. It''s the bridge from audit to roadmap.'
+    description: 'A story map turns the onboarding report into a practical plan: nine main columns written in the student''s voice, a clear goal to reach by May 1, and fourteen ranked assumptions organized into NOW, NEXT, and LATER, all timed with a real code freeze. This connects the audit to the roadmap.'
     media: /assets/images/case-studies/zeemee-design-exercise-story-map.png
   - title: design system
     description: 'Underneath all of it sits a token-driven design system, built in code. Semantic color, type, spacing, elevation, motion, and radii tokens drive every component, so the deep-blue legacy button, the yellow chip, and the orange-text CTA the audit flagged collapse into one brand language. Every primitive is sized for a 44pt tap target and previewed in a phone frame.'
