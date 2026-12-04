@@ -56,7 +56,7 @@ solutions:
     description: 'A promotion includes a name, some media, and a list of products, each with an optional lead time and promo price. Suppliers can reorder both lists using arrow buttons. I first mocked up the form in the browser, and the production version shipped the next day.'
     media: /assets/images/case-studies/supplier-promotions-create-a-promotion.png
   - title: friendly failure states
-    description: 'Suppliers can add products by dropping in a PDF, and Configure''s AI pulls out the product details. When it can''t read a file, the modal says so plainly and offers a way forward. The second round of wireframes made that copy friendlier, and the built modal kept it word for word.'
+    description: 'Suppliers can add products by dropping in a PDF, and Configure''s AI extracts the product details. If the system can''t read a file, the modal clearly explains the issue and suggests what to do next. In the second round of wireframes, I made this message friendlier, and the final modal used the same wording.'
     media: /assets/images/case-studies/supplier-promotions-friendly-failure-states.png
 ---
 
