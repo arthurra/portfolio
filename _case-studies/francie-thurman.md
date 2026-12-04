@@ -35,7 +35,7 @@ solutions:
     description: 'The final kit includes everything the brand needs: a filled, framed monogram for profile photos, a one-line wordmark for headers, and both inline and stacked lockups with the eXp Realty credit. Each version comes in full color, a light option for dark backgrounds, and a one-color version.'
     media: /assets/images/case-studies/francie-thurman-logo-kit.png
   - title: Brand Identity
-    description: 'Together, the monogram, the light wordmark and a palette of navy, blue, blush and cream give Francie an identity that feels polished for luxury listings while staying approachable for the clients she works with.'
+    description: 'The monogram, light wordmark, and a palette of navy, blue, blush, and cream give Francie a brand that feels polished for luxury listings but still approachable for her clients.'
     media: /assets/images/case-studies/francie-thurman-branding.webp
 ---
 
