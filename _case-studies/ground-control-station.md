@@ -32,7 +32,7 @@ solutions:
     description: 'The gray wireframe showed each area: an outliner tree with expandable vehicle rows and two quick actions per row, a tabbed details rail, a map toolbar, and playback controls. Since a top-down map can''t display altitude, the timeline included an altitude-over-distance profile with a scrubber from the start.'
     media: /assets/images/case-studies/ground-control-station-low-fi-wireframe.png
   - title: hi-fi wireframe
-    description: 'The high-fidelity wireframe moved to a dark UI with one vehicle in flight. It added the Fly, Plan, and Analyze mode switcher, a Traffic View minimap, a picture-in-picture camera feed, and a status panel for GPS, signal strength, and battery.'
+    description: 'The high-fidelity wireframe used a dark UI and showed one vehicle in flight. It added a mode switcher for Fly, Plan, and Analyze, a Traffic View minimap, a picture-in-picture camera feed, and a status panel for GPS, signal strength, and battery.'
     media: /assets/images/case-studies/ground-control-station-hi-fi-wireframe.png
   - title: vehicle list
     description: 'The biggest decision was replacing NASA''s ten stacked widgets with a compact vehicle list and a single details panel. Each row carries a type icon, a name, a strip of color-coded status icons, and one or two contextual actions, with default, selected, and multi-select states. The rows draw on a set of about 65 icons I designed in solid and light weights.'
