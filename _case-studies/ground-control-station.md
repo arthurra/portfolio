@@ -47,7 +47,7 @@ solutions:
     description: 'The Instruments tab shows the selected vehicle''s telemetry as familiar gauges for attitude, heading, altitude, air speed, turn rate, and vertical speed, with flight time and battery at the top. Each tab icon in the details panel matches an alert icon in the outliner, so an alert leads directly to the tab that explains it.'
     media: /assets/images/case-studies/ground-control-station-instruments.png
   - title: checklist
-    description: 'The Checklist tab walks the operator through preflight checks for the selected vehicle: hardware, battery, sensors, GPS, and radio control. Passed checks gray out with a green tick, so whatever is left to confirm stands out.'
+    description: 'The Checklist tab guides the operator through preflight checks for the selected vehicle, including hardware, battery, sensors, GPS, and radio control. Checks that are complete turn gray with a green tick, making any remaining items easy to spot.'
     media: /assets/images/case-studies/ground-control-station-checklist.png
   - title: network
     description: 'The Network tab shows the health of the selected vehicle''s links: GPS status with satellite count and HDOP, plus RC and telemetry signal strength, each with its own signal rating. When a vehicle starts losing contact, this is where the operator sees why.'
