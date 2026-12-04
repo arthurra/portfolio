@@ -36,7 +36,7 @@ solutions:
     description: 'You can quickly update pricing tables by dragging and dropping a file. This approach, instead of manual entry or copy-pasting, greatly reduces the risk of errors.'
     media: /assets/images/case-studies/sales-analysis-update-pricing-form.png
   - title: Pricing Summary
-    description: Seeing the breakdown of multiple data pages in one view gives sales representatives high-level insights into the intricacies of each deal. View and compare data without ever having to change files or applications.
+    description: 'Sales representatives can see the breakdown of multiple data pages in one view, giving them high-level insights into each deal. They can view and compare data without switching files or applications.'
     media: /assets/images/case-studies/sales-analysis-pricing-summary.png
   - title: Expanded Pricing Summary
     description: Sales analysts can expand any summary section to open a live worksheet. They can edit the values and instantly see the effect on overall pricing in real-time. This allowed them to fine-tune prices for their customers with increased speed and accuracy.
