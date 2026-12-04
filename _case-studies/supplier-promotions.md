@@ -38,7 +38,7 @@ solutions:
     description: 'Early in the process, I listed out what the page needed to show, right next to the wireframes in Figma. The manufacturer knows how a product can be configured. The supplier knows if the price and lead time are fair. The promoter knows why the product solves the problem. The final page gives each expert their own column.'
     media: /assets/images/case-studies/supplier-promotions-three-kinds-of-expertise.png
   - title: project to promotion
-    description: 'Across about 90 gray wireframes, the page moved from a project page, to a product page, to a supplier-led opportunity page, and finally to a page led by the promoter. The promoter-led version is the one that shipped, with the promoter on the left, the product and its options in the center, and local suppliers on the right.'
+    description: 'Over about 90 gray wireframes, the page evolved from a project page to a product page, then to a supplier-led opportunity page, and finally to a promoter-led page. The version we shipped put the promoter on the left, the product and its options in the center, and local suppliers on the right.'
     media: /assets/images/case-studies/supplier-promotions-project-to-promotion.png
   - title: promotion details
     description: 'About 30 branded mockups followed, then a clickable prototype where you can pick a local supplier and compare price and shipping. The prototype went in front of potential customers to get their feedback and gauge market interest.'
