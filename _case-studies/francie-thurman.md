@@ -26,7 +26,7 @@ solutions:
     description: 'The design began with her initials. I created a swash f and t that share a crossbar to form a ligature. I tested it inside circles, squares, pentagons, and hexagons, both outlined and filled, sometimes letting the f’s tail break out of the frame. I also explored abstract geometric marks before choosing the ligature.'
     media: /assets/images/case-studies/francie-thurman-monogram-explorations.png
   - title: Serif or Sans
-    description: 'I paired the monogram with two wordmark directions, a bold serif and an airy, widely spaced sans, and set each in the same five layouts, from a single line to a stacked, framed lockup. The final lockups use the sans, which leaves the ligature to carry the elegance.'
+    description: 'I paired the monogram with two wordmark styles: a bold serif and a light, widely spaced sans. Each was set in five layouts, from a single line to a stacked, framed lockup. The final designs use the sans, letting the ligature provide the elegance.'
     media: /assets/images/case-studies/francie-thurman-type-directions.png
   - title: Color Study
     description: 'Five colorways tested the mark on light and dark grounds, from navy and coral to forest green and peach, and burgundy and gold. Blue and blush won. The blue reads as trustworthy and the blush keeps it friendly.'
