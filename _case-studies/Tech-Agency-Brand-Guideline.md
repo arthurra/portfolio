@@ -27,7 +27,7 @@ solutions:
     description: 'The logomark mixes a spaceship and an eye. The spaceship stands for launching new ideas and custom software, while the eye stands for scouting out problems and opportunities. I matched it with a logotype in a modified Gilroy ExtraBold, picked for its clean, geometric look.'
     media: /assets/images/case-studies/launch-scout-logo.png
   - title: Alignment
-    description: 'I aligned the wordmark to the center circle of the logomark and set the clear space around the logo to a square the size of the capital S, so the mark keeps its breathing room wherever it lands.'
+    description: 'I lined up the wordmark with the center circle of the logomark. To keep the logo clear, I set the space around it to match the size of the capital S, so it always has enough room wherever it is used.'
     media: /assets/images/case-studies/launch-scout-alignment.png
   - title: Layout Variations
     description: 'I drew horizontal and vertical lockups in full color and in knockout, so the logo fits a narrow website header, a square social avatar, or a tall banner without being squeezed.'
