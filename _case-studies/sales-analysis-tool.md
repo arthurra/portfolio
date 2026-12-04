@@ -48,7 +48,7 @@ solutions:
     description: 'Save Scenario lets an associate keep one set of numbers while trying out another. I created a wireframe for the Save Scenario flow with numbered steps and notes for the developers: save from the report header, name the scenario, and return to the file with a confirmation.'
     media: /assets/images/case-studies/sales-analysis-save-scenario-wireframes.png
   - title: Pricing Contract Terms
-    description: 'When you need to dive into the data, you can drill down to the value for every data field in the system. However, we reduced the need for manual entry by providing shortcuts to quickly copy data from one row to another or by duplicating a data template.'
+    description: 'When you need to look closely at the data, you can drill down to see the value for every field in the system. We also made it easier to avoid manual entry by adding shortcuts to quickly copy data from one row to another or duplicate a data template.'
     media: /assets/images/case-studies/sales-analysis-pricing-contract-terms.png
 ---
 
