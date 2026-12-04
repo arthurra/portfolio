@@ -36,7 +36,7 @@ solutions:
     description: 'Purple and navy are the main colors in the palette and help the brand feel credible. A secondary set of yellow, fuchsia, coral, seafoam, blue, and indigo adds energy to accents and highlights without overpowering the main colors.'
     media: /assets/images/case-studies/launch-scout-colors.png
   - title: Color Combinations
-    description: 'I set the mark on each palette color, as filled tiles and as standalone icons in every color.'
+    description: 'I placed the logo on each palette color, showing it as filled tiles and as standalone icons in every color.'
     media: /assets/images/case-studies/launch-scout-combinations.png
   - title: Typography
     description: 'Gilroy ExtraBold sets the headlines, Gilroy Light the subtitles, and Inter Medium the body copy. The two Gilroy weights give the hierarchy its contrast, and Inter keeps longer passages easy to read on screen.'
