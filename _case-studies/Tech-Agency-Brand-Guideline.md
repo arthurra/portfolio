@@ -39,7 +39,7 @@ solutions:
     description: 'I placed the logo on each palette color, showing it as filled tiles and as standalone icons in every color.'
     media: /assets/images/case-studies/launch-scout-combinations.png
   - title: Typography
-    description: 'Gilroy ExtraBold sets the headlines, Gilroy Light the subtitles, and Inter Medium the body copy. The two Gilroy weights give the hierarchy its contrast, and Inter keeps longer passages easy to read on screen.'
+    description: 'I used Gilroy ExtraBold for headlines, Gilroy Light for subtitles, and Inter Medium for body text. The two Gilroy weights create contrast in the hierarchy, and Inter makes longer text easy to read on screen.'
     media: /assets/images/case-studies/launch-scout-typography.png
   - title: Applications
     description: 'To see the concept in use, I placed the logo on mockups of stationery, business cards, outdoor and sidewalk signs, a roll-up banner, mugs, and a hoodie. They are presentation mockups for a concept that wasn''t chosen, not materials that were produced.'
