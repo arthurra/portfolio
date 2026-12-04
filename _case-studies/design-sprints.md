@@ -60,7 +60,7 @@ solutions:
     description: 'For the teacher matchmaking sprint, the hi-fi screens were turned into an Adobe XD prototype for teacher focus groups. The virtual classroom puts video, a shared whiteboard, and class chat side by side for teachers running remote lessons.'
     media: /assets/images/case-studies/design-sprints-prototype.png
   - title: what happened next
-    description: 'The supply chain sprint carried into a real build. My task dependency tree mapped the work-day and calendar-day offsets between a promotion''s tasks, and the developers turned it into the app''s business-day scheduling engine. 5 of the 7 screens I wireframed were built with close structure, the Gantt calendar became a sortable table, and Forecasts and Recipes were dropped.'
+    description: 'The supply chain sprint moved into a real build. My task dependency tree mapped the work-day and calendar-day gaps between promotion tasks, and the developers used it to build the app''s business-day scheduling engine. Five of the seven screens I wireframed were built with a similar structure. The Gantt calendar was replaced by a sortable table, and Forecasts and Recipes were left out.'
     media: /assets/images/case-studies/design-sprints-what-happened-next.png
 ---
 
