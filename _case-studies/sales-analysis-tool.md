@@ -30,7 +30,7 @@ grid_order: 2
 visible: true
 solutions:
   - title: Pricing List
-    description: Easily navigate a sortable list of pricing tables that are shared across users. No more outdated files that are emailed around that department. And the added security of having all work backed up and stored in a database.
+    description: You can easily navigate a sortable list of pricing tables that everyone can access. There’s no need to email outdated files anymore. All work is backed up and stored securely in a database.
     media: /assets/images/case-studies/sales-analysis-pricing-list.png
   - title: Update Pricing Form
     description: Quickly update pricing tables by dragging and dropping a file. Using this method rather than manually entering or pasting from another file dramatically reduces the risk of entry errors.
