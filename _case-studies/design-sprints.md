@@ -42,7 +42,7 @@ grid_order: 3
 visible: true
 solutions:
   - title: story map
-    description: 'Every sprint starts with a story map built live with the client. For the teacher matchmaking sprint, my design partner and I mapped the teacher''s work on a whiteboard, sticky note by sticky note, with the open questions written right above it. We then moved the Teacher and Future Educator maps into Miro and drew an MVP line through them.'
+    description: 'Every sprint starts with a story map built live with the client. For the teacher matchmaking sprint, my design partner and I mapped the teacher''s work on a whiteboard, sticky note by sticky note, with open questions written right above each one. We then moved the Teacher and Future Educator maps into Miro and drew an MVP line through them.'
     media: /assets/images/case-studies/design-sprints-story-map.png
   - title: personas and journeys
     description: 'For the orthopedic telemedicine platform, we drew a journey timeline for each person involved: patients, doctors, home-health nurses, and device reps. The patient''s timeline runs from the first consult through surgery questions, post-op care, and long-term check-ins, which showed where messaging, telemedicine, and surveys each needed to appear.'
