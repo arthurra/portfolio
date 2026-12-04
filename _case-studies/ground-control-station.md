@@ -38,7 +38,7 @@ solutions:
     description: 'The main change was to replace NASA''s ten stacked widgets with a compact vehicle list and a single details panel. Each row has a type icon, a name, a strip of color-coded status icons, and one or two contextual actions, with default, selected, and multi-select states. I designed about 65 icons in both solid and light styles for these rows.'
     media: /assets/images/case-studies/ground-control-station-vehicle-list.png
   - title: fly mode
-    description: 'In the final Fly Mode screen, eleven vehicles share the outliner and the map. Every vehicle on the map carries a callout with its altitude and speed, so those numbers sit right beside each icon. The toolbar along the map''s left edge holds the selection and flight tools, and the Traffic View and camera windows float over the map.'
+    description: 'On the final Fly Mode screen, eleven vehicles appear in the outliner and on the map. Each vehicle on the map has a callout showing its altitude and speed, so these numbers are right next to each icon. The toolbar on the left side of the map holds the selection and flight tools, while the Traffic View and camera windows float above the map.'
     media: /assets/images/case-studies/ground-control-station-fly-mode.png
   - title: vehicle status
     description: 'Selecting Vehicle 5 highlights its route on the map and its altitude profile in the timeline, with Vehicles 6 through 9 multi-selected alongside it. Red names and a warning triangle flag the vehicles that need attention. The Vehicle Status tab holds the flight mode, a flight path toggle, and the return, land, and emergency stop commands, with Emergency Stop set apart in red.'
