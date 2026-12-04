@@ -44,7 +44,7 @@ solutions:
     description: 'Getting admitted is the most exciting moment for students, but right now it''s just a plain verification modal that looks like "Move to Trash." I redesigned it as a full-screen, school-colored takeover with a shareable card sized for stories, and then sent the student straight into the admitted-students chat. This creates free distribution at the moment when students are most engaged.'
     media: /assets/images/case-studies/zeemee-design-exercise-admission-moment.png
   - title: topics picker
-    description: 'The audit called the legacy Topics screen the most under-designed surface in the app: an alphabetical list of 100+ items that the entire matching engine runs on. I rebuilt it as a categorized grid of emoji chips, led by what''s popular at the student''s own schools, so the screen that powers matching is one students actually want to tap.'
+    description: 'The audit found that the old Topics screen was the most overlooked part of the app: just an alphabetical list of over 100 items that the matching engine relies on. I redesigned it as a categorized grid of emoji chips, starting with what''s popular at each student''s school, so the matching screen is now something students want to use.'
     media: /assets/images/case-studies/zeemee-design-exercise-topics-picker.png
   - title: friends discovery
     description: 'Make Connections shipped one card at a time, no stack and no momentum, closer to a paginated form than a discovery feed. The rebuild gives it a swipeable stack, a school switcher, shared-topic context, and a one-tap Wave, so finding your people feels like the point instead of a chore.'
