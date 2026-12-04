@@ -37,7 +37,7 @@ grid_order: 9
 visible: true
 solutions:
   - title: service blueprint
-    description: 'AddnAide had already researched with its customers and internal staff and brought a profile of pain points by role. I organized them on a FigJam board, then built three swimlane service blueprints. This one follows an appointment from scheduling to a submitted time entry, with what the aide and the employer do in the top lanes, what goes wrong in red, and what we could do about it in yellow. Two clusters stood out right away, the approval loop and location tracking.'
+    description: 'AddnAide had already gathered feedback from customers and staff, creating a list of pain points for each role. I organized these on a FigJam board and built three swimlane service blueprints. This blueprint tracks an appointment from scheduling to submitting a time entry, showing what the aide and employer do in the top lanes, problems in red, and possible solutions in yellow. Two main issues stood out: the approval loop and location tracking.'
     media: /assets/images/case-studies/home-care-workflow-redesign-service-blueprint.png
   - title: visit calendar wireframes
     description: 'The existing appointments page put a month calendar under budget cards that couldn''t explain themselves, and the math broke in five-week months. My first wireframes reworked it into a week view with a budget report underneath, broken down by aide, because, as I noted on the frame, we''d need every aide tied to a client to work out the hours left. The per-aide report stayed a proposal. At our first retro the developers credited this round of wireframes with the team''s shared understanding, and one wrote, "Having a designer is always super helpful."'
