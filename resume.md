@@ -30,7 +30,7 @@ permalink: /resume/
 
     <div class="card u-mb-300">
       <header class="card__header">
-        <h3>Product Designer and Founder, Ryan Arthur Digital</h3>
+        <h3>Product Designer, Ryan Arthur Digital</h3>
         <p>2022 to 2023, 2025 to Present</p>
       </header>
       <div class="card__body card__body--plain">
