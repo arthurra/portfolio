@@ -46,7 +46,7 @@ solutions:
     description: Having accurate metrics is key to keeping things running smoothly. The status history shows when a job passes each checkpoint. This timeline helps review the job process and find ways to improve.
     media: /assets/images/case-studies/work-order-job-history.png
   - title: production queue
-    description: What was spread out across numerous paper workbooks is now consolidated into one queue that's easy to access. The new production queue provides accuracy and reliability for all machines running in multiple plants.
+    description: 'Instead of being scattered across many paper workbooks, everything is now in one easy-to-access queue. This new production queue provides accurate and reliable information for all machines in different plants.'
     media: /assets/images/case-studies/work-order-production-queue.png
   - title: work order products
     description: 'Technicians used to flip through manuals to calibrate machines properly for different processes throughout the day. By digitizing the specifications, we can deliver real-time product-specific data to the techs.'
