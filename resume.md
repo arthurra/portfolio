@@ -14,7 +14,7 @@ permalink: /resume/
         <h1>Ryan Arthur</h1>
       </header>
       <div class="card__body card__body--plain">
-        <p class="u-mb-300">14 years designing and building digital products inside small, mighty teams. I take B2B SaaS, enterprise, and 0-to-1 products from story-mapped discovery to production code, prototyping in the browser alongside the people who build them. I learned the practice at Launch Scout, refined it at Configure, and now run it at Ryan Arthur Digital with AI-assisted pipelines I build myself, where the agents prepare the drafts and people make the decisions. I'm building toward design-technologist work.</p>
+        <p class="u-mb-300">I’ve spent 14 years designing and building digital products with small, focused teams. I work on B2B SaaS, enterprise, and 0-to-1 products, taking them from story-mapped discovery all the way to production code. I like to prototype in the browser and collaborate closely with the people building the products. I learned my craft at Launch Scout, improved it at Configure, and now lead Ryan Arthur Digital, where I’ve set up my own AI-assisted pipelines. In my process, agents handle the drafts, but people always make the final decisions. My goal is to keep moving toward design-technologist work.</p>
         <a href="/assets/Ryan-Arthur-Product-Designer-Resume.pdf" class="button">
           <span class="button__icon">📄</span>
           Download PDF
