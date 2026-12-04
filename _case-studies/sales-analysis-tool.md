@@ -33,7 +33,7 @@ solutions:
     description: You can easily navigate a sortable list of pricing tables that everyone can access. There’s no need to email outdated files anymore. All work is backed up and stored securely in a database.
     media: /assets/images/case-studies/sales-analysis-pricing-list.png
   - title: Update Pricing Form
-    description: Quickly update pricing tables by dragging and dropping a file. Using this method rather than manually entering or pasting from another file dramatically reduces the risk of entry errors.
+    description: 'You can quickly update pricing tables by dragging and dropping a file. This approach, instead of manual entry or copy-pasting, greatly reduces the risk of errors.'
     media: /assets/images/case-studies/sales-analysis-update-pricing-form.png
   - title: Pricing Summary
     description: Seeing the breakdown of multiple data pages in one view gives sales representatives high-level insights into the intricacies of each deal. View and compare data without ever having to change files or applications.
