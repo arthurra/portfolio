@@ -23,9 +23,9 @@ visible: true
 solutions:
   - title: Matador Athletic Apparel Logo
     description: |-
-      The art style, minimalist, geometric, and modern, communicates strength through simplicity. The stylized bull horns and nose ring embedded in the wordmark are subtle yet iconic, emphasizing that Matador is about more than just performance; it’s about making an impact.
+      The minimalist, geometric style shows strength through simplicity. The stylized bull horns and nose ring in the wordmark are subtle but iconic, highlighting that Matador stands for more than performance. It’s about making an impact.
 
-      Deep navy blue symbolizes trust, authority, and professionalism, anchoring the brand in dependability. Vibrant red reflects passion, energy, and boldness—the daring spirit of a challenger unafraid of risks. Crisp white provides balance, representing clarity, honesty, and transparency.
+      Deep navy blue stands for trust, authority, and professionalism, grounding the brand in dependability. Vibrant red shows passion, energy, and boldness, capturing the spirit of a challenger who takes risks. Crisp white adds balance and represents clarity, honesty, and transparency.
     media: /assets/images/case-studies/matador.webp
 ---
 
