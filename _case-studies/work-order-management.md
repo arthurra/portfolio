@@ -31,7 +31,7 @@ grid_order: 13
 visible: true
 solutions:
   - title: jobs list
-    description: The jobs list helps users keep track of everything that's going on. Finding any job or group of jobs quickly by easily filtering or sorting the list helps plant managers save time and keep everything organized.
+    description: 'The jobs list lets users stay on top of all activity. Plant managers can quickly filter or sort the list to find any job or group of jobs, saving time and keeping things organized.'
     media: /assets/images/case-studies/work-order-jobs-list.png
   - title: new job form
     description: What was a complicated process with lots of paperwork became one easy-to-use form. Capturing this data early was crucial for a smooth workflow down that line. We only ask for a few essential details up front and even make suggestions to make the process quick and easy. Suggesting recently used data to the user helps reduce cognitive load and saves time on looking up contact details already in the system.
