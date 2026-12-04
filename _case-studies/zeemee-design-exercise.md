@@ -47,7 +47,7 @@ solutions:
     description: 'The audit found that the old Topics screen was the most overlooked part of the app: just an alphabetical list of over 100 items that the matching engine relies on. I redesigned it as a categorized grid of emoji chips, starting with what''s popular at each student''s school, so the matching screen is now something students want to use.'
     media: /assets/images/case-studies/zeemee-design-exercise-topics-picker.png
   - title: friends discovery
-    description: 'Make Connections shipped one card at a time, no stack and no momentum, closer to a paginated form than a discovery feed. The rebuild gives it a swipeable stack, a school switcher, shared-topic context, and a one-tap Wave, so finding your people feels like the point instead of a chore.'
+    description: 'The original Make Connections feature showed one card at a time, with no stack or sense of progress, making it feel more like a form than a discovery feed. I rebuilt it with a swipeable stack, a school switcher, shared-topic context, and a one-tap Wave, so finding friends feels natural and engaging.'
     media: /assets/images/case-studies/zeemee-design-exercise-friends-discovery.png
   - title: onboarding demo
     description: 'The redesigned first-run flow, clickable end to end, following one student from splash to her first Wave reply. Numbered pins on every screen surface the tradeoffs, risks, validation gates, and metrics behind each decision, so the demo makes its own argument.'
