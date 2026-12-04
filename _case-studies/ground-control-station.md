@@ -50,7 +50,7 @@ solutions:
     description: 'The Checklist tab guides the operator through preflight checks for the selected vehicle, including hardware, battery, sensors, GPS, and radio control. Checks that are complete turn gray with a green tick, making any remaining items easy to spot.'
     media: /assets/images/case-studies/ground-control-station-checklist.png
   - title: network
-    description: 'The Network tab shows the health of the selected vehicle''s links: GPS status with satellite count and HDOP, plus RC and telemetry signal strength, each with its own signal rating. When a vehicle starts losing contact, this is where the operator sees why.'
+    description: 'The Network tab displays the health of the selected vehicle''s connections, including GPS status with satellite count and HDOP, as well as RC and telemetry signal strength, each with its own rating. If a vehicle starts losing contact, the operator can find the reason here.'
     media: /assets/images/case-studies/ground-control-station-network.png
 ---
 
