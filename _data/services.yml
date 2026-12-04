@@ -18,7 +18,6 @@
     - name: html
     - name: css
     - name: javascript
-    - name: phoenix liveview
     - name: claude code
 - name: Logo Design
   category: branding
