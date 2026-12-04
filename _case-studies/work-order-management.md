@@ -43,7 +43,7 @@ solutions:
     description: 'Sometimes, products in a job were split across several work orders, which made tracking and optimizing tough for managers. By showing how each product is distributed, it became much easier to keep jobs organized and spot any bottlenecks.'
     media: /assets/images/case-studies/work-order-job-progress.png
   - title: job history
-    description: Access to accurate metrics is essential to ensuring everything is running smoothly. The status history visually represents when a job has progressed past each checkpoint. Seeing the timeline helps to evaluate the job process and identify opportunities to optimize.
+    description: Having accurate metrics is key to keeping things running smoothly. The status history shows when a job passes each checkpoint. This timeline helps review the job process and find ways to improve.
     media: /assets/images/case-studies/work-order-job-history.png
   - title: production queue
     description: What was spread out across numerous paper workbooks is now consolidated into one queue that's easy to access. The new production queue provides accuracy and reliability for all machines running in multiple plants.
