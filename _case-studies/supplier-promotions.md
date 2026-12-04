@@ -53,7 +53,7 @@ solutions:
     description: 'On the seller portal, the supplier''s promotions page shows counts for the last 7 days, 30 days, or all time at the top. Each promotion has its own card below, and company-owned promotions have a badge. I wrote the templates for the page, the stats, and the cards.ds.'
     media: /assets/images/case-studies/supplier-promotions-seller-promotions-page.png
   - title: create a promotion
-    description: 'A promotion is a name, some media, and a list of products, each with an optional lead time and promo price. Suppliers can reorder both lists with the arrow buttons. I mocked the form up in the browser first, and the production form shipped the next day.'
+    description: 'A promotion includes a name, some media, and a list of products, each with an optional lead time and promo price. Suppliers can reorder both lists using arrow buttons. I first mocked up the form in the browser, and the production version shipped the next day.'
     media: /assets/images/case-studies/supplier-promotions-create-a-promotion.png
   - title: friendly failure states
     description: 'Suppliers can add products by dropping in a PDF, and Configure''s AI pulls out the product details. When it can''t read a file, the modal says so plainly and offers a way forward. The second round of wireframes made that copy friendlier, and the built modal kept it word for word.'
