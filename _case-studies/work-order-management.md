@@ -49,7 +49,7 @@ solutions:
     description: 'Instead of being scattered across many paper workbooks, everything is now in one easy-to-access queue. This new production queue provides accurate and reliable information for all machines in different plants.'
     media: /assets/images/case-studies/work-order-production-queue.png
   - title: work order products
-    description: 'Technicians used to flip through manuals to calibrate machines properly for different processes throughout the day. By digitizing the specifications, we can deliver real-time product-specific data to the techs.'
+    description: 'Technicians once had to look through manuals to calibrate machines for different processes. Now, with digital specifications, they get real-time, product-specific data right when they need it.'
     media: /assets/images/case-studies/work-order-products.png
   - title: work order production summary
     description: Each work order's results are recorded and easily accessible for review. Every report can be easily printed and is formatted to look great so that it can be sent to clients.
