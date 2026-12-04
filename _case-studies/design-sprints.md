@@ -57,7 +57,7 @@ solutions:
     description: 'High-fidelity mockups made the telemedicine platform''s patient side feel real. Patients verify their identity with their name and date of birth, chat with their care team, and see that the conversation was encrypted when it ends.'
     media: /assets/images/case-studies/design-sprints-hi-fi-mockups.png
   - title: prototype
-    description: 'For the teacher matchmaking sprint, the hi-fi screens became an Adobe XD prototype for teacher focus groups. The virtual classroom puts video, a shared whiteboard, and class chat side by side for teachers running lessons from a distance.'
+    description: 'For the teacher matchmaking sprint, the hi-fi screens were turned into an Adobe XD prototype for teacher focus groups. The virtual classroom puts video, a shared whiteboard, and class chat side by side for teachers running remote lessons.'
     media: /assets/images/case-studies/design-sprints-prototype.png
   - title: what happened next
     description: 'The supply chain sprint carried into a real build. My task dependency tree mapped the work-day and calendar-day offsets between a promotion''s tasks, and the developers turned it into the app''s business-day scheduling engine. 5 of the 7 screens I wireframed were built with close structure, the Gantt calendar became a sortable table, and Forecasts and Recipes were dropped.'
