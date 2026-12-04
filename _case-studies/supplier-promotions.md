@@ -41,7 +41,7 @@ solutions:
     description: 'Over about 90 gray wireframes, the page evolved from a project page to a product page, then to a supplier-led opportunity page, and finally to a promoter-led page. The version we shipped put the promoter on the left, the product and its options in the center, and local suppliers on the right.'
     media: /assets/images/case-studies/supplier-promotions-project-to-promotion.png
   - title: promotion details
-    description: 'About 30 branded mockups followed, then a clickable prototype where you can pick a local supplier and compare price and shipping. The prototype went in front of potential customers to get their feedback and gauge market interest.'
+    description: 'Next, I created about 30 branded mockups, followed by a clickable prototype that let users pick a local supplier and compare prices and shipping. I shared the prototype with potential customers to get feedback and see how much interest there was.'
     media: /assets/images/case-studies/supplier-promotions-promotion-details.png
   - title: skinny skeleton
     description: 'Beside the full page I cut a skinny skeleton, the thinnest promotion that still works from promoter to supplier to checkout. I built it as an in-browser mockup in October 2023, days after my mockup of the full page.'
