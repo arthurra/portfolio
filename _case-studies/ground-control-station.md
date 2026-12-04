@@ -26,7 +26,7 @@ grid_order: 10
 visible: true
 solutions:
   - title: ui areas outline
-    description: 'Before drawing a single control, I split the screen into five zones: a navbar, an outliner, a details panel, the map with its toolbar, and a timeline. It works like the outliner, inspector, and viewport of a 3D or video tool, a structure that holds up as the number of vehicles grows.'
+    description: 'Before adding any controls, I divided the screen into five areas: a navbar, an outliner, a details panel, the map with its toolbar, and a timeline. This setup is similar to the outliner, inspector, and viewport found in 3D or video tools, and it works well even as more vehicles are added.'
     media: /assets/images/case-studies/ground-control-station-ui-areas-outline.png
   - title: low-fi wireframe
     description: 'The gray wireframe filled in each zone: an outliner tree with expandable vehicle rows and two quick actions per row, a tabbed details rail, a map toolbar, and playback controls. A top-down map can''t show altitude, so the timeline carried an altitude-over-distance profile with a scrubber from this very first wireframe.'
