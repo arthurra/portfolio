@@ -41,7 +41,7 @@ solutions:
     description: 'On the final Fly Mode screen, eleven vehicles appear in the outliner and on the map. Each vehicle on the map has a callout showing its altitude and speed, so these numbers are right next to each icon. The toolbar on the left side of the map holds the selection and flight tools, while the Traffic View and camera windows float above the map.'
     media: /assets/images/case-studies/ground-control-station-fly-mode.png
   - title: vehicle status
-    description: 'Selecting Vehicle 5 highlights its route on the map and its altitude profile in the timeline, with Vehicles 6 through 9 multi-selected alongside it. Red names and a warning triangle flag the vehicles that need attention. The Vehicle Status tab holds the flight mode, a flight path toggle, and the return, land, and emergency stop commands, with Emergency Stop set apart in red.'
+    description: 'When a vehicle is selected, its route is highlighted on the map and its altitude profile appears in the timeline. Vehicles can be multi-selected at the same time to highlight multiple flight plans. Vehicles that need attention are marked with red names and a warning triangle. The Vehicle Status tab shows the flight mode, a flight path toggle, and the return, land, and emergency stop commands, with Emergency Stop shown in red.'
     media: /assets/images/case-studies/ground-control-station-vehicle-status.png
   - title: instruments
     description: 'The Instruments tab turns the selected vehicle''s telemetry into familiar gauges for attitude, heading, altitude, air speed, turn rate, and vertical speed, with flight time and battery across the top. Each tab icon in the details panel matches an alert icon in the outliner, so an alert points straight to the tab that explains it.'
