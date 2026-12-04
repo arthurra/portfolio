@@ -29,7 +29,7 @@ solutions:
     description: 'I paired the monogram with two wordmark styles: a bold serif and a light, widely spaced sans. Each was set in five layouts, from a single line to a stacked, framed lockup. The final designs use the sans, letting the ligature provide the elegance.'
     media: /assets/images/case-studies/francie-thurman-type-directions.png
   - title: Color Study
-    description: 'Five colorways tested the mark on light and dark grounds, from navy and coral to forest green and peach, and burgundy and gold. Blue and blush won. The blue reads as trustworthy and the blush keeps it friendly.'
+    description: 'We tested five color combinations on both light and dark backgrounds, including navy and coral, forest green and peach, and burgundy and gold. Blue and blush were the final choices. Blue feels trustworthy, while blush adds friendliness.'
     media: /assets/images/case-studies/francie-thurman-colorways.png
   - title: Logo Kit
     description: 'The final kit covers every place the brand shows up: the monogram filled and framed for profile photos, a one-line wordmark for headers, and inline and stacked lockups that carry the eXp Realty credit. Each comes in full color, a light version for dark backgrounds and one color.'
