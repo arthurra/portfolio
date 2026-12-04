@@ -57,7 +57,7 @@ solutions:
     description: 'Discovery began with the idea of an onboarding wizard, but after all the changes in the log, we ended up with a checklist on the family''s dashboard. Each item opens a short form and can be completed in any order. When everything is finished, the checklist disappears, and the dashboard returns to normal.'
     media: /assets/images/case-studies/addnaide-private-pay-pilot-setup-checklist.png
   - title: job offer
-    description: 'The program sets a minimum and maximum hourly rate, and each family and caregiver agree on their own rate within it. A caregiver can accept the offer, suggest another rate, or turn it down, with an optional note, and her answer shows up as a notification on the family''s dashboard.'
+    description: 'The program sets a minimum and maximum hourly rate, and each family and caregiver agrees on a rate within that range. A caregiver can accept the offer, suggest a different rate, or decline with an optional note. The caregiver''s response appears as a notification on the family''s dashboard.'
     media: /assets/images/case-studies/addnaide-private-pay-pilot-job-offer.png
   - title: visit timer
     description: 'The late change shows up in a caregiver''s day here. She picks which program each visit counts against, and the hours draw down that program''s monthly budget, so a family''s publicly funded care and the care they pay for themselves never mix.'
