@@ -30,7 +30,7 @@ solutions:
     description: 'I lined up the wordmark with the center circle of the logomark. To keep the logo clear, I set the space around it to match the size of the capital S, so it always has enough room wherever it is used.'
     media: /assets/images/case-studies/launch-scout-alignment.png
   - title: Layout Variations
-    description: 'I drew horizontal and vertical lockups in full color and in knockout, so the logo fits a narrow website header, a square social avatar, or a tall banner without being squeezed.'
+    description: 'I created both horizontal and vertical versions of the logo, in full color and knockout. This way, the logo can fit a narrow website header, a square social avatar, or a tall banner without getting squeezed.'
     media: /assets/images/case-studies/launch-scout-layout.png
   - title: Color Palette
     description: 'Purple and navy anchor the palette and carry the brand''s credibility. A secondary set of yellow, fuchsia, coral, seafoam, blue, and indigo brings energy to accents and highlights without taking over.'
