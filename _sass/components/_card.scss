@@ -26,5 +26,13 @@
         width: 100%;
       }
     }
+
+    // Plain body: text sits on the white card, without the tinted inset panel.
+    &--plain {
+      padding: 0;
+      background-color: transparent;
+      border-radius: 0;
+      box-shadow: none;
+    }
   }
 }
