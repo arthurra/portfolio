@@ -54,7 +54,7 @@ solutions:
     description: 'I estimated each card by reviewing the code it would affect, so the estimate was based on the codebase, not on memory. If another card already covered some of the work, the worksheet listed the file and line, and the hours were adjusted. The required cards totaled 237.5 hours, just under the 240-hour budget, and we checked the total by adding up every card on the board.'
     media: /assets/images/case-studies/addnaide-private-pay-pilot-estimate.png
   - title: setup checklist
-    description: 'Discovery started with an onboarding wizard in mind and ended, after all that back-and-forth in the log, on a checklist on the family''s dashboard. Each item opens its own short form and can be done in any order. Once everything is done, the checklist disappears and the dashboard is just the dashboard.'
+    description: 'Discovery began with the idea of an onboarding wizard, but after all the changes in the log, we ended up with a checklist on the family''s dashboard. Each item opens a short form and can be completed in any order. When everything is finished, the checklist disappears, and the dashboard returns to normal.'
     media: /assets/images/case-studies/addnaide-private-pay-pilot-setup-checklist.png
   - title: job offer
     description: 'The program sets a minimum and maximum hourly rate, and each family and caregiver agree on their own rate within it. A caregiver can accept the offer, suggest another rate, or turn it down, with an optional note, and her answer shows up as a notification on the family''s dashboard.'
