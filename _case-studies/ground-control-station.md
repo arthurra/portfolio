@@ -44,7 +44,7 @@ solutions:
     description: 'When a vehicle is selected, its route is highlighted on the map and its altitude profile appears in the timeline. Vehicles can be multi-selected at the same time to highlight multiple flight plans. Vehicles that need attention are marked with red names and a warning triangle. The Vehicle Status tab shows the flight mode, a flight path toggle, and the return, land, and emergency stop commands, with Emergency Stop shown in red.'
     media: /assets/images/case-studies/ground-control-station-vehicle-status.png
   - title: instruments
-    description: 'The Instruments tab turns the selected vehicle''s telemetry into familiar gauges for attitude, heading, altitude, air speed, turn rate, and vertical speed, with flight time and battery across the top. Each tab icon in the details panel matches an alert icon in the outliner, so an alert points straight to the tab that explains it.'
+    description: 'The Instruments tab shows the selected vehicle''s telemetry as familiar gauges for attitude, heading, altitude, air speed, turn rate, and vertical speed, with flight time and battery at the top. Each tab icon in the details panel matches an alert icon in the outliner, so an alert leads directly to the tab that explains it.'
     media: /assets/images/case-studies/ground-control-station-instruments.png
   - title: checklist
     description: 'The Checklist tab walks the operator through preflight checks for the selected vehicle: hardware, battery, sensors, GPS, and radio control. Passed checks gray out with a green tick, so whatever is left to confirm stands out.'
