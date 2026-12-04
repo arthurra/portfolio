@@ -47,7 +47,7 @@ solutions:
     description: 'Alongside the full page, I created a slimmed-down version. The simplest promotion flow still worked from promoter to supplier to checkout. I built this as an in-browser mockup in October 2023, just days after finishing the full-page static mockup.'
     media: /assets/images/case-studies/supplier-promotions-skinny-skeleton.png
   - title: dashboard requirements
-    description: 'Before drawing the promoter dashboard, I listed what a promoter would want to know, from views and shares to purchases and commission revenue, then tried four layouts against that list. We dropped commission tracking because the information was too sensitive to track, so the shipped dashboards count views, shares, and purchases instead.'
+    description: 'Before designing the promoter dashboard, I made a list of what promoters would want to see, like views, shares, purchases, and commission revenue, and tested four layouts based on that list. We decided not to track commission revenue because it was too sensitive, so the final dashboards show views, shares, and purchases.'
     media: /assets/images/case-studies/supplier-promotions-dashboard-requirements.png
   - title: seller promotions page
     description: 'On the seller portal, a supplier''s promotions page leads with those counts for the last 7 days, 30 days, or all time, with a card for each promotion below and a badge on the ones their company owns. I wrote the templates for the page, its stats, and its cards.'
