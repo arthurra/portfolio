@@ -1,34 +1,11 @@
 ---
 title: Home Care Workflow Redesign
-description: >-
-  Between January and May 2026 I redesigned how AddnAide's home care aides
-  log their visits and how those hours get reviewed, then designed the admin
-  areas that turned the app into a platform. I built nearly all of the mockups
-  as working Phoenix LiveView pages inside the product.
-problem: >-
-  Aides log their visits on a phone, out in the field. In AddnAide, any edit to a time entry restarted approval for both
-  the aide and the employer, and nothing on screen said so. Budgets broke in
-  five-week months, and location checks failed whenever the work happened
-  away from the client's address, with no fallback that would satisfy
-  Medicaid. Then, in February, the scope grew: the team had 8 weeks to turn the
-  app into a multi-tenant platform, with Medicaid
-  documentation as the compliance driver.
-role: >-
-  I joined Launch Scout's team on AddnAide through my practice, Ryan Arthur
-  Digital, built the discovery boards, wireframed for desktop and mobile, and
-  then designed in the codebase inside AddnAide's existing design system. In my
-  649 commits from January 16 to May 1, I wrote 56% of the app's HEEx template
-  lines, 32% of its SCSS, and nearly all of its 44 Phoenix LiveView mockup
-  routes. The developers built the multi-tenant data separation, notification
-  settings from my design, the content moderation backend, and the production
-  role switcher from my mockup.
-outcome: >-
-  By May 1 the redesigned visit timer and review flows, a dark theme, and five
-  admin areas were in production, with the style guide in the repo for whoever
-  builds next. When help-desk and product-owner feedback came back on the visit
-  timer, I picked it up in August during the private-pay pilot, so a paused
-  timer now tells aides their hours still need saving.<br /> <a href="/case-studies/addnaide-private-pay-pilot.html" class="button u-mt-100">Read the Pilot Case Study</a>
+description: 'From January to May 2026, I updated how AddnAide''s home care aides log their visits and how those hours are reviewed. I also designed the admin areas that made the app a full platform. Most of the mockups I built were working Phoenix LiveView pages inside the product.'
+problem: 'Aides use their phones to log visits while working in the field. In AddnAide, editing a time entry would restart approval for both the aide and employer, but the app didn’t show this. Budgets didn’t work in five-week months, and location checks failed if work happened away from the client’s address, with no fallback for Medicaid. In February, the project scope expanded, and the team had eight weeks to turn the app into a multi-tenant platform, driven by Medicaid compliance.'
+role: 'I joined Launch Scout''s team on AddnAide through my practice, Ryan Arthur Digital. I built the discovery boards, wireframed for both desktop and mobile, and designed directly in the codebase using AddnAide''s design system. Between January 16 and May 1, I made 649 commits, writing 56% of the app’s HEEx template lines, 32% of its SCSS, and dozens of Phoenix LiveView mockups. The developers used my designs to build multi-tenant data separation, notification settings, the content moderation backend, and the production role switcher.'
+outcome: 'By May 1, the redesigned visit timer, review flows, dark theme, and five admin areas were live in production. The style guide was also in the repo for future developers. When help-desk and product-owner feedback came in about the visit timer, I addressed it in August during the private-pay pilot. Now, a paused timer tells aides their hours still need to be saved.<br /> <a href="/case-studies/addnaide-private-pay-pilot.html" class="button u-mt-100">Read the Pilot Case Study</a>'
 cover_image: /assets/images/case-studies/thumbnails/home-care-workflow-redesign-thumbnail.png
+color: blue
 category: product design
 services:
   - name: UI Design
@@ -49,93 +26,39 @@ services:
       - name: HEEx
       - name: SCSS
       - name: Dark Theme
-testimonial: >-
-  AddnAide, from the Council on Aging of Southwest Ohio, helps older adults
-  and their families find and hire in-home caregivers, including caregivers
-  paid through the Council's programs for older adults.
-cite: "Council on Aging of Southwest Ohio"
+testimonial: 'AddnAide, from the Council on Aging of Southwest Ohio, helps older adults and their families find and hire in-home caregivers, including caregivers paid through the Council''s programs for older adults.'
+cite: Council on Aging of Southwest Ohio
 icon: "\U0001F4CB"
-color: blue
 tags:
   - name: Healthcare
-visible: true
 size: large
-grid_order: 9
 aspect: wide
+grid_order: 9
+visible: true
 solutions:
   - title: service blueprint
-    description: >-
-      AddnAide had already researched with its customers and internal staff
-      and brought a profile of pain points by role. I organized them on a
-      FigJam board, then built three swimlane service blueprints. This one follows an
-      appointment from scheduling to a submitted time entry, with what the
-      aide and the employer do in the top lanes, what goes wrong in red, and
-      what we could do about it in yellow. Two clusters stood out right away,
-      the approval loop and location tracking.
+    description: 'AddnAide had already researched with its customers and internal staff and brought a profile of pain points by role. I organized them on a FigJam board, then built three swimlane service blueprints. This one follows an appointment from scheduling to a submitted time entry, with what the aide and the employer do in the top lanes, what goes wrong in red, and what we could do about it in yellow. Two clusters stood out right away, the approval loop and location tracking.'
     media: /assets/images/case-studies/home-care-workflow-redesign-service-blueprint.png
   - title: visit calendar wireframes
-    description: >-
-      The existing appointments page put a month calendar under budget cards
-      that couldn't explain themselves, and the math broke in five-week
-      months. My first wireframes reworked it into a week view with a budget
-      report underneath, broken down by aide, because, as I noted on the
-      frame, we'd need every aide tied to a client to work out the hours
-      left. The per-aide report stayed a proposal. At our first retro the
-      developers credited this round of wireframes with the team's shared
-      understanding, and one wrote, "Having a designer is always super
-      helpful."
+    description: 'The existing appointments page put a month calendar under budget cards that couldn''t explain themselves, and the math broke in five-week months. My first wireframes reworked it into a week view with a budget report underneath, broken down by aide, because, as I noted on the frame, we''d need every aide tied to a client to work out the hours left. The per-aide report stayed a proposal. At our first retro the developers credited this round of wireframes with the team''s shared understanding, and one wrote, "Having a designer is always super helpful."'
     media: /assets/images/case-studies/home-care-workflow-redesign-visit-calendar-wireframes.png
   - title: visit timer wireframes
-    description: >-
-      The aide's dashboard puts the visit timer first, with the verification
-      method, a clock-out reminder, and pending visits they can approve, edit,
-      or deny in one tap. I drew it for desktop and mobile, because aides do
-      this work in the field. My commits from January 23 to February 4 build
-      these cards one for one.
+    description: 'The aide''s dashboard puts the visit timer first, with the verification method, a clock-out reminder, and pending visits they can approve, edit, or deny in one tap. I drew it for desktop and mobile, because aides do this work in the field. My commits from January 23 to February 4 build these cards one for one.'
     media: /assets/images/case-studies/home-care-workflow-redesign-visit-timer-wireframes.png
   - title: time entry review
-    description: >-
-      On the reviewer's side, a time entry without location data carries an
-      "Unverified time entry" note above Approve, Edit, and Deny, and an
-      activity feed lists every edit. These wireframes also held the bigger
-      proposals from the blueprint: approval that only resets on material
-      changes, a simple reject, highlighting what changed, and fallbacks when
-      location fails. Those stayed proposals and didn't ship in this
-      engagement.
+    description: 'On the reviewer''s side, a time entry without location data carries an "Unverified time entry" note above Approve, Edit, and Deny, and an activity feed lists every edit. These wireframes also held the bigger proposals from the blueprint: approval that only resets on material changes, a simple reject, highlighting what changed, and fallbacks when location fails. Those stayed proposals and didn''t ship in this engagement.'
     media: /assets/images/case-studies/home-care-workflow-redesign-time-entry-review.png
   - title: usability-test prototype
-    description: >-
-      By mid-March the redesign was running, so I built a task-based
-      usability-test prototype from screens of the app as built, set up as a
-      Hotjar-hosted Figma test for aides and employers. Instruction cards walk
-      a participant through two tasks, approving a visit and scheduling one,
-      and the screens show the budget bar and location check now living on
-      the visit timer.
+    description: 'By mid-March the redesign was running, so I built a task-based usability-test prototype from screens of the app as built, set up as a Hotjar-hosted Figma test for aides and employers. Instruction cards walk a participant through two tasks, approving a visit and scheduling one, and the screens show the budget bar and location check now living on the visit timer.'
     media: /assets/images/case-studies/home-care-workflow-redesign-usability-test-prototype.png
   - title: mockup to production
-    description: >-
-      The multi-tenant platform needed admin areas for funders, services,
-      fiscal management providers, agreements, and system alerts. I
-      wireframed them in two rounds, then built each one as a dev-only
-      LiveView mockup route, so the team could click through real pages
-      before any data existed. On March 18 and 19 I committed mockups for five areas,
-      and each became a production page between April 3 and May 1, two to six
-      weeks later.
+    description: 'The multi-tenant platform needed admin areas for funders, services, fiscal management providers, agreements, and system alerts. I wireframed them in two rounds, then built each one as a dev-only LiveView mockup route, so the team could click through real pages before any data existed. On March 18 and 19 I committed mockups for five areas, and each became a production page between April 3 and May 1, two to six weeks later.'
     media: /assets/images/case-studies/home-care-workflow-redesign-mockup-to-production.png
   - title: dark theme
-    description: >-
-      AddnAide had no dark mode, so I built one in February 2026. It lives in
-      a single SCSS file that follows the device's color scheme and leaves
-      every existing component file untouched, with tokens tuned for
-      contrast on dark surfaces. I wrote 1,468 of its 1,469 lines.
+    description: 'AddnAide had no dark mode, so I built one in February 2026. It lives in a single SCSS file that follows the device''s color scheme and leaves every existing component file untouched, with tokens tuned for contrast on dark surfaces. I wrote 1,468 of its 1,469 lines.'
     media: /assets/images/case-studies/home-care-workflow-redesign-dark-theme.png
   - title: style guide
-    description: >-
-      I wrote a 17-section design style guide for the developers and AI agents
-      working in the codebase, and it also renders inside the app at
-      /design-guide. It covers tokens, components, accessibility, and dark
-      mode, with do and don't examples throughout and one architecture
-      decision record explaining why the app stays on custom SCSS rather than
-      Tailwind.
+    description: 'I wrote a 17-section design style guide for the developers and AI agents working in the codebase, and it also renders inside the app at /design-guide. It covers tokens, components, accessibility, and dark mode, with do and don''t examples throughout and one architecture decision record explaining why the app stays on custom SCSS rather than Tailwind.'
     media: /assets/images/case-studies/home-care-workflow-redesign-style-guide.png
 ---
+
