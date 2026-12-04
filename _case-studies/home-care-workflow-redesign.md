@@ -58,7 +58,7 @@ solutions:
     description: 'AddnAide didn’t have a dark mode, so I built one in February 2026. It’s contained in a single SCSS file that follows the device’s color scheme and leaves all existing component files unchanged. The tokens are tuned for contrast on dark backgrounds.'
     media: /assets/images/case-studies/home-care-workflow-redesign-dark-theme.png
   - title: style guide
-    description: 'I wrote a 17-section design style guide for the developers and AI agents working in the codebase, and it also renders inside the app at /design-guide. It covers tokens, components, accessibility, and dark mode, with do and don''t examples throughout and one architecture decision record explaining why the app stays on custom SCSS rather than Tailwind.'
+    description: 'I wrote a 17-section design style guide for developers and AI agents working in the codebase. The guide covers tokens, components, accessibility, and dark mode, with do and don’t examples throughout. It includes an architecture decision record explaining why the app uses custom SCSS instead of Tailwind.'
     media: /assets/images/case-studies/home-care-workflow-redesign-style-guide.png
 ---
 
