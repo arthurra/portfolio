@@ -42,7 +42,7 @@ solutions:
     description: Sales analysts can expand any summary section to open a live worksheet. They can edit values and immediately see how those changes affect overall pricing. This helped them fine-tune prices for customers more quickly and accurately.
     media: /assets/images/case-studies/sales-analysis-pricing-summary-expanded.png
   - title: From Upload to Answer
-    description: 'The whole loop in one pass: start a pricing, upload the account''s files, then dial a modifier and watch the variance and grand total update as you type. Sales associates could try a deal structure in seconds instead of rebuilding a spreadsheet.'
+    description: 'The whole process happens in one go: start a pricing, upload the account’s files, adjust a modifier, and watch the variance and total update as you type. Sales associates could try out different deal structures in seconds instead of rebuilding a spreadsheet each time.'
     media: /assets/images/case-studies/sales-analysis-sales-analysis-slide.gif
   - title: Save Scenario Wireframes
     description: 'Save Scenario lets an associate keep one set of numbers while trying another. I wireframed a Save Scenario flow with numbered steps and notes for the developers: save from the report header, name the scenario, and land back on the file with a confirmation.'
