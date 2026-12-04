@@ -44,7 +44,7 @@ solutions:
     description: 'Next, I created about 30 branded mockups, followed by a clickable prototype that let users pick a local supplier and compare prices and shipping. I shared the prototype with potential customers to get feedback and see how much interest there was.'
     media: /assets/images/case-studies/supplier-promotions-promotion-details.png
   - title: skinny skeleton
-    description: 'Beside the full page I cut a skinny skeleton, the thinnest promotion that still works from promoter to supplier to checkout. I built it as an in-browser mockup in October 2023, days after my mockup of the full page.'
+    description: 'Alongside the full page, I created a slimmed-down version. The simplest promotion flow still worked from promoter to supplier to checkout. I built this as an in-browser mockup in October 2023, just days after finishing the full-page version.'
     media: /assets/images/case-studies/supplier-promotions-skinny-skeleton.png
   - title: dashboard requirements
     description: 'Before drawing the promoter dashboard, I listed what a promoter would want to know, from views and shares to purchases and commission revenue, then tried four layouts against that list. We dropped commission tracking because the information was too sensitive to track, so the shipped dashboards count views, shares, and purchases instead.'
