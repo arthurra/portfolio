@@ -55,7 +55,7 @@ solutions:
     description: 'The multi-tenant platform needed admin areas for funders, services, fiscal management providers, agreements, and system alerts. I created wireframes in two rounds, then built each as a developer-only LiveView mockup route. This let the team click through real pages before any data was available. On March 18 and 19, I committed mockups for five areas, and each became a production page between April 3 and May 1, two to six weeks later.'
     media: /assets/images/case-studies/home-care-workflow-redesign-mockup-to-production.png
   - title: dark theme
-    description: 'AddnAide had no dark mode, so I built one in February 2026. It lives in a single SCSS file that follows the device''s color scheme and leaves every existing component file untouched, with tokens tuned for contrast on dark surfaces. I wrote 1,468 of its 1,469 lines.'
+    description: 'AddnAide didn’t have a dark mode, so I built one in February 2026. It’s contained in a single SCSS file that follows the device’s color scheme and leaves all existing component files unchanged. The tokens are tuned for contrast on dark backgrounds.'
     media: /assets/images/case-studies/home-care-workflow-redesign-dark-theme.png
   - title: style guide
     description: 'I wrote a 17-section design style guide for the developers and AI agents working in the codebase, and it also renders inside the app at /design-guide. It covers tokens, components, accessibility, and dark mode, with do and don''t examples throughout and one architecture decision record explaining why the app stays on custom SCSS rather than Tailwind.'
