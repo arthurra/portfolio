@@ -15,7 +15,7 @@ permalink: /about/
         <h1>About</h1>
       </header>
 
-      <div class="card__body">
+      <div class="card__body card__body--plain">
         <p class="u-mb-300">I have spent 14 years designing digital products inside small, mighty teams, working from the user's story up. Every engagement starts the same way, with user story mapping and stakeholder interviews to find the real demand, and then the work moves into the browser, where I prototype alongside the build team instead of handing comps over a wall. Lately I pair that practice with AI agents I author. They prepare the drafts and people make every decision, so weeks of discovery fit into days and the work stays story-map-first.</p>
 
         <p class="u-mb-300">I learned the approach across a decade at Launch Scout, a custom-software consultancy where I designed B2B SaaS, enterprise, and 0-to-1 products in finance, healthcare and pharma, manufacturing, AEC and construction, EdTech, and Web3. Story mapping anchored every engagement, and the "Design Sandwich" kept UX, development, and UI iterating together rather than separately. That decade is where I learned to design in code, shipping the production front ends that reached real users.</p>

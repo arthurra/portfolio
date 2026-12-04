@@ -13,8 +13,8 @@ permalink: /resume/
         </div>
         <h1>Ryan Arthur</h1>
       </header>
-      <div class="card__body">
-        <p class="u-mb-300">14 years designing and building digital products inside small, mighty teams. I take B2B SaaS, enterprise, and 0-to-1 products from story-mapped discovery to production code, prototyping in the browser alongside the people who build them. I learned the practice at Launch Scout, refined it at Configure, and now run it at Ryan Arthur Digital with AI-assisted pipelines I build myself, where the agents prepare the drafts and people make the decisions.</p>
+      <div class="card__body card__body--plain">
+        <p class="u-mb-300">14 years designing and building digital products inside small, mighty teams. I take B2B SaaS, enterprise, and 0-to-1 products from story-mapped discovery to production code, prototyping in the browser alongside the people who build them. I learned the practice at Launch Scout, refined it at Configure, and now run it at Ryan Arthur Digital with AI-assisted pipelines I build myself, where the agents prepare the drafts and people make the decisions. I'm building toward design-technologist work.</p>
         <a href="/assets/Ryan-Arthur-Product-Designer-Resume.pdf" class="button">
           <span class="button__icon">📄</span>
           Download PDF
