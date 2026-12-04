@@ -34,7 +34,7 @@ solutions:
     description: 'The jobs list lets users stay on top of all activity. Plant managers can quickly filter or sort the list to find any job or group of jobs, saving time and keeping things organized.'
     media: /assets/images/case-studies/work-order-jobs-list.png
   - title: new job form
-    description: What was a complicated process with lots of paperwork became one easy-to-use form. Capturing this data early was crucial for a smooth workflow down that line. We only ask for a few essential details up front and even make suggestions to make the process quick and easy. Suggesting recently used data to the user helps reduce cognitive load and saves time on looking up contact details already in the system.
+    description: 'A process that once involved lots of paperwork is now a single, easy-to-use form. Collecting this data early helps keep the workflow smooth. We only ask for a few key details at the start and suggest options to speed things up. By showing recently used data, we make it easier for users and save time searching for contact details already in the system.'
     media: /assets/images/case-studies/work-order-new-job-form.png
   - title: job products
     description: 'Every job has a lot of moving parts. Here we can track all of the products that this job is for during the lifecycle of the job. Workers across several departments all see the same information at the same time, allowing them to work simultaneously. Users can add and update information as it comes in so that no one ever misses a beat.'
