@@ -39,7 +39,7 @@ solutions:
     description: 'Sales representatives can see the breakdown of multiple data pages in one view, giving them high-level insights into each deal. They can view and compare data without switching files or applications.'
     media: /assets/images/case-studies/sales-analysis-pricing-summary.png
   - title: Expanded Pricing Summary
-    description: Sales analysts can expand any summary section to open a live worksheet. They can edit the values and instantly see the effect on overall pricing in real-time. This allowed them to fine-tune prices for their customers with increased speed and accuracy.
+    description: Sales analysts can expand any summary section to open a live worksheet. They can edit values and immediately see how those changes affect overall pricing. This helped them fine-tune prices for customers more quickly and accurately.
     media: /assets/images/case-studies/sales-analysis-pricing-summary-expanded.png
   - title: From Upload to Answer
     description: 'The whole loop in one pass: start a pricing, upload the account''s files, then dial a modifier and watch the variance and grand total update as you type. Sales associates could try a deal structure in seconds instead of rebuilding a spreadsheet.'
