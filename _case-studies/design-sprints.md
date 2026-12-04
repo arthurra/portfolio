@@ -45,7 +45,7 @@ solutions:
     description: 'Every sprint begins with a live story map session with the client. For the teacher matchmaking sprint, my design partner and I mapped out the teacher''s work on a whiteboard, adding sticky notes for each step and writing open questions above them. We later moved the Teacher and Future Educator maps into Miro and marked the MVP line.'
     media: /assets/images/case-studies/design-sprints-story-map.png
   - title: personas and journeys
-    description: 'For the orthopedic telemedicine platform, we drew a journey timeline for each person involved: patients, doctors, home-health nurses, and device reps. The patient timeline runs from the first consult through surgery questions, post-op care, and long-term check-ins, showing where messaging, telemedicine, and surveys needed to appear.'
+    description: 'For the orthopedic telemedicine platform, we created a journey timeline for everyone involved: patients, doctors, home-health nurses, and device reps. The patient timeline starts with the first consult and covers surgery questions, post-op care, and long-term check-ins, showing where messaging, telemedicine, and surveys fit in.'
     media: /assets/images/case-studies/design-sprints-personas-and-journeys.png
   - title: ui flow outline
     description: 'The UI flow outline names every view and the actions a person can take there before any screen gets drawn. For Applaud''s new Topics module, it separated the employee''s messages, posts, and DMs from the HR admin''s dashboard, and grayed out the stories we chose to defer.'
