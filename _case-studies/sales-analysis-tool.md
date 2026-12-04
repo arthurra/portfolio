@@ -45,7 +45,7 @@ solutions:
     description: 'The whole process happens in one go: start a pricing, upload the account’s files, adjust a modifier, and watch the variance and total update as you type. Sales associates could try out different deal structures in seconds instead of rebuilding a spreadsheet each time.'
     media: /assets/images/case-studies/sales-analysis-sales-analysis-slide.gif
   - title: Save Scenario Wireframes
-    description: 'Save Scenario lets an associate keep one set of numbers while trying another. I wireframed a Save Scenario flow with numbered steps and notes for the developers: save from the report header, name the scenario, and land back on the file with a confirmation.'
+    description: 'Save Scenario lets an associate keep one set of numbers while trying out another. I created a wireframe for the Save Scenario flow with numbered steps and notes for the developers: save from the report header, name the scenario, and return to the file with a confirmation.'
     media: /assets/images/case-studies/sales-analysis-save-scenario-wireframes.png
   - title: Pricing Contract Terms
     description: 'When you need to dive into the data, you can drill down to the value for every data field in the system. However, we reduced the need for manual entry by providing shortcuts to quickly copy data from one row to another or by duplicating a data template.'
