@@ -33,7 +33,7 @@ solutions:
     description: 'I created both horizontal and vertical versions of the logo, in full color and knockout. This way, the logo can fit a narrow website header, a square social avatar, or a tall banner without getting squeezed.'
     media: /assets/images/case-studies/launch-scout-layout.png
   - title: Color Palette
-    description: 'Purple and navy anchor the palette and carry the brand''s credibility. A secondary set of yellow, fuchsia, coral, seafoam, blue, and indigo brings energy to accents and highlights without taking over.'
+    description: 'Purple and navy are the main colors in the palette and help the brand feel credible. A secondary set of yellow, fuchsia, coral, seafoam, blue, and indigo adds energy to accents and highlights without overpowering the main colors.'
     media: /assets/images/case-studies/launch-scout-colors.png
   - title: Color Combinations
     description: 'I set the mark on each palette color, as filled tiles and as standalone icons in every color.'
