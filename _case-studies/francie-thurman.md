@@ -32,7 +32,7 @@ solutions:
     description: 'We tested five color combinations on both light and dark backgrounds, including navy and coral, forest green and peach, and burgundy and gold. Blue and blush were the final choices. Blue feels trustworthy, while blush adds friendliness.'
     media: /assets/images/case-studies/francie-thurman-colorways.png
   - title: Logo Kit
-    description: 'The final kit covers every place the brand shows up: the monogram filled and framed for profile photos, a one-line wordmark for headers, and inline and stacked lockups that carry the eXp Realty credit. Each comes in full color, a light version for dark backgrounds and one color.'
+    description: 'The final kit includes everything the brand needs: a filled, framed monogram for profile photos, a one-line wordmark for headers, and both inline and stacked lockups with the eXp Realty credit. Each version comes in full color, a light option for dark backgrounds, and a one-color version.'
     media: /assets/images/case-studies/francie-thurman-logo-kit.png
   - title: Brand Identity
     description: 'Together, the monogram, the light wordmark and a palette of navy, blue, blush and cream give Francie an identity that feels polished for luxury listings while staying approachable for the clients she works with.'
