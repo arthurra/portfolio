@@ -24,8 +24,11 @@ description: >- # this means to ignore newlines until "baseurl:"
   Senior product designer. 14 years building digital products with small, mighty teams, story-mapped and prototyped in the browser.
 author: Ryan Arthur
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://ryanarthurdigital.com/" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://ryanarthurdigital.com" # the base hostname & protocol for your site, e.g. http://example.com
 github_username: arthurra
+# Fallback social-preview image (og:image / twitter:image) for pages without
+# their own `image` or `cover_image`. See _plugins/social_image.rb.
+social_image_fallback: /android-chrome-512x512.png
 
 # Build settings
 theme: minima
