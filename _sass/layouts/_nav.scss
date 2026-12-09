@@ -6,6 +6,9 @@
   justify-content: space-between;
 
   @include mq(small) {
+    flex-wrap: wrap;
+    row-gap: var(--space-150);
+
     .button {
       padding: 0 var(--space-100);
     }

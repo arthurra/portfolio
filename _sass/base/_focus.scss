@@ -1,0 +1,45 @@
+@use "../tokens/mixins" as *;
+
+// Keyboard focus. Browsers' default rings are thin and pick up whatever color
+// the platform likes; this one is drawn from the palette and only shows for
+// keyboard focus (:focus-visible), not for mouse clicks.
+:focus-visible {
+  outline: 3px solid var(--color-primary-700);
+  outline-offset: 3px;
+}
+
+// On the purple accent bands (Services, footer) and the dark service cards a
+// purple ring disappears, so it turns white there.
+.section--accent :focus-visible,
+.service-card :focus-visible {
+  outline-color: #fff;
+}
+
+// <main> is a skip-link target, not a control: no ring when it takes focus.
+main:focus {
+  outline: none;
+}
+
+.skip-link {
+  position: absolute;
+  top: var(--space-050);
+  left: var(--space-050);
+  z-index: 100;
+  padding: var(--space-050) var(--space-100);
+  color: #fff;
+  background-color: var(--color-primary-700);
+  border-radius: var(--border-radius-100);
+  translate: 0 -200%;
+
+  // The global a:hover/a:focus-visible color is primary-700, the same as this
+  // background, so the label has to stay white in every state.
+  &:hover,
+  &:focus-visible {
+    color: #fff;
+  }
+
+  &:focus-visible {
+    translate: 0;
+    outline-color: var(--color-primary-700);
+  }
+}

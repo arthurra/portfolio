@@ -28,7 +28,8 @@
     color: #fff;
   }
 
-  &:hover &__mark {
+  &:hover &__mark,
+  &:focus-visible &__mark {
     background-color: var(--color-primary-700);
   }
 }

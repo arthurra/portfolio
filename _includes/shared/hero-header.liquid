@@ -14,7 +14,7 @@
           <div class="hero-card__description-container">
             <p class="u-mb-300">{{ page.description }}</p>
             <a href="#{{ include.link }}" class="button">
-              <span class="button__icon button__icon--bounce-down">👇</span>
+              <span class="button__icon button__icon--bounce-down" aria-hidden="true">👇</span>
               {{ include.cta-text }}
             </a>
           </div>
@@ -27,7 +27,7 @@
                 {% include shared/image.liquid
                   src=page.cover_image
                   class="hero-card__image"
-                  alt=page.title
+                  alt=""
                   sizes="(max-width: 40em) 1px, 500px"
                   priority=true %}
               {% endif %}

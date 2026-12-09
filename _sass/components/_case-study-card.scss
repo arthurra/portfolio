@@ -38,7 +38,8 @@
     aspect-ratio: 10 / 9;
   }
 
-  &:hover {
+  &:hover,
+  &:focus-visible {
     translate: 0 calc(var(--space-050) * -1);
   }
 
@@ -112,7 +113,8 @@
       left: -4rem;
     }
 
-    .case-study-card:hover & {
+    .case-study-card:hover &,
+    .case-study-card:focus-visible & {
       rotate: -5deg;
       scale: 1.15;
       filter: drop-shadow(0 0.25rem 1.5rem hsla(0, 0%, 0%, 0.1))
@@ -196,7 +198,8 @@
       }
     }
 
-    .case-study-card:hover & {
+    .case-study-card:hover &,
+    .case-study-card:focus-visible & {
       transition: all 1s var(--transition-timing-function);
       rotate: 25deg;
       scale: 1.1;
@@ -207,7 +210,8 @@
         0 0.25rem 0.5rem hsla(0, 0%, 0%, 0.1);
     }
 
-    .case-study-card--featured:hover & {
+    .case-study-card--featured:hover &,
+    .case-study-card--featured:focus-visible & {
       rotate: -25deg;
     }
   }

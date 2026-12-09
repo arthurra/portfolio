@@ -37,7 +37,8 @@
     }
   }
 
-  &:hover {
+  &:hover,
+  &:focus-visible {
     background-color: var(--color-primary-400);
     color: #fff;
     translate: 0 calc(var(--space-025) * -0.5);
@@ -53,7 +54,8 @@
     background-color: var(--color-secondary-700);
     border-color: transparent;
 
-    &:hover {
+    &:hover,
+    &:focus-visible {
       color: #fff;
       background-color: var(--color-secondary-800);
     }

@@ -113,7 +113,8 @@
     }
   }
 
-  &:hover {
+  &:hover,
+  &:focus-visible {
     &::before,
     &::after {
       opacity: 1;
