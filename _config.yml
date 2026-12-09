@@ -31,6 +31,9 @@ github_username: arthurra
 social_image_fallback: /android-chrome-512x512.png
 
 # Build settings
+sass:
+  style: compressed
+  sourcemap: never
 theme: minima
 plugins:
   - jekyll-feed
