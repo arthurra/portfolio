@@ -9,8 +9,12 @@
   border-radius: var(--border-radius-400);
   box-shadow: var(--inset-shadow-100);
 
+  // Phones: the nav drops to its own full-width row under the logo and CTA
+  // (see _nav.scss) instead of disappearing.
   @include mq(small) {
-    display: none;
+    order: 1;
+    width: 100%;
+    justify-content: space-between;
   }
 
   & > a {
@@ -21,14 +25,24 @@
     color: var(--color-text-400);
     border-radius: var(--border-radius-100);
 
+    @include mq(small) {
+      flex: 1 1 auto;
+      justify-content: center;
+      padding: 0 var(--space-050);
+      font-size: var(--fs-300);
+      letter-spacing: 0.03em;
+      white-space: nowrap;
+    }
+
     &.current,
-    &:hover {
+    &:hover,
+    &:focus-visible {
       color: #fff;
       background-color: var(--color-primary-400);
     }
 
     &.disabled {
-      @include tooltip($dark: true);
+      @include tooltip($label: attr(data-tooltip), $dark: true);
       cursor: not-allowed;
     }
   }

@@ -54,7 +54,7 @@
     margin-left: calc(var(--space-800) + var(--space-300));
 
     @include mq(medium) {
-      font-size: var(--fa-400);
+      font-size: var(--fs-400);
       font-weight: 400;
     }
 
@@ -65,7 +65,9 @@
   }
 
   &__attribution {
-    @include h6($dark: true);
+    @include h6;
+    // orange-200 measured 2.19:1 on the white card; orange-600 is about 6:1.
+    color: var(--color-orange-600);
     display: inline-block;
     position: absolute;
     right: 0;

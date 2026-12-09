@@ -5,6 +5,7 @@
   class="case-study-card case-study-card--{{case-study.size}}"
   data-color="{{case-study.color}}"
   {% if case-study.aspect %}data-aspect="{{case-study.aspect}}"{% endif %}
+  {%- comment -%} Callers sort by grid_order too, so this matches DOM order (keyboard = visual). {%- endcomment %}
   {% if case-study.grid_order %}style="order: {{ case-study.grid_order }}"{% endif %}>
   {% if case-study.size == "small" %}
     <img
@@ -16,7 +17,7 @@
     {% assign card-image = case-study.card_image | default: case-study.cover_image %}
     {% include shared/image.liquid
       src=card-image
-      alt=case-study.title
+      alt=""
       class="case-study-card__thumbnail"
       sizes="(max-width: 40em) 440px, (max-width: 65em) 600px, 900px"
       max=900

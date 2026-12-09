@@ -1,4 +1,12 @@
+{%- comment -%}
+  Cards are sorted by grid_order here instead of with CSS `order`, so keyboard
+  and screen-reader order match what's on screen. Cards without a grid_order
+  keep their collection order and come first, as they did with `order: 0`.
+{%- endcomment -%}
 {% assign product-design-case-studies = site.case-studies | where: "category", page.name | where: "visible", true | reverse %}
+{% assign unordered = product-design-case-studies | where_exp: "item", "item.grid_order == nil" %}
+{% assign ordered = product-design-case-studies | where_exp: "item", "item.grid_order != nil" | sort: "grid_order" %}
+{% assign product-design-case-studies = unordered | concat: ordered %}
 
 <div class="case-study-card-container">
   {% for case-study in product-design-case-studies %}

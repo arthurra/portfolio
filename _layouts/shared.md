@@ -12,8 +12,9 @@
   {% include head/analytics.html %}
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   {% include navigation/navigation.liquid %}
-  <main>
+  <main id="main" tabindex="-1">
     {{ content }}
   </main>
   {% include footer/footer.liquid %}

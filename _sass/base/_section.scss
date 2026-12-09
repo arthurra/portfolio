@@ -2,7 +2,8 @@
 
 .section {
   @include mq(small) {
-    h2 {
+    // .h3 opts out: section headings demoted visually but kept at h2 for the outline.
+    h2:not(.h3) {
       font-size: calc(1rem + 5.5vw);
     }
   }
@@ -22,8 +23,9 @@
         text-shadow: var(--text-shadow-700);
       }
 
+      // primary-050 measured 3.98:1 on the band; primary-025 clears 4.5:1.
       & > p {
-        color: var(--color-primary-050);
+        color: var(--color-primary-025);
         text-shadow: var(--text-shadow-700);
       }
     }

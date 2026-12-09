@@ -37,7 +37,7 @@
   }
 
   @include mq(small) {
-    h3 {
+    .card__header h2 {
       font-size: var(--fs-400);
     }
   }
