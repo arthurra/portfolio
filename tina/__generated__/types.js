@@ -31,6 +31,11 @@ export const Case_StudyPartsFragmentDoc = gql`
   problem
   role
   outcome
+  results {
+    __typename
+    figure
+    label
+  }
   cover_image
   card_image
   illustration
@@ -58,9 +63,11 @@ export const Case_StudyPartsFragmentDoc = gql`
   visible
   solutions {
     __typename
+    phase
     title
     description
     media
+    media_alt
   }
 }
     `;
@@ -214,7 +221,7 @@ const generateRequester = (client) => {
 export const ExperimentalGetTinaClient = () => getSdk(
   generateRequester(
     createClient({
-      url: "https://content.tinajs.io/4.1/content/22468546-c359-4bf1-99e7-d3cf8b6b6284/github/gh-pages",
+      url: "http://localhost:4001/graphql",
       queries
     })
   )

@@ -156,6 +156,33 @@ export default defineConfig({
             },
           },
           {
+            type: "object",
+            name: "results",
+            label: "Results",
+            list: true,
+            description:
+              "Optional. Three or four short facts taken from the outcome, shown under the hero summary and again in the outcome section.",
+            ui: {
+              itemProps: (item) => {
+                return { label: `${item?.figure} ${item?.label}` };
+              },
+            },
+            fields: [
+              {
+                type: "string",
+                name: "figure",
+                label: "Figure",
+                description: "The short, bold part, e.g. \"3 weeks\".",
+              },
+              {
+                type: "string",
+                name: "label",
+                label: "Label",
+                description: "What it measures, e.g. \"from kickoff to demo\".",
+              },
+            ],
+          },
+          {
             name: "cover_image",
             type: "image",
             label: "Cover Image",
@@ -361,7 +388,7 @@ export default defineConfig({
             name: "grid_order",
             label: "Grid Order",
             description:
-              "Optional. CSS order of this card in the service page's case-study grid (lower comes first).",
+              "Optional. Position of this card in the service page's case-study grid (lower comes first).",
           },
           {
             type: "boolean",
@@ -381,6 +408,13 @@ export default defineConfig({
               },
             },
             fields: [
+              {
+                type: "string",
+                name: "phase",
+                label: "Phase",
+                description:
+                  "Optional. Groups solutions under a heading; a new heading starts wherever this changes.",
+              },
               {
                 type: "string",
                 name: "title",
@@ -403,6 +437,16 @@ export default defineConfig({
 
                 // image file is sibling of content file
                 // parse: (filename) => `./${filename}`,
+              },
+              {
+                type: "string",
+                name: "media_alt",
+                label: "Media alt text",
+                description:
+                  "What the image shows, in a sentence, for screen readers. Falls back to the title.",
+                ui: {
+                  component: "textarea",
+                },
               },
             ],
           },

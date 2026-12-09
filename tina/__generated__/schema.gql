@@ -163,6 +163,11 @@ type ServiceConnection implements Connection {
   edges: [ServiceConnectionEdges]
 }
 
+type Case_studyResults {
+  figure: String
+  label: String
+}
+
 type Case_studyServicesTags {
   name: String
 }
@@ -178,9 +183,11 @@ type Case_studyTags {
 }
 
 type Case_studySolutions {
+  phase: String
   title: String
   description: String
   media: String
+  media_alt: String
 }
 
 type Case_study implements Node & Document {
@@ -189,6 +196,7 @@ type Case_study implements Node & Document {
   problem: String
   role: String
   outcome: String
+  results: [Case_studyResults]
   cover_image: String
   card_image: String
   illustration: String
@@ -207,6 +215,11 @@ type Case_study implements Node & Document {
   id: ID!
   _sys: SystemInfo!
   _values: JSON!
+}
+
+input Case_studyResultsFilter {
+  figure: StringFilter
+  label: StringFilter
 }
 
 input ImageFilter {
@@ -231,9 +244,11 @@ input Case_studyTagsFilter {
 }
 
 input Case_studySolutionsFilter {
+  phase: StringFilter
   title: StringFilter
   description: StringFilter
   media: ImageFilter
+  media_alt: StringFilter
 }
 
 input Case_studyFilter {
@@ -242,6 +257,7 @@ input Case_studyFilter {
   problem: StringFilter
   role: StringFilter
   outcome: StringFilter
+  results: Case_studyResultsFilter
   cover_image: ImageFilter
   card_image: ImageFilter
   illustration: ImageFilter
@@ -310,6 +326,11 @@ input ServiceMutation {
   order: Float
 }
 
+input Case_studyResultsMutation {
+  figure: String
+  label: String
+}
+
 input Case_studyServicesTagsMutation {
   name: String
 }
@@ -325,9 +346,11 @@ input Case_studyTagsMutation {
 }
 
 input Case_studySolutionsMutation {
+  phase: String
   title: String
   description: String
   media: String
+  media_alt: String
 }
 
 input Case_studyMutation {
@@ -336,6 +359,7 @@ input Case_studyMutation {
   problem: String
   role: String
   outcome: String
+  results: [Case_studyResultsMutation]
   cover_image: String
   card_image: String
   illustration: String
