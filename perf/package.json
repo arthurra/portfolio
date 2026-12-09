@@ -1,0 +1,16 @@
+{
+  "private": true,
+  "type": "module",
+  "description": "Performance benchmark harness for the portfolio. See perf/README.md.",
+  "scripts": {
+    "serve": "node serve.mjs",
+    "bench": "node bench.mjs",
+    "compare": "node compare.mjs",
+    "layout-diff": "node layout-diff.mjs"
+  },
+  "dependencies": {
+    "chrome-launcher": "1.2.3",
+    "lighthouse": "12.8.2",
+    "puppeteer-core": "24.43.1"
+  }
+}

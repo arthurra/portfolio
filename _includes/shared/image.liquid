@@ -1,0 +1,48 @@
+{%- comment -%}
+  Responsive raster image. Reads _data/images.json (built by
+  scripts/optimize-images.py) for the WebP srcset.
+
+  No width/height attributes on purpose: the site's CSS sizes these images from
+  their natural size (max-width / max-height without height: auto), and pinning
+  the attributes changes their rendered boxes.
+
+  Params:
+    src       image path as written in front matter (/assets/... or ../assets/...)
+    alt       alt text
+    class     class for the <img>
+    sizes     sizes attribute for the srcset (defaults to 100vw)
+    max       widest the image ever renders, in CSS px (the largest value in
+              sizes). An image narrower than that is served at its own size
+              with a 1x descriptor so it keeps its natural size on the page.
+    priority  true for the page's main above-the-fold image: loads eagerly at
+              high priority
+    eager     true to skip lazy loading (for images that sit inside a clipped
+              box until hover, which lazy loading would never fetch)
+    role      optional role attribute
+{%- endcomment -%}
+{%- assign img_key = include.src | remove_first: ".." -%}
+{%- assign img = site.data.images[img_key] -%}
+{%- assign img_max = include.max | default: 0 -%}
+{%- assign img_largest = img.srcset | split: ", " | last | split: " " | first -%}
+<img
+  src="{{ include.src }}"
+  {%- if img.srcset and img.width <= img_max %}
+  srcset="{{ img_largest }} 1x"
+  {%- elsif img.srcset %}
+  srcset="{{ img.srcset }}"
+  sizes="{{ include.sizes | default: '100vw' }}"
+  {%- endif %}
+  alt="{{ include.alt }}"
+  {%- if include.class %}
+  class="{{ include.class }}"
+  {%- endif %}
+  {%- if include.role %}
+  role="{{ include.role }}"
+  {%- endif %}
+  {%- if include.priority %}
+  fetchpriority="high"
+  {%- elsif include.eager %}
+  {%- else %}
+  loading="lazy"
+  {%- endif %}
+  decoding="async">

@@ -1,0 +1,274 @@
+{
+  "label": "optimized",
+  "base": "http://localhost:4103",
+  "date": "2026-12-09T16:27:41.436Z",
+  "runs": 5,
+  "pages": {
+    "home": {
+      "mobile": {
+        "score": 99,
+        "fcp": 1204.3488000000002,
+        "lcp": 1806.1747032592775,
+        "si": 1204.3488000000002,
+        "tbt": 68,
+        "cls": 0.0005974531285344158,
+        "bytes": 451596,
+        "requests": 41,
+        "imgBytes": 182281,
+        "fontBytes": 65712,
+        "scriptBytes": 184358,
+        "renderBlocking": 1
+      },
+      "desktop": {
+        "score": 100,
+        "fcp": 288.8941,
+        "lcp": 408.99085,
+        "si": 356.9221683500721,
+        "tbt": 4.5,
+        "cls": 0.001183189592271547,
+        "bytes": 1192307,
+        "requests": 48,
+        "imgBytes": 276127,
+        "fontBytes": 65712,
+        "scriptBytes": 752307,
+        "renderBlocking": 0
+      },
+      "scrollMobile": {
+        "bytes": 634915,
+        "reqs": 42
+      },
+      "scrollDesktop": {
+        "bytes": 633675,
+        "reqs": 41
+      }
+    },
+    "case-studies": {
+      "mobile": {
+        "score": 99,
+        "fcp": 1203.50685,
+        "lcp": 1578.50685,
+        "si": 1203.50685,
+        "tbt": 100.99262499999986,
+        "cls": 0,
+        "bytes": 269788,
+        "requests": 16,
+        "imgBytes": 2706,
+        "fontBytes": 65712,
+        "scriptBytes": 184349,
+        "renderBlocking": 1
+      },
+      "desktop": {
+        "score": 100,
+        "fcp": 323.14085,
+        "lcp": 383.21637499999997,
+        "si": 323.14085,
+        "tbt": 0,
+        "cls": 0,
+        "bytes": 269798,
+        "requests": 16,
+        "imgBytes": 2706,
+        "fontBytes": 65712,
+        "scriptBytes": 184359,
+        "renderBlocking": 0
+      },
+      "scrollMobile": {
+        "bytes": 268390,
+        "reqs": 16
+      },
+      "scrollDesktop": {
+        "bytes": 268390,
+        "reqs": 16
+      }
+    },
+    "cs-ground-control": {
+      "mobile": {
+        "score": 99,
+        "fcp": 1204.3043999999998,
+        "lcp": 1806.166103259277,
+        "si": 1204.3043999999998,
+        "tbt": 97.5,
+        "cls": 0.0006260778434286005,
+        "bytes": 397415,
+        "requests": 30,
+        "imgBytes": 109089,
+        "fontBytes": 83632,
+        "scriptBytes": 184360,
+        "renderBlocking": 1
+      },
+      "desktop": {
+        "score": 100,
+        "fcp": 322.7078,
+        "lcp": 462.1627000000001,
+        "si": 322.7078,
+        "tbt": 0,
+        "cls": 0.001183189592271547,
+        "bytes": 421711,
+        "requests": 30,
+        "imgBytes": 133385,
+        "fontBytes": 83632,
+        "scriptBytes": 184360,
+        "renderBlocking": 0
+      },
+      "scrollMobile": {
+        "bytes": 890638,
+        "reqs": 35
+      },
+      "scrollDesktop": {
+        "bytes": 1156806,
+        "reqs": 34
+      }
+    },
+    "cs-zeemee": {
+      "mobile": {
+        "score": 99,
+        "fcp": 1203.1853999999998,
+        "lcp": 1728.5070000000003,
+        "si": 1203.1853999999998,
+        "tbt": 100,
+        "cls": 0.0006256442442170084,
+        "bytes": 400427,
+        "requests": 30,
+        "imgBytes": 112060,
+        "fontBytes": 83632,
+        "scriptBytes": 184360,
+        "renderBlocking": 1
+      },
+      "desktop": {
+        "score": 100,
+        "fcp": 322.39279999999997,
+        "lcp": 363.69000000000005,
+        "si": 322.39279999999997,
+        "tbt": 0,
+        "cls": 0.001183189592271547,
+        "bytes": 407218,
+        "requests": 30,
+        "imgBytes": 118851,
+        "fontBytes": 83632,
+        "scriptBytes": 184360,
+        "renderBlocking": 0
+      },
+      "scrollMobile": {
+        "bytes": 725664,
+        "reqs": 34
+      },
+      "scrollDesktop": {
+        "bytes": 918818,
+        "reqs": 34
+      }
+    },
+    "cs-supplier-promo": {
+      "mobile": {
+        "score": 98,
+        "fcp": 1203.0207,
+        "lcp": 1728.8172499999994,
+        "si": 1203.0207,
+        "tbt": 125,
+        "cls": 0.0006260778434286005,
+        "bytes": 354523,
+        "requests": 29,
+        "imgBytes": 66189,
+        "fontBytes": 83632,
+        "scriptBytes": 184360,
+        "renderBlocking": 1
+      },
+      "desktop": {
+        "score": 100,
+        "fcp": 324.00155,
+        "lcp": 385.325325,
+        "si": 324.00155,
+        "tbt": 0,
+        "cls": 0.001183189592271547,
+        "bytes": 387310,
+        "requests": 30,
+        "imgBytes": 98976,
+        "fontBytes": 83632,
+        "scriptBytes": 184360,
+        "renderBlocking": 0
+      },
+      "scrollMobile": {
+        "bytes": 522170,
+        "reqs": 34
+      },
+      "scrollDesktop": {
+        "bytes": 670358,
+        "reqs": 33
+      }
+    },
+    "about": {
+      "mobile": {
+        "score": 99,
+        "fcp": 1202.7617999999998,
+        "lcp": 1577.8510499999995,
+        "si": 1202.7617999999998,
+        "tbt": 86,
+        "cls": 0,
+        "bytes": 270926,
+        "requests": 16,
+        "imgBytes": 2706,
+        "fontBytes": 65712,
+        "scriptBytes": 184347,
+        "renderBlocking": 1
+      },
+      "desktop": {
+        "score": 100,
+        "fcp": 322.05350000000004,
+        "lcp": 382.05350000000004,
+        "si": 322.05350000000004,
+        "tbt": 0,
+        "cls": 0,
+        "bytes": 270926,
+        "requests": 16,
+        "imgBytes": 2706,
+        "fontBytes": 65712,
+        "scriptBytes": 184347,
+        "renderBlocking": 0
+      },
+      "scrollMobile": {
+        "bytes": 269581,
+        "reqs": 16
+      },
+      "scrollDesktop": {
+        "bytes": 269530,
+        "reqs": 16
+      }
+    },
+    "resume": {
+      "mobile": {
+        "score": 99,
+        "fcp": 1203.0349500000002,
+        "lcp": 1578.083075,
+        "si": 1203.0349500000002,
+        "tbt": 77.5,
+        "cls": 0,
+        "bytes": 272885,
+        "requests": 16,
+        "imgBytes": 2706,
+        "fontBytes": 65712,
+        "scriptBytes": 184348,
+        "renderBlocking": 1
+      },
+      "desktop": {
+        "score": 100,
+        "fcp": 322.60684999999995,
+        "lcp": 382.64532499999996,
+        "si": 322.60684999999995,
+        "tbt": 0,
+        "cls": 0,
+        "bytes": 272893,
+        "requests": 16,
+        "imgBytes": 2706,
+        "fontBytes": 65712,
+        "scriptBytes": 184356,
+        "renderBlocking": 0
+      },
+      "scrollMobile": {
+        "bytes": 271519,
+        "reqs": 15
+      },
+      "scrollDesktop": {
+        "bytes": 271492,
+        "reqs": 16
+      }
+    }
+  }
+}
