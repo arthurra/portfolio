@@ -22,7 +22,7 @@ tags:
   - name: Aviation
   - name: <i class="fa-solid fa-trophy-star"></i> Competition Winner
 size: featured
-grid_order: 10
+grid_order: 1
 visible: true
 solutions:
   - title: ui areas outline

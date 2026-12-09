@@ -216,6 +216,16 @@
     }
   }
 
+  // Phones pair consecutive small cards two to a row. A small card with no
+  // small neighbor spans the row instead, so it doesn't leave an empty cell
+  // (or let `dense` pull a later card up into it, out of keyboard order).
+  &--small:not(.case-study-card--small + &):not(:has(+ .case-study-card--small)):not(.case-study-card-container--see-more *) {
+    @include mq(small) {
+      grid-column: span 2;
+      aspect-ratio: 5 / 2.1;
+    }
+  }
+
   &--large {
     aspect-ratio: unset;
 

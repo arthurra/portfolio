@@ -106,6 +106,7 @@ type Service implements Node & Document {
   description: String
   frame_url: String
   services_tagline: String
+  featured_case_study: String
   tags: [ServiceTags]
   order: Float
   id: ID!
@@ -148,6 +149,7 @@ input ServiceFilter {
   description: StringFilter
   frame_url: StringFilter
   services_tagline: StringFilter
+  featured_case_study: StringFilter
   tags: ServiceTagsFilter
   order: NumberFilter
 }
@@ -322,6 +324,7 @@ input ServiceMutation {
   description: String
   frame_url: String
   services_tagline: String
+  featured_case_study: String
   tags: [ServiceTagsMutation]
   order: Float
 }

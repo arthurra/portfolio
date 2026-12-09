@@ -16,6 +16,7 @@ export const ServicePartsFragmentDoc = gql`
   description
   frame_url
   services_tagline
+  featured_case_study
   tags {
     __typename
     name

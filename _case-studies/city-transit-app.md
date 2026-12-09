@@ -27,7 +27,7 @@ icon: "\U0001F6A6"
 tags:
   - name: Transportation
 size: small
-grid_order: 11
+grid_order: 10
 visible: true
 solutions:
   - title: Bus Detective search

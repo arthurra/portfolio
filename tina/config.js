@@ -82,6 +82,13 @@ export default defineConfig({
             label: "Services Tagline",
           },
           {
+            type: "string",
+            name: "featured_case_study",
+            label: "Featured case study",
+            description:
+              "File name of the case study to feature above the grid (e.g. addnaide-private-pay-pilot). Leave empty to show the list of titles instead.",
+          },
+          {
             type: "object",
             name: "tags",
             label: "Tags",

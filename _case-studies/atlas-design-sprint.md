@@ -21,7 +21,7 @@ icon: "\U0001F4D0"
 tags:
   - name: Construction
 size: small
-grid_order: 7
+grid_order: 3
 visible: true
 solutions:
   - title: user story map

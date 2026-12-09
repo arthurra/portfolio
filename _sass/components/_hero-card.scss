@@ -1,4 +1,5 @@
 @use "../tokens/mixins" as *;
+@use "../base/typography" as *;
 
 .hero-card {
   @include mq(small) {
@@ -102,5 +103,17 @@
         margin-bottom: var(--space-200);
       }
     }
+  }
+}
+
+// The homepage's flagship: the case-study hero card, with a small label over
+// the tags in the heading face (the hand-lettered face is for annotations).
+.featured-case-study {
+  &__eyebrow {
+    @include title-base;
+    margin-bottom: var(--space-100);
+    font-size: var(--fs-300);
+    letter-spacing: 0.12em;
+    color: var(--color-primary-400);
   }
 }
