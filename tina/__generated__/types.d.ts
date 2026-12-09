@@ -259,6 +259,12 @@ export type ServiceConnection = Connection & {
   edges?: Maybe<Array<Maybe<ServiceConnectionEdges>>>;
 };
 
+export type Case_StudyResults = {
+  __typename?: 'Case_studyResults';
+  figure?: Maybe<Scalars['String']['output']>;
+  label?: Maybe<Scalars['String']['output']>;
+};
+
 export type Case_StudyServicesTags = {
   __typename?: 'Case_studyServicesTags';
   name?: Maybe<Scalars['String']['output']>;
@@ -278,9 +284,11 @@ export type Case_StudyTags = {
 
 export type Case_StudySolutions = {
   __typename?: 'Case_studySolutions';
+  phase?: Maybe<Scalars['String']['output']>;
   title?: Maybe<Scalars['String']['output']>;
   description?: Maybe<Scalars['String']['output']>;
   media?: Maybe<Scalars['String']['output']>;
+  media_alt?: Maybe<Scalars['String']['output']>;
 };
 
 export type Case_Study = Node & Document & {
@@ -290,6 +298,7 @@ export type Case_Study = Node & Document & {
   problem?: Maybe<Scalars['String']['output']>;
   role?: Maybe<Scalars['String']['output']>;
   outcome?: Maybe<Scalars['String']['output']>;
+  results?: Maybe<Array<Maybe<Case_StudyResults>>>;
   cover_image?: Maybe<Scalars['String']['output']>;
   card_image?: Maybe<Scalars['String']['output']>;
   illustration?: Maybe<Scalars['String']['output']>;
@@ -308,6 +317,11 @@ export type Case_Study = Node & Document & {
   id: Scalars['ID']['output'];
   _sys: SystemInfo;
   _values: Scalars['JSON']['output'];
+};
+
+export type Case_StudyResultsFilter = {
+  figure?: InputMaybe<StringFilter>;
+  label?: InputMaybe<StringFilter>;
 };
 
 export type ImageFilter = {
@@ -332,9 +346,11 @@ export type Case_StudyTagsFilter = {
 };
 
 export type Case_StudySolutionsFilter = {
+  phase?: InputMaybe<StringFilter>;
   title?: InputMaybe<StringFilter>;
   description?: InputMaybe<StringFilter>;
   media?: InputMaybe<ImageFilter>;
+  media_alt?: InputMaybe<StringFilter>;
 };
 
 export type Case_StudyFilter = {
@@ -343,6 +359,7 @@ export type Case_StudyFilter = {
   problem?: InputMaybe<StringFilter>;
   role?: InputMaybe<StringFilter>;
   outcome?: InputMaybe<StringFilter>;
+  results?: InputMaybe<Case_StudyResultsFilter>;
   cover_image?: InputMaybe<ImageFilter>;
   card_image?: InputMaybe<ImageFilter>;
   illustration?: InputMaybe<ImageFilter>;
@@ -471,6 +488,11 @@ export type ServiceMutation = {
   order?: InputMaybe<Scalars['Float']['input']>;
 };
 
+export type Case_StudyResultsMutation = {
+  figure?: InputMaybe<Scalars['String']['input']>;
+  label?: InputMaybe<Scalars['String']['input']>;
+};
+
 export type Case_StudyServicesTagsMutation = {
   name?: InputMaybe<Scalars['String']['input']>;
 };
@@ -486,9 +508,11 @@ export type Case_StudyTagsMutation = {
 };
 
 export type Case_StudySolutionsMutation = {
+  phase?: InputMaybe<Scalars['String']['input']>;
   title?: InputMaybe<Scalars['String']['input']>;
   description?: InputMaybe<Scalars['String']['input']>;
   media?: InputMaybe<Scalars['String']['input']>;
+  media_alt?: InputMaybe<Scalars['String']['input']>;
 };
 
 export type Case_StudyMutation = {
@@ -497,6 +521,7 @@ export type Case_StudyMutation = {
   problem?: InputMaybe<Scalars['String']['input']>;
   role?: InputMaybe<Scalars['String']['input']>;
   outcome?: InputMaybe<Scalars['String']['input']>;
+  results?: InputMaybe<Array<InputMaybe<Case_StudyResultsMutation>>>;
   cover_image?: InputMaybe<Scalars['String']['input']>;
   card_image?: InputMaybe<Scalars['String']['input']>;
   illustration?: InputMaybe<Scalars['String']['input']>;
@@ -553,6 +578,11 @@ export type ServiceFilter = {
   order?: NumberFilter | null | undefined;
 };
 
+export type Case_StudyResultsFilter = {
+  figure?: StringFilter | null | undefined;
+  label?: StringFilter | null | undefined;
+};
+
 export type ImageFilter = {
   startsWith?: string | null | undefined;
   eq?: string | null | undefined;
@@ -575,9 +605,11 @@ export type Case_StudyTagsFilter = {
 };
 
 export type Case_StudySolutionsFilter = {
+  phase?: StringFilter | null | undefined;
   title?: StringFilter | null | undefined;
   description?: StringFilter | null | undefined;
   media?: ImageFilter | null | undefined;
+  media_alt?: StringFilter | null | undefined;
 };
 
 export type Case_StudyFilter = {
@@ -586,6 +618,7 @@ export type Case_StudyFilter = {
   problem?: StringFilter | null | undefined;
   role?: StringFilter | null | undefined;
   outcome?: StringFilter | null | undefined;
+  results?: Case_StudyResultsFilter | null | undefined;
   cover_image?: ImageFilter | null | undefined;
   card_image?: ImageFilter | null | undefined;
   illustration?: ImageFilter | null | undefined;
@@ -605,7 +638,7 @@ export type Case_StudyFilter = {
 
 export type ServicePartsFragment = { __typename: 'Service', layout: string | null, active: boolean | null, name: string | null, permalink: string | null, title: string, description: string | null, frame_url: string | null, services_tagline: string | null, order: number | null, tags: Array<{ __typename: 'ServiceTags', name: string | null } | null> | null };
 
-export type Case_StudyPartsFragment = { __typename: 'Case_study', title: string, description: string | null, problem: string | null, role: string | null, outcome: string | null, cover_image: string | null, card_image: string | null, illustration: string | null, color: string | null, category: string | null, testimonial: string | null, cite: string | null, icon: string | null, size: string | null, aspect: string | null, grid_order: number | null, visible: boolean | null, services: Array<{ __typename: 'Case_studyServices', name: string | null, timeline: string | null, tags: Array<{ __typename: 'Case_studyServicesTags', name: string | null } | null> | null } | null> | null, tags: Array<{ __typename: 'Case_studyTags', name: string | null } | null> | null, solutions: Array<{ __typename: 'Case_studySolutions', title: string | null, description: string | null, media: string | null } | null> | null };
+export type Case_StudyPartsFragment = { __typename: 'Case_study', title: string, description: string | null, problem: string | null, role: string | null, outcome: string | null, cover_image: string | null, card_image: string | null, illustration: string | null, color: string | null, category: string | null, testimonial: string | null, cite: string | null, icon: string | null, size: string | null, aspect: string | null, grid_order: number | null, visible: boolean | null, results: Array<{ __typename: 'Case_studyResults', figure: string | null, label: string | null } | null> | null, services: Array<{ __typename: 'Case_studyServices', name: string | null, timeline: string | null, tags: Array<{ __typename: 'Case_studyServicesTags', name: string | null } | null> | null } | null> | null, tags: Array<{ __typename: 'Case_studyTags', name: string | null } | null> | null, solutions: Array<{ __typename: 'Case_studySolutions', phase: string | null, title: string | null, description: string | null, media: string | null, media_alt: string | null } | null> | null };
 
 export type ServiceQueryVariables = Exact<{
   relativePath: string;
@@ -631,7 +664,7 @@ export type Case_StudyQueryVariables = Exact<{
 }>;
 
 
-export type Case_StudyQuery = { case_study: { __typename: 'Case_study', id: string, title: string, description: string | null, problem: string | null, role: string | null, outcome: string | null, cover_image: string | null, card_image: string | null, illustration: string | null, color: string | null, category: string | null, testimonial: string | null, cite: string | null, icon: string | null, size: string | null, aspect: string | null, grid_order: number | null, visible: boolean | null, _sys: { filename: string, basename: string, hasReferences: boolean | null, breadcrumbs: Array<string>, path: string, relativePath: string, extension: string }, services: Array<{ __typename: 'Case_studyServices', name: string | null, timeline: string | null, tags: Array<{ __typename: 'Case_studyServicesTags', name: string | null } | null> | null } | null> | null, tags: Array<{ __typename: 'Case_studyTags', name: string | null } | null> | null, solutions: Array<{ __typename: 'Case_studySolutions', title: string | null, description: string | null, media: string | null } | null> | null } };
+export type Case_StudyQuery = { case_study: { __typename: 'Case_study', id: string, title: string, description: string | null, problem: string | null, role: string | null, outcome: string | null, cover_image: string | null, card_image: string | null, illustration: string | null, color: string | null, category: string | null, testimonial: string | null, cite: string | null, icon: string | null, size: string | null, aspect: string | null, grid_order: number | null, visible: boolean | null, _sys: { filename: string, basename: string, hasReferences: boolean | null, breadcrumbs: Array<string>, path: string, relativePath: string, extension: string }, results: Array<{ __typename: 'Case_studyResults', figure: string | null, label: string | null } | null> | null, services: Array<{ __typename: 'Case_studyServices', name: string | null, timeline: string | null, tags: Array<{ __typename: 'Case_studyServicesTags', name: string | null } | null> | null } | null> | null, tags: Array<{ __typename: 'Case_studyTags', name: string | null } | null> | null, solutions: Array<{ __typename: 'Case_studySolutions', phase: string | null, title: string | null, description: string | null, media: string | null, media_alt: string | null } | null> | null } };
 
 export type Case_StudyConnectionQueryVariables = Exact<{
   before?: string | null | undefined;
@@ -643,7 +676,7 @@ export type Case_StudyConnectionQueryVariables = Exact<{
 }>;
 
 
-export type Case_StudyConnectionQuery = { case_studyConnection: { totalCount: number, pageInfo: { hasPreviousPage: boolean, hasNextPage: boolean, startCursor: string, endCursor: string }, edges: Array<{ cursor: string, node: { __typename: 'Case_study', id: string, title: string, description: string | null, problem: string | null, role: string | null, outcome: string | null, cover_image: string | null, card_image: string | null, illustration: string | null, color: string | null, category: string | null, testimonial: string | null, cite: string | null, icon: string | null, size: string | null, aspect: string | null, grid_order: number | null, visible: boolean | null, _sys: { filename: string, basename: string, hasReferences: boolean | null, breadcrumbs: Array<string>, path: string, relativePath: string, extension: string }, services: Array<{ __typename: 'Case_studyServices', name: string | null, timeline: string | null, tags: Array<{ __typename: 'Case_studyServicesTags', name: string | null } | null> | null } | null> | null, tags: Array<{ __typename: 'Case_studyTags', name: string | null } | null> | null, solutions: Array<{ __typename: 'Case_studySolutions', title: string | null, description: string | null, media: string | null } | null> | null } | null } | null> | null } };
+export type Case_StudyConnectionQuery = { case_studyConnection: { totalCount: number, pageInfo: { hasPreviousPage: boolean, hasNextPage: boolean, startCursor: string, endCursor: string }, edges: Array<{ cursor: string, node: { __typename: 'Case_study', id: string, title: string, description: string | null, problem: string | null, role: string | null, outcome: string | null, cover_image: string | null, card_image: string | null, illustration: string | null, color: string | null, category: string | null, testimonial: string | null, cite: string | null, icon: string | null, size: string | null, aspect: string | null, grid_order: number | null, visible: boolean | null, _sys: { filename: string, basename: string, hasReferences: boolean | null, breadcrumbs: Array<string>, path: string, relativePath: string, extension: string }, results: Array<{ __typename: 'Case_studyResults', figure: string | null, label: string | null } | null> | null, services: Array<{ __typename: 'Case_studyServices', name: string | null, timeline: string | null, tags: Array<{ __typename: 'Case_studyServicesTags', name: string | null } | null> | null } | null> | null, tags: Array<{ __typename: 'Case_studyTags', name: string | null } | null> | null, solutions: Array<{ __typename: 'Case_studySolutions', phase: string | null, title: string | null, description: string | null, media: string | null, media_alt: string | null } | null> | null } | null } | null> | null } };
 
 export const ServicePartsFragmentDoc = gql`
     fragment ServiceParts on Service {
@@ -671,6 +704,11 @@ export const Case_StudyPartsFragmentDoc = gql`
   problem
   role
   outcome
+  results {
+    __typename
+    figure
+    label
+  }
   cover_image
   card_image
   illustration
@@ -698,9 +736,11 @@ export const Case_StudyPartsFragmentDoc = gql`
   visible
   solutions {
     __typename
+    phase
     title
     description
     media
+    media_alt
   }
 }
     `;
@@ -880,7 +920,7 @@ export const ExperimentalGetTinaClient = () =>
   getSdk(
     generateRequester(
       createClient({
-        url: "https://content.tinajs.io/4.1/content/22468546-c359-4bf1-99e7-d3cf8b6b6284/github/gh-pages",
+        url: "http://localhost:4001/graphql",
         queries,
       })
     )

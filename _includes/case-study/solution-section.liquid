@@ -1,9 +1,15 @@
-<section id="solution" class="section">
+{%- comment -%}
+  My role opens this section as the transition card: a light card, like the
+  problem card, that straddles the bottom edge of the Services band above
+  (accent bands pull the next section up by 2 × space-600). Without a role, the
+  section clears the band instead so its headings don't land on the purple.
+{%- endcomment -%}
+<section id="solution" class="section{% unless page.role %} section--after-band{% endunless %}">
   <div class="container">
-    {% if page.problem %}
-      <div class="card problem-card u-mb-600">
-        <h2 class="u-mb-300">The problem</h2>
-        <p>{{ page.problem }}</p>
+    {% if page.role %}
+      <div class="card u-mb-600">
+        <h2 class="u-mb-200">My role</h2>
+        <p>{{ page.role }}</p>
       </div>
     {% endif %}
     <h2 class="u-mb-300">Solution</h2>
@@ -11,8 +17,14 @@
       {% assign current = site.case-studies | where: "title", page.title %}
 
       {% for cs in current %}
+        {% assign phased = cs.solutions | where_exp: "s", "s.phase != nil" | size %}
+        {% assign last-phase = nil %}
         {% for solution in cs.solutions %}
-          {% include case-study/solution-card.liquid %}
+          {% if solution.phase and solution.phase != last-phase %}
+            <h3 class="solution-phase">{{ solution.phase }}</h3>
+            {% assign last-phase = solution.phase %}
+          {% endif %}
+          {% include case-study/solution-card.liquid phased=phased %}
         {% endfor %}
       {% endfor %}
     </div>

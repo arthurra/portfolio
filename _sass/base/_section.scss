@@ -8,6 +8,13 @@
     }
   }
 
+  // A section that follows an accent band but opens with headings, not a card:
+  // the band's negative bottom margin (2 × space-600, see accent-bg) would put
+  // those headings on the purple, so clear it.
+  &--after-band {
+    padding-top: calc(var(--space-600) * 2);
+  }
+
   &--accent {
     @include accent-bg;
 

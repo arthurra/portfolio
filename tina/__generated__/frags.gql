@@ -22,6 +22,11 @@ fragment Case_studyParts on Case_study {
   problem
   role
   outcome
+  results {
+    __typename
+    figure
+    label
+  }
   cover_image
   card_image
   illustration
@@ -49,8 +54,10 @@ fragment Case_studyParts on Case_study {
   visible
   solutions {
     __typename
+    phase
     title
     description
     media
+    media_alt
   }
 }
