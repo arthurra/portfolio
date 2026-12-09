@@ -2,8 +2,9 @@
   Cards are sorted by grid_order here instead of with CSS `order`, so keyboard
   and screen-reader order match what's on screen. Cards without a grid_order
   keep their collection order and come first, as they did with `order: 0`.
+  exclude= leaves out the homepage's featured case study.
 {%- endcomment -%}
-{% assign product-design-case-studies = site.case-studies | where: "category", page.name | where: "visible", true | reverse %}
+{% assign product-design-case-studies = site.case-studies | where: "category", page.name | where: "visible", true | where_exp: "item", "item.slug != include.exclude" | reverse %}
 {% assign unordered = product-design-case-studies | where_exp: "item", "item.grid_order == nil" %}
 {% assign ordered = product-design-case-studies | where_exp: "item", "item.grid_order != nil" | sort: "grid_order" %}
 {% assign product-design-case-studies = unordered | concat: ordered %}

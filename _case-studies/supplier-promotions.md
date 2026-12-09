@@ -30,7 +30,8 @@ icon: "\U0001F4E3"
 tags:
   - name: Construction
   - name: E-commerce
-size: small
+size: large
+aspect: wide
 grid_order: 8
 visible: true
 solutions:

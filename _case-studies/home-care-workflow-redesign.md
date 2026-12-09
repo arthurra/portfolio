@@ -33,7 +33,7 @@ tags:
   - name: Healthcare
 size: large
 aspect: wide
-grid_order: 9
+grid_order: 4
 visible: true
 solutions:
   - title: service blueprint

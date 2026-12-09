@@ -1,0 +1,39 @@
+{%- comment -%}
+  The homepage's flagship case study, picked by page.featured_case_study (the
+  case study's file name). Same card as a case study's hero, so it carries the
+  summary, screenshot and results row; it also bridges the Services band into
+  the work, which the old title list used to do.
+{%- endcomment -%}
+{% assign cs = include.case-study %}
+<div class="card hero-card hero-card--image featured-case-study u-mb-600">
+  <header class="card__header">
+    <p class="featured-case-study__eyebrow">Featured case study</p>
+    <div class="tag-container u-mb-100">
+      {% for tag in cs.tags %}
+        <div class="tag">{{ tag.name }}</div>
+      {% endfor %}
+    </div>
+    <h2>{{ cs.title }}</h2>
+  </header>
+  <div class="card__body">
+    <div class="hero-card__layout-container">
+      <div class="hero-card__description-container">
+        <p class="u-mb-300">{{ cs.description }}</p>
+        <a href="{{ cs.url }}" class="button">
+          <span class="button__icon" aria-hidden="true">👉</span>
+          Read the case study
+        </a>
+      </div>
+      <div class="hero-card__art-container">
+        <div class="hero-card__image-container">
+          {% include shared/image.liquid
+            src=cs.cover_image
+            class="hero-card__image"
+            alt=""
+            sizes="(max-width: 40em) 1px, 500px" %}
+        </div>
+      </div>
+    </div>
+  </div>
+  {% include case-study/results-list.liquid results=cs.results variant="strip" %}
+</div>

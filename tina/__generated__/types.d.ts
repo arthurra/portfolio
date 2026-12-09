@@ -200,6 +200,7 @@ export type Service = Node & Document & {
   description?: Maybe<Scalars['String']['output']>;
   frame_url?: Maybe<Scalars['String']['output']>;
   services_tagline?: Maybe<Scalars['String']['output']>;
+  featured_case_study?: Maybe<Scalars['String']['output']>;
   tags?: Maybe<Array<Maybe<ServiceTags>>>;
   order?: Maybe<Scalars['Float']['output']>;
   id: Scalars['ID']['output'];
@@ -242,6 +243,7 @@ export type ServiceFilter = {
   description?: InputMaybe<StringFilter>;
   frame_url?: InputMaybe<StringFilter>;
   services_tagline?: InputMaybe<StringFilter>;
+  featured_case_study?: InputMaybe<StringFilter>;
   tags?: InputMaybe<ServiceTagsFilter>;
   order?: InputMaybe<NumberFilter>;
 };
@@ -484,6 +486,7 @@ export type ServiceMutation = {
   description?: InputMaybe<Scalars['String']['input']>;
   frame_url?: InputMaybe<Scalars['String']['input']>;
   services_tagline?: InputMaybe<Scalars['String']['input']>;
+  featured_case_study?: InputMaybe<Scalars['String']['input']>;
   tags?: InputMaybe<Array<InputMaybe<ServiceTagsMutation>>>;
   order?: InputMaybe<Scalars['Float']['input']>;
 };
@@ -574,6 +577,7 @@ export type ServiceFilter = {
   description?: StringFilter | null | undefined;
   frame_url?: StringFilter | null | undefined;
   services_tagline?: StringFilter | null | undefined;
+  featured_case_study?: StringFilter | null | undefined;
   tags?: ServiceTagsFilter | null | undefined;
   order?: NumberFilter | null | undefined;
 };
@@ -636,7 +640,7 @@ export type Case_StudyFilter = {
   solutions?: Case_StudySolutionsFilter | null | undefined;
 };
 
-export type ServicePartsFragment = { __typename: 'Service', layout: string | null, active: boolean | null, name: string | null, permalink: string | null, title: string, description: string | null, frame_url: string | null, services_tagline: string | null, order: number | null, tags: Array<{ __typename: 'ServiceTags', name: string | null } | null> | null };
+export type ServicePartsFragment = { __typename: 'Service', layout: string | null, active: boolean | null, name: string | null, permalink: string | null, title: string, description: string | null, frame_url: string | null, services_tagline: string | null, featured_case_study: string | null, order: number | null, tags: Array<{ __typename: 'ServiceTags', name: string | null } | null> | null };
 
 export type Case_StudyPartsFragment = { __typename: 'Case_study', title: string, description: string | null, problem: string | null, role: string | null, outcome: string | null, cover_image: string | null, card_image: string | null, illustration: string | null, color: string | null, category: string | null, testimonial: string | null, cite: string | null, icon: string | null, size: string | null, aspect: string | null, grid_order: number | null, visible: boolean | null, results: Array<{ __typename: 'Case_studyResults', figure: string | null, label: string | null } | null> | null, services: Array<{ __typename: 'Case_studyServices', name: string | null, timeline: string | null, tags: Array<{ __typename: 'Case_studyServicesTags', name: string | null } | null> | null } | null> | null, tags: Array<{ __typename: 'Case_studyTags', name: string | null } | null> | null, solutions: Array<{ __typename: 'Case_studySolutions', phase: string | null, title: string | null, description: string | null, media: string | null, media_alt: string | null } | null> | null };
 
@@ -645,7 +649,7 @@ export type ServiceQueryVariables = Exact<{
 }>;
 
 
-export type ServiceQuery = { service: { __typename: 'Service', id: string, layout: string | null, active: boolean | null, name: string | null, permalink: string | null, title: string, description: string | null, frame_url: string | null, services_tagline: string | null, order: number | null, _sys: { filename: string, basename: string, hasReferences: boolean | null, breadcrumbs: Array<string>, path: string, relativePath: string, extension: string }, tags: Array<{ __typename: 'ServiceTags', name: string | null } | null> | null } };
+export type ServiceQuery = { service: { __typename: 'Service', id: string, layout: string | null, active: boolean | null, name: string | null, permalink: string | null, title: string, description: string | null, frame_url: string | null, services_tagline: string | null, featured_case_study: string | null, order: number | null, _sys: { filename: string, basename: string, hasReferences: boolean | null, breadcrumbs: Array<string>, path: string, relativePath: string, extension: string }, tags: Array<{ __typename: 'ServiceTags', name: string | null } | null> | null } };
 
 export type ServiceConnectionQueryVariables = Exact<{
   before?: string | null | undefined;
@@ -657,7 +661,7 @@ export type ServiceConnectionQueryVariables = Exact<{
 }>;
 
 
-export type ServiceConnectionQuery = { serviceConnection: { totalCount: number, pageInfo: { hasPreviousPage: boolean, hasNextPage: boolean, startCursor: string, endCursor: string }, edges: Array<{ cursor: string, node: { __typename: 'Service', id: string, layout: string | null, active: boolean | null, name: string | null, permalink: string | null, title: string, description: string | null, frame_url: string | null, services_tagline: string | null, order: number | null, _sys: { filename: string, basename: string, hasReferences: boolean | null, breadcrumbs: Array<string>, path: string, relativePath: string, extension: string }, tags: Array<{ __typename: 'ServiceTags', name: string | null } | null> | null } | null } | null> | null } };
+export type ServiceConnectionQuery = { serviceConnection: { totalCount: number, pageInfo: { hasPreviousPage: boolean, hasNextPage: boolean, startCursor: string, endCursor: string }, edges: Array<{ cursor: string, node: { __typename: 'Service', id: string, layout: string | null, active: boolean | null, name: string | null, permalink: string | null, title: string, description: string | null, frame_url: string | null, services_tagline: string | null, featured_case_study: string | null, order: number | null, _sys: { filename: string, basename: string, hasReferences: boolean | null, breadcrumbs: Array<string>, path: string, relativePath: string, extension: string }, tags: Array<{ __typename: 'ServiceTags', name: string | null } | null> | null } | null } | null> | null } };
 
 export type Case_StudyQueryVariables = Exact<{
   relativePath: string;
@@ -689,6 +693,7 @@ export const ServicePartsFragmentDoc = gql`
   description
   frame_url
   services_tagline
+  featured_case_study
   tags {
     __typename
     name
