@@ -1,8 +1,31 @@
+{%- comment -%}
+  The Spline scene is a ~600 KB runtime plus WebGL work. It gets its src only
+  after the page has loaded, and only when it is visible: the frame is hidden
+  below 40em (see _cube.scss), where it used to download and run anyway.
+{%- endcomment -%}
 <iframe
-  src='{{ page.frame_url }}'
+  data-src='{{ page.frame_url }}'
   frameborder='0'
   width='600px'
   height='600px'
   class='cube-frame'
   title="Page illustration"
   role="presentation"></iframe>
+<script>
+  (function () {
+    var frame = document.currentScript.previousElementSibling;
+    function show() {
+      if (frame.src || getComputedStyle(frame).display === "none") return false;
+      frame.src = frame.dataset.src;
+      return true;
+    }
+    function start() {
+      if (show()) return;
+      window.addEventListener("resize", function onResize() {
+        if (show()) window.removeEventListener("resize", onResize);
+      });
+    }
+    if (document.readyState === "complete") start();
+    else window.addEventListener("load", start);
+  })();
+</script>

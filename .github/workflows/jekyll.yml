@@ -55,6 +55,26 @@ jobs:
           TINA_PUBLIC_CLIENT_ID: ${{ secrets.TINA_PUBLIC_CLIENT_ID }}
           TINA_TOKEN: ${{ secrets.TINA_TOKEN }}
         run: npx tinacms build
+      # Responsive WebP images (see scripts/optimize-images.py). The output is
+      # gitignored and rebuilt here, so new images, including Tina uploads, are
+      # optimized without anyone running the script by hand.
+      - name: Install image tools
+        # Default install (with recommends): Ubuntu ships ImageMagick's WebP
+        # reader in a recommended package.
+        run: sudo apt-get update -q && sudo apt-get install -y -q imagemagick webp
+      - name: Restore optimized images
+        # Restores the last build's WebP files, so only new or changed images
+        # are encoded. The key changes whenever an image or the script does.
+        uses: actions/cache@v6
+        with:
+          path: assets/images/optimized
+          key: optimized-images-${{ hashFiles('assets/images/**/*.png', 'assets/images/**/*.jpg', 'assets/images/**/*.jpeg', 'assets/images/**/*.gif', 'assets/images/**/*.webp', 'scripts/optimize-images.py') }}
+          restore-keys: optimized-images-
+      - name: Optimize images
+        # If this fails the site still builds and serves the original images, so
+        # a broken image tool never blocks publishing; the run shows a warning.
+        continue-on-error: true
+        run: python3 scripts/optimize-images.py
       - name: Build with Jekyll
         # Outputs to the './_site' directory by default
         run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
