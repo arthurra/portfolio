@@ -5,8 +5,10 @@
   <div class="solution-card__body">
     <p class="solution-card__description">{{ solution.description }}</p>
   </div>
-  <img
+  {% include shared/image.liquid
+    src=solution.media
+    alt=solution.title
     class="solution-card__image"
-    src="{{ solution.media }}"
-    alt="{{ solution.title }}">
+    sizes="(max-width: 40em) 90vw, (max-width: 65em) 85vw, 660px"
+    max=660 %}
 </div>

@@ -47,6 +47,7 @@ plugins:
 exclude:
   - v2
   - tina # TinaCMS source and schema lock; the built admin lives in admin/
+  - scripts # build-time helpers (image optimizer)
 #   - .sass-cache/
 #   - .jekyll-cache/
 #   - gemfiles/

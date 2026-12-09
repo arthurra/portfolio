@@ -13,10 +13,14 @@
       role="presentation"
       class="case-study-card__illustration" />
   {% else %}
-    <img
-      src="{{ case-study.card_image | default: case-study.cover_image }}"
-      alt="{{ case-study.title }}"
-      class="case-study-card__thumbnail" />
+    {% assign card-image = case-study.card_image | default: case-study.cover_image %}
+    {% include shared/image.liquid
+      src=card-image
+      alt=case-study.title
+      class="case-study-card__thumbnail"
+      sizes="(max-width: 40em) 440px, (max-width: 65em) 600px, 900px"
+      max=900
+      eager=true %}
   {% endif %}
   {% if case-study.size != "small" %}
     <div class="tag-container">

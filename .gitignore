@@ -5,3 +5,6 @@ _site
 vendor
 node_modules
 tina/__generated__
+# Built by scripts/optimize-images.py (runs in the deploy workflow)
+assets/images/optimized/
+_data/images.json
