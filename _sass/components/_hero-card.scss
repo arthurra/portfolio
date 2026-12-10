@@ -117,3 +117,9 @@
     color: var(--color-primary-400);
   }
 }
+
+// The hero's 👇 points at the work twice once the page has settled, then rests
+// until the button is hovered or focused (_button.scss).
+.hero-card .button__icon--bounce-down {
+  animation: bounce-down 1.4s var(--ease-sine) 1.2s 1;
+}

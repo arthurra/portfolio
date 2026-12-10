@@ -44,6 +44,8 @@ fragment Case_studyParts on Case_study {
   }
   testimonial
   cite
+  client_note
+  testimonial_quote
   icon
   tags {
     __typename

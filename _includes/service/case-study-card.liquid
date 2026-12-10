@@ -5,8 +5,11 @@
   class="case-study-card case-study-card--{{case-study.size}}"
   data-color="{{case-study.color}}"
   {% if case-study.aspect %}data-aspect="{{case-study.aspect}}"{% endif %}
-  {%- comment -%} Callers sort by grid_order too, so this matches DOM order (keyboard = visual). {%- endcomment %}
-  {% if case-study.grid_order %}style="order: {{ case-study.grid_order }}"{% endif %}>
+  {%- comment -%}
+    Callers sort by grid_order too, so this matches DOM order (keyboard = visual).
+    The transition name pairs this tile with its case study's hero card (_motion.scss).
+  {%- endcomment %}
+  style="{% if case-study.grid_order %}order: {{ case-study.grid_order }}; {% endif %}view-transition-name: cs-{{ case-study.slug }}">
   {% if case-study.size == "small" %}
     <img
       src="../assets/images/case-studies/illustrations/{{ file-name }}-illustration.svg"

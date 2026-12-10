@@ -1,6 +1,8 @@
 <header>
   <div class="container">
-    <div class="card hero-card {% if page.cover_image %}hero-card--image{% endif %}">
+    {%- comment -%} On a case study, the tile that linked here grows into this card (_motion.scss). {%- endcomment %}
+    <div class="card hero-card {% if page.cover_image %}hero-card--image{% endif %}"
+      {%- if page.collection == "case-studies" %} style="view-transition-name: cs-{{ page.slug }}"{% endif %}>
       <header class="card__header">
         <div class="tag-container u-mb-100">
           {% for tag in page.tags %}

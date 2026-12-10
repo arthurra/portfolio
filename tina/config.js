@@ -333,6 +333,20 @@ export default defineConfig({
           },
           {
             type: "string",
+            name: "client_note",
+            label: "Client note",
+            description:
+              "Optional hand-drawn note pointing at the client's name, e.g. what you did for them. Keep it to a few words.",
+          },
+          {
+            type: "boolean",
+            name: "testimonial_quote",
+            label: "Testimonial is a real quote",
+            description:
+              "On for words quoted from the client; off shows the text as an 'About the client' panel.",
+          },
+          {
+            type: "string",
             name: "icon",
             label: "Icon",
           },

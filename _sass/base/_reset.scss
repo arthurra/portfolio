@@ -86,7 +86,10 @@ q:after {
   *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+    // Color, background, shadow and opacity changes still ease, so hover and
+    // focus feedback stays legible; movement (translate, rotate, scale) snaps.
+    transition-property: color, background-color, border-color, box-shadow,
+      opacity, filter !important;
   }
 }

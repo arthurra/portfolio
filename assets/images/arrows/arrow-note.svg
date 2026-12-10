@@ -1,0 +1,5 @@
+<svg width="60" height="86" viewBox="0 0 60 86" fill="none" xmlns="http://www.w3.org/2000/svg">
+<!-- The attribution arrow redrawn as a stroke, mirrored: tail bottom-right, head top-left. Used as a mask, so its color comes from CSS. -->
+<path d="M56 82C47 84.5 39.5 84 33 81.2C25.5 78 19.2 72.4 16.1 65.5C8 50.5 6.5 29 13.5 4" stroke="#000" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M21.5 13.5L13.5 4L3.5 10.5" stroke="#000" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

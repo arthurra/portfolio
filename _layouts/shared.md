@@ -18,5 +18,6 @@
     {{ content }}
   </main>
   {% include footer/footer.liquid %}
+  <script src="/assets/js/motion.js"></script>
 </body>
 </html>

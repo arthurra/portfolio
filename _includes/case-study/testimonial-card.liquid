@@ -1,12 +1,38 @@
+{%- comment -%}
+  Most studies describe the client here, so it reads as a short "about" panel
+  headed by the client's name. Only a real quote (testimonial_quote:
+  true) gets quote styling and the hand-lettered attribution.
+{%- endcomment -%}
+{%- assign heading = page.testimonial_heading | default: "About the client" -%}
 <div class="testimonial-card">
-  <div class="testimonial-card__illustration">
+  <div class="testimonial-card__illustration" data-settle>
     {% include illustrations/cube-layer.liquid %}
   </div>
-  <figure class="testimonial-card__testimonial">
-    <h2 class="testimonial-card__heading">{{ page.testimonial_heading | default: "About the client" }}</h2>
-    <blockquote class="testimonial-card__quote">{{ page.testimonial }}</blockquote>
-    {% if page.cite %}
-      <figcaption class="testimonial-card__attribution">{{ page.cite }}</figcaption>
-    {% endif %}
-  </figure>
+  {% if page.testimonial_quote %}
+    <figure class="testimonial-card__testimonial">
+      <h2 class="testimonial-card__heading">{{ heading }}</h2>
+      <blockquote class="testimonial-card__quote">{{ page.testimonial }}</blockquote>
+      {% if page.cite %}
+        <figcaption class="testimonial-card__attribution">{{ page.cite }}</figcaption>
+      {% endif %}
+    </figure>
+  {% else %}
+    {%- comment -%} The label says what this is; the heading names who. {%- endcomment -%}
+    <div class="testimonial-card__testimonial testimonial-card__testimonial--about">
+      {% if page.cite %}
+        <p class="testimonial-card__eyebrow">{{ heading }}</p>
+        <h2 class="testimonial-card__heading">{{ page.cite }}</h2>
+      {% else %}
+        <h2 class="testimonial-card__heading">{{ heading }}</h2>
+      {% endif %}
+      <p class="testimonial-card__description">{{ page.testimonial }}</p>
+      {%- comment -%}
+        A hand-drawn aside about what I did for them. Last in the markup so it
+        never splits the name from the description.
+      {%- endcomment -%}
+      {% if page.client_note %}
+        <p class="testimonial-card__note">{{ page.client_note }}</p>
+      {% endif %}
+    </div>
+  {% endif %}
 </div>

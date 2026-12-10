@@ -53,6 +53,8 @@ export const Case_StudyPartsFragmentDoc = gql`
   }
   testimonial
   cite
+  client_note
+  testimonial_quote
   icon
   tags {
     __typename

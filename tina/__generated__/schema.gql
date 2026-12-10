@@ -207,6 +207,8 @@ type Case_study implements Node & Document {
   services: [Case_studyServices]
   testimonial: String
   cite: String
+  client_note: String
+  testimonial_quote: Boolean
   icon: String
   tags: [Case_studyTags]
   size: String
@@ -268,6 +270,8 @@ input Case_studyFilter {
   services: Case_studyServicesFilter
   testimonial: StringFilter
   cite: StringFilter
+  client_note: StringFilter
+  testimonial_quote: BooleanFilter
   icon: StringFilter
   tags: Case_studyTagsFilter
   size: StringFilter
@@ -371,6 +375,8 @@ input Case_studyMutation {
   services: [Case_studyServicesMutation]
   testimonial: String
   cite: String
+  client_note: String
+  testimonial_quote: Boolean
   icon: String
   tags: [Case_studyTagsMutation]
   size: String

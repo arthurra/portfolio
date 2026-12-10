@@ -17,7 +17,9 @@
   border-radius: var(--border-radius-100);
   box-shadow: var(--box-shadow-400);
   cursor: pointer;
-  transition: all var(--transition-duration) var(--transition-timing-function);
+  transition-property: color, background-color, border-color, translate;
+  transition-duration: var(--transition-duration);
+  transition-timing-function: var(--ease-out-quart);
 
   &__icon {
     font-size: var(--fs-500);
@@ -25,23 +27,34 @@
 
     &--wave {
       transform-origin: bottom right;
-      animation: wave 2s var(--ease-sine) infinite;
     }
+  }
 
-    &--bounce-down {
-      animation: bounce-down 2s var(--ease-sine) infinite;
-    }
+  // The emoji gesture when the button is hovered or focused, as an answer to
+  // the pointer, instead of looping forever.
+  &:hover &__icon--wave,
+  &:focus-visible &__icon--wave {
+    animation: wave 1.4s var(--ease-sine) infinite;
+  }
 
-    &--bounce-up {
-      animation: bounce-up 2s var(--ease-sine) infinite;
-    }
+  &:hover &__icon--bounce-down,
+  &:focus-visible &__icon--bounce-down {
+    animation: bounce-down 1.4s var(--ease-sine) infinite;
+  }
+
+  &:hover &__icon--bounce-up,
+  &:focus-visible &__icon--bounce-up {
+    animation: bounce-up 1.4s var(--ease-sine) infinite;
   }
 
   &:hover,
   &:focus-visible {
     background-color: var(--color-primary-400);
     color: #fff;
-    translate: 0 calc(var(--space-025) * -0.5);
+
+    @media (prefers-reduced-motion: no-preference) {
+      translate: 0 calc(var(--space-025) * -0.5);
+    }
   }
 
   &:active {
@@ -71,68 +84,45 @@
   }
 }
 
-// Hand wave emoji animation for CTAs
+// The emoji gestures: two quick beats, then a rest, so a hover gets an
+// answer straight away and the loop breathes while the pointer stays.
 @keyframes wave {
-  0% {
-    rotate: 0deg;
-  }
-  60% {
-    rotate: 0deg;
-  }
-  70% {
-    rotate: 12deg;
-  }
-  80% {
-    rotate: 0deg;
-  }
-  90% {
-    rotate: 12deg;
-  }
+  0%,
+  30%,
+  60%,
   100% {
-    translate: 0 0;
+    rotate: 0deg;
+  }
+  15%,
+  45% {
+    rotate: 14deg;
   }
 }
 
-// Hand point down emoji animation for scroll down to content button
+// Points at the content below; also played twice on the hero once the page
+// has loaded (_hero-card.scss).
 @keyframes bounce-down {
-  0% {
-    translate: 0 0;
-  }
-  60% {
-    translate: 0 0;
-  }
-  70% {
-    translate: 0 25%;
-  }
-  80% {
-    translate: 0 0;
-  }
-  90% {
-    translate: 0 25%;
-  }
+  0%,
+  30%,
+  60%,
   100% {
     translate: 0 0;
+  }
+  15%,
+  45% {
+    translate: 0 25%;
   }
 }
 
-// Hand point up emoji animation for return to top button
 @keyframes bounce-up {
-  0% {
-    translate: 0 0;
-  }
-  60% {
-    translate: 0 0;
-  }
-  70% {
-    translate: 0 -25%;
-  }
-  80% {
-    translate: 0 0;
-  }
-  90% {
-    translate: 0 -25%;
-  }
+  0%,
+  30%,
+  60%,
   100% {
     translate: 0 0;
+  }
+  15%,
+  45% {
+    translate: 0 -25%;
   }
 }
