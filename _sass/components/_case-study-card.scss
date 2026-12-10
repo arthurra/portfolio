@@ -215,7 +215,7 @@
     .case-study-card:focus-visible & {
       transition-duration: 700ms;
       transition-timing-function: var(--ease-out-expo);
-      border-color: #fff;
+      border-color: var(--color-white);
 
       @media (prefers-reduced-motion: no-preference) {
         rotate: 25deg;
@@ -266,7 +266,7 @@
     }
 
     .case-study-card__title {
-      color: #fff;
+      color: var(--color-white);
 
       @include mq(small) {
         max-width: 15ch;
@@ -297,7 +297,7 @@
   }
 
   &:not(&--small) {
-    border: var(--border-width) var(--border-style) #fff;
+    border: var(--border-width) var(--border-style) var(--color-white);
     box-shadow: var(--inset-shadow-700), var(--box-shadow-700);
   }
 
@@ -316,7 +316,7 @@
         // so small tag text clears 4.5:1 on white.
         .tag {
           color: var(--color-#{$color}-400);
-          background-color: #fff;
+          background-color: var(--color-white);
         }
       }
     }
@@ -340,7 +340,7 @@
       line-height: 0.9;
       text-align: start;
       text-shadow: var(--text-shadow-700);
-      color: #fff;
+      color: var(--color-white);
 
       @include mq(small) {
         font-size: min(var(--fs-800), 19cqi);

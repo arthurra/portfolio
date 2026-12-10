@@ -12,7 +12,7 @@
 // purple ring disappears, so it turns white there.
 .section--accent :focus-visible,
 .service-card :focus-visible {
-  outline-color: #fff;
+  outline-color: var(--color-white);
 }
 
 // <main> is a skip-link target, not a control: no ring when it takes focus.
@@ -26,7 +26,7 @@ main:focus {
   left: var(--space-050);
   z-index: 100;
   padding: var(--space-050) var(--space-100);
-  color: #fff;
+  color: var(--color-white);
   background-color: var(--color-primary-700);
   border-radius: var(--border-radius-100);
   translate: 0 -200%;
@@ -35,7 +35,7 @@ main:focus {
   // background, so the label has to stay white in every state.
   &:hover,
   &:focus-visible {
-    color: #fff;
+    color: var(--color-white);
   }
 
   &:focus-visible {

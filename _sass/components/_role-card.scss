@@ -23,7 +23,7 @@
   // nested in .role-card), so set white + shadow here for the dark card.
   &__label {
     margin-bottom: var(--space-100);
-    color: #fff;
+    color: var(--color-white);
     text-shadow: var(--text-shadow-700);
   }
 

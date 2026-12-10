@@ -101,7 +101,7 @@
     font-weight: 700;
     letter-spacing: normal;
     text-transform: none;
-    color: #fff;
+    color: var(--color-white);
     background-color: var(--color-secondary-700);
     border-radius: var(--border-radius-100);
     box-shadow: var(--box-shadow-400);
@@ -111,7 +111,7 @@
   &__image {
     display: block;
     max-height: 75vh;
-    border: var(--border-width) var(--border-style) #fff;
+    border: var(--border-width) var(--border-style) var(--color-white);
     border-radius: var(--border-radius-700);
     box-shadow: var(--box-shadow-700);
 

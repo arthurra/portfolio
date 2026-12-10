@@ -3,7 +3,10 @@ body {
   display: grid;
   min-height: 100vh;
   grid-template-rows: auto 1fr auto;
-  background-color: #fff;
+  // One column the width of the viewport. An auto column grows to its widest
+  // child's min-content, which pushed every page sideways on tablets.
+  grid-template-columns: minmax(0, 1fr);
+  background-color: var(--color-white);
 
   &::after {
     content: "";

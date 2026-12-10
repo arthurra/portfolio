@@ -17,6 +17,9 @@ html {
       --color-#{$color}-#{$prop}: #{$value};
     }
   }
+
+  // Cards, text on the purple band, and the borders that frame screenshots.
+  --color-white: #fff;
 }
 
 // Typogaphy
