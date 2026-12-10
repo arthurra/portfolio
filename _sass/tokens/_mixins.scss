@@ -37,8 +37,8 @@
 
 // Accent bg
 @mixin accent-bg {
-  border-top: var(--border-width) var(--border-style) #fff;
-  border-bottom: var(--border-width) var(--border-style) #fff;
+  border-top: var(--border-width) var(--border-style) var(--color-white);
+  border-bottom: var(--border-width) var(--border-style) var(--color-white);
   background-image: url(../images/shapes.svg);
   background-color: var(--color-primary-400);
   background-blend-mode: overlay;
@@ -51,7 +51,7 @@
 @mixin card {
   position: relative;
   padding: var(--space-300);
-  background-color: #fff;
+  background-color: var(--color-white);
   border-radius: var(--border-radius-700);
   box-shadow: var(--box-shadow-700);
   z-index: 2;

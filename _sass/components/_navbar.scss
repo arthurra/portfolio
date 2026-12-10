@@ -37,7 +37,7 @@
     &.current,
     &:hover,
     &:focus-visible {
-      color: #fff;
+      color: var(--color-white);
       background-color: var(--color-primary-400);
     }
 

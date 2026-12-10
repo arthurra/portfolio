@@ -12,7 +12,7 @@
   height: var(--button-height);
   padding: 0 var(--space-200);
   color: var(--color-primary-400);
-  background-color: #fff;
+  background-color: var(--color-white);
   border: var(--border-width) var(--border-style) var(--color-primary-100);
   border-radius: var(--border-radius-100);
   box-shadow: var(--box-shadow-400);
@@ -50,7 +50,7 @@
   &:hover,
   &:focus-visible {
     background-color: var(--color-primary-400);
-    color: #fff;
+    color: var(--color-white);
 
     @media (prefers-reduced-motion: no-preference) {
       translate: 0 calc(var(--space-025) * -0.5);
@@ -63,13 +63,13 @@
 
   // Accent button
   &--secondary {
-    color: #fff;
+    color: var(--color-white);
     background-color: var(--color-secondary-700);
     border-color: transparent;
 
     &:hover,
     &:focus-visible {
-      color: #fff;
+      color: var(--color-white);
       background-color: var(--color-secondary-800);
     }
   }
