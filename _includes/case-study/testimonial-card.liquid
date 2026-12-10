@@ -5,7 +5,7 @@
 {%- endcomment -%}
 {%- assign heading = page.testimonial_heading | default: "About the client" -%}
 <div class="testimonial-card">
-  <div class="testimonial-card__illustration">
+  <div class="testimonial-card__illustration" data-settle>
     {% include illustrations/cube-layer.liquid %}
   </div>
   {% if page.testimonial_quote %}

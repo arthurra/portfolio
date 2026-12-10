@@ -1,0 +1,27 @@
+// Motion: one authored moment, short feedback everywhere else.
+//
+// The moment is continuity between the work and its story: a case-study tile
+// (or the featured card) grows into that case study's hero card when opened,
+// and shrinks back on the way out. Cross-document view transitions; browsers
+// without them just navigate.
+
+@view-transition {
+  navigation: auto;
+}
+
+// The page itself cross-fades quickly; named cards travel.
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 200ms;
+}
+
+::view-transition-group(*) {
+  animation-duration: 450ms;
+  animation-timing-function: var(--ease-out-expo);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  @view-transition {
+    navigation: none;
+  }
+}

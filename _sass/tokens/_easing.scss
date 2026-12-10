@@ -7,4 +7,7 @@ $timing-functions: (
   expo: cubic-bezier(0.87, 0, 0.13, 1),
   circ: cubic-bezier(0.85, 0, 0.15, 1),
   bounce: cubic-bezier(0.68, -0.6, 0.32, 1.6),
+  // Decelerating curves, for things arriving or answering a hover.
+  out-quart: cubic-bezier(0.25, 1, 0.5, 1),
+  out-expo: cubic-bezier(0.16, 1, 0.3, 1),
 );

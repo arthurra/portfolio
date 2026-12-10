@@ -32,15 +32,20 @@
   border-radius: var(--border-radius-700);
   box-shadow: var(--box-shadow-700);
   overflow: hidden;
-  transition: all var(--transition-duration) var(--transition-timing-function);
+  transition: translate var(--transition-duration) var(--ease-out-quart);
 
   @include mq(small) {
     aspect-ratio: 10 / 9;
   }
 
-  &:hover,
-  &:focus-visible {
-    translate: 0 calc(var(--space-050) * -1);
+  // Hover answers: the tile lifts and its art tilts toward you. Arrivals ease
+  // out and take a little longer than the return. With reduced motion only
+  // the shadows and border change.
+  @media (prefers-reduced-motion: no-preference) {
+    &:hover,
+    &:focus-visible {
+      translate: 0 calc(var(--space-050) * -1);
+    }
   }
 
   &:active {
@@ -87,7 +92,9 @@
     position: absolute;
     top: 1rem;
     left: calc(var(--space-300) * -1);
-    transition: all 0.4s var(--transition-timing-function);
+    transition-property: rotate, scale, filter;
+    transition-duration: 300ms;
+    transition-timing-function: var(--ease-out-quart);
 
     @include mq(medium) {
       scale: 75%;
@@ -115,11 +122,15 @@
 
     .case-study-card:hover &,
     .case-study-card:focus-visible & {
-      rotate: -5deg;
-      scale: 1.15;
       filter: drop-shadow(0 0.25rem 1.5rem hsla(0, 0%, 0%, 0.1))
         drop-shadow(0 0.25rem 0.5rem hsla(0, 0%, 0%, 0.05));
-      transition: all 0.8s var(--transition-timing-function);
+      transition-duration: 600ms;
+      transition-timing-function: var(--ease-out-expo);
+
+      @media (prefers-reduced-motion: no-preference) {
+        rotate: -5deg;
+        scale: 1.15;
+      }
     }
   }
 
@@ -131,7 +142,9 @@
     border: var(--border-width) var(--border-style) var(--color-cool-gray-050);
     border-radius: var(--border-radius-700);
     box-shadow: var(--box-shadow-700);
-    transition: all 0.5s var(--transition-timing-function);
+    transition-property: rotate, scale, border-color, box-shadow;
+    transition-duration: 350ms;
+    transition-timing-function: var(--ease-out-quart);
 
     @include mq(medium) {
       scale: 85%;
@@ -200,10 +213,14 @@
 
     .case-study-card:hover &,
     .case-study-card:focus-visible & {
-      transition: all 1s var(--transition-timing-function);
-      rotate: 25deg;
-      scale: 1.1;
+      transition-duration: 700ms;
+      transition-timing-function: var(--ease-out-expo);
       border-color: #fff;
+
+      @media (prefers-reduced-motion: no-preference) {
+        rotate: 25deg;
+        scale: 1.1;
+      }
       box-shadow: 0 2rem 5rem hsla(0, 0%, 0%, 0.75),
         0 0.5rem 3rem hsla(0, 0%, 0%, 0.3),
         0 0.25rem 1.5rem hsla(0, 0%, 0%, 0.2),
@@ -212,7 +229,9 @@
 
     .case-study-card--featured:hover &,
     .case-study-card--featured:focus-visible & {
-      rotate: -25deg;
+      @media (prefers-reduced-motion: no-preference) {
+        rotate: -25deg;
+      }
     }
   }
 

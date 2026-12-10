@@ -13,7 +13,7 @@
   background-color: var(--color-secondary-700);
   border-radius: var(--border-radius-700);
   box-shadow: var(--box-shadow-700);
-  transition: all var(--transition-duration) var(--transition-timing-function);
+  transition: translate var(--transition-duration) var(--ease-out-quart);
 
   @include mq(small) {
     pointer-events: none;
@@ -48,7 +48,9 @@
     position: absolute;
     text-shadow: var(--text-shadow-700);
     z-index: 2;
-    transition: all var(--transition-duration) var(--transition-timing-function);
+    transition-property: opacity, scale;
+    transition-duration: var(--transition-duration);
+    transition-timing-function: var(--ease-out-quart);
     opacity: 0;
     scale: 0.85;
     pointer-events: none;
@@ -157,7 +159,9 @@
   }
 
   &:hover {
-    translate: 0 calc(var(--space-050) * -1);
+    @media (prefers-reduced-motion: no-preference) {
+      translate: 0 calc(var(--space-050) * -1);
+    }
 
     .service-card__label {
       opacity: 1;

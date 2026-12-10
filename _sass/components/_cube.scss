@@ -63,9 +63,6 @@
   gap: var(--space-200);
   translate: calc(calc(var(--space-500) * -1) * var(--x))
     calc(calc(var(--space-400) * -1) * var(--y));
-  animation: hue-rotate 5s calc(var(--x) * 1s) linear alternate infinite,
-    orbit 10s calc(var(--x) * 2s) var(--transition-timing-function) alternate
-      both infinite;
 }
 
 .cube__unit {
@@ -76,12 +73,14 @@
   background: var(--color-primary-200);
   z-index: var(--i);
   filter: drop-shadow(var(--text-shadow-700));
-  transition: all calc(var(--transition-duration) * 4)
-    var(--transition-timing-function);
-  animation: grow 5s calc(var(--i) * 1s) var(--transition-timing-function)
-      alternate infinite,
-    orbit 10s calc(var(--i) * 2s) var(--transition-timing-function) alternate
-      both infinite;
+  // Color eases back after a hover lights a unit up. translate and opacity
+  // carry the one-time settle below, staggered column by column, bottom up.
+  --settle-delay: calc((var(--x) + 1) * 70ms + (3 - var(--i)) * 90ms);
+  transition:
+    background-color 600ms var(--ease-out-quart),
+    filter 600ms var(--ease-out-quart),
+    translate 600ms var(--ease-out-expo) var(--settle-delay),
+    opacity 300ms var(--ease-out-quart) var(--settle-delay);
 
   &::before {
     content: "";
@@ -92,8 +91,7 @@
     background-color: var(--color-primary-300);
     transform-origin: right;
     transform: skewY(45deg);
-    transition: all calc(var(--transition-duration) * 4)
-      var(--transition-timing-function);
+    transition: background-color 600ms var(--ease-out-quart);
   }
 
   &::after {
@@ -106,8 +104,7 @@
     background-color: var(--color-primary-075);
     transform-origin: bottom;
     transform: skewX(45deg);
-    transition: all calc(var(--transition-duration) * 4)
-      var(--transition-timing-function);
+    transition: background-color 600ms var(--ease-out-quart);
   }
 
   &:hover {
@@ -127,22 +124,13 @@
   }
 }
 
-@keyframes hue-rotate {
-  0% {
-    filter: hue-rotate(0deg);
-  }
-  100% {
-    filter: hue-rotate(20deg);
-  }
-}
-
-@keyframes grow {
-  0% {
-    scale: 1;
-  }
-  100% {
-    scale: 1.2;
-  }
+// Before the cubes scroll into view they wait, lifted and clear, then drop
+// into place once. Only set by script (assets/js/motion.js), so without it
+// they simply show; never with reduced motion.
+[data-settle].is-waiting .cube__unit {
+  opacity: 0;
+  translate: 0 calc(var(--space-300) * -1);
+  transition-duration: 0s;
 }
 
 @keyframes orbit {
