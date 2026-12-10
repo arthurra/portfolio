@@ -1,5 +1,6 @@
 ---
 testimonial_heading: In the client's words
+testimonial_quote: true
 title: Design Sprints
 description: 'One method, four clients. From 2018 to 2020, I led design sprints for teams in HR tech, healthcare, supply chain, and EdTech. Each time, starting with a story map helped turn a big idea into something the team could actually build.'
 problem: 'Each client came in with a big idea and lots of questions. Online Rewards wanted its employee-recognition app, Applaud, to handle compliance and onboarding messages. An orthopedic care team needed secure messaging, telemedicine, and post-op surveys for doctors, nurses, device reps, and patients. The Independent Purchasing Cooperative (IPC), which buys for Subway franchisees, managed 28-week national promotions in spreadsheets. An EdTech startup wanted to connect educators with schools during COVID distance learning. Before any code was written, every team needed a clear picture of who the product was for and what to build first.'
@@ -38,7 +39,7 @@ tags:
   - name: HR Tech
   - name: Supply Chain
 size: small
-grid_order: 3
+grid_order: 7
 visible: true
 solutions:
   - title: story map

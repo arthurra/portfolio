@@ -27,8 +27,10 @@
     line-height: 0.8;
     color: var(--color-primary-400);
 
+    white-space: nowrap;
+
     @include mq(small) {
-      font-size: var(--fs-700);
+      font-size: var(--fs-600);
     }
   }
 
@@ -36,8 +38,32 @@
     padding: 0 var(--space-400);
   }
 
+  &__actions {
+    display: grid;
+    justify-items: center;
+    gap: var(--space-100);
+  }
+
+  &__email {
+    font-size: var(--fs-300);
+    text-align: center;
+
+    // Links default to the heading face; an address reads better as text.
+    a {
+      @include body-text;
+      font-size: inherit;
+      font-style: normal;
+      letter-spacing: normal;
+      text-transform: none;
+      color: var(--color-primary-400);
+      text-decoration: underline;
+      text-underline-offset: 0.2em;
+      overflow-wrap: anywhere;
+    }
+  }
+
   @include mq(small) {
-    h3 {
+    .card__header h2 {
       font-size: var(--fs-400);
     }
   }

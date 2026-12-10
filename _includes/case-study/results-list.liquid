@@ -1,0 +1,16 @@
+{%- comment -%}
+  Short facts from page.results ({ figure, label }): a row under the hero
+  body (variant="strip") and again in the outcome (variant="dark"). Pass
+  results=... to show another page's (the homepage's featured case study).
+{%- endcomment -%}
+{% assign results = include.results | default: page.results %}
+{% if results %}
+  <ul class="results-list{% if include.variant %} results-list--{{ include.variant }}{% endif %}">
+    {% for result in results %}
+      <li class="results-list__item">
+        <span class="results-list__figure">{{ result.figure }}</span>
+        <span class="results-list__label">{{ result.label }}</span>
+      </li>
+    {% endfor %}
+  </ul>
+{% endif %}

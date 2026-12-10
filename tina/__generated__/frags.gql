@@ -8,6 +8,7 @@ fragment ServiceParts on Service {
   description
   frame_url
   services_tagline
+  featured_case_study
   tags {
     __typename
     name
@@ -22,6 +23,11 @@ fragment Case_studyParts on Case_study {
   problem
   role
   outcome
+  results {
+    __typename
+    figure
+    label
+  }
   cover_image
   card_image
   illustration
@@ -38,6 +44,8 @@ fragment Case_studyParts on Case_study {
   }
   testimonial
   cite
+  client_note
+  testimonial_quote
   icon
   tags {
     __typename
@@ -49,8 +57,10 @@ fragment Case_studyParts on Case_study {
   visible
   solutions {
     __typename
+    phase
     title
     description
     media
+    media_alt
   }
 }

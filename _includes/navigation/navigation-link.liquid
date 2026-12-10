@@ -1,11 +1,27 @@
+{%- comment -%}
+  A service link in the main nav. The service's own page gets aria-current="page";
+  a case study in that service's category highlights it too, as the section you're in.
+{%- endcomment -%}
+{%- assign nav-classes = "" -%}
+{%- if page.url == service.permalink -%}
+  {%- assign nav-classes = "current" -%}
+  {%- assign nav-current = "page" -%}
+{%- elsif page.category == service.name -%}
+  {%- assign nav-classes = "current" -%}
+  {%- assign nav-current = "true" -%}
+{%- else -%}
+  {%- assign nav-current = nil -%}
+{%- endif -%}
+{%- if service.active == false -%}
+  {%- assign nav-classes = nav-classes | append: " disabled" | strip -%}
+{%- endif -%}
 <a
   href="{{ service.permalink }}"
-  {% if page.url == service.permalink %}
-  class="current"
-  {% endif %}
+  {% if nav-classes != "" %}class="{{ nav-classes }}"{% endif %}
+  {% if nav-current %}aria-current="{{ nav-current }}"{% endif %}
   {% if service.active == false %}
-  class="disabled"
-  aria-label="Coming Soon!"
+  aria-disabled="true"
+  data-tooltip="Coming Soon!"
   onclick="event.preventDefault();"
   {% endif %}>
   {{ service.name }}

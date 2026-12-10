@@ -13,8 +13,8 @@
     padding: var(--space-050);
     border-radius: var(--border-radius-100);
     background-color: var(--color-primary-400);
-    fill: #fff;
-    transition: all var(--transition-duration) var(--transition-timing-function);
+    fill: var(--color-white);
+    transition: background-color var(--transition-duration) var(--ease-out-quart);
   }
 
   &__type {
@@ -25,10 +25,11 @@
   &__copyright {
     @include small-text;
     align-self: end;
-    color: #fff;
+    color: var(--color-white);
   }
 
-  &:hover &__mark {
+  &:hover &__mark,
+  &:focus-visible &__mark {
     background-color: var(--color-primary-700);
   }
 }

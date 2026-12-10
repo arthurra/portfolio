@@ -1,6 +1,8 @@
 <header>
   <div class="container">
-    <div class="card hero-card {% if page.cover_image %}hero-card--image{% endif %}">
+    {%- comment -%} On a case study, the tile that linked here grows into this card (_motion.scss). {%- endcomment %}
+    <div class="card hero-card {% if page.cover_image %}hero-card--image{% endif %}"
+      {%- if page.collection == "case-studies" %} style="view-transition-name: cs-{{ page.slug }}"{% endif %}>
       <header class="card__header">
         <div class="tag-container u-mb-100">
           {% for tag in page.tags %}
@@ -14,7 +16,7 @@
           <div class="hero-card__description-container">
             <p class="u-mb-300">{{ page.description }}</p>
             <a href="#{{ include.link }}" class="button">
-              <span class="button__icon button__icon--bounce-down">👇</span>
+              <span class="button__icon button__icon--bounce-down" aria-hidden="true">👇</span>
               {{ include.cta-text }}
             </a>
           </div>
@@ -27,7 +29,7 @@
                 {% include shared/image.liquid
                   src=page.cover_image
                   class="hero-card__image"
-                  alt=page.title
+                  alt=""
                   sizes="(max-width: 40em) 1px, 500px"
                   priority=true %}
               {% endif %}
@@ -35,6 +37,8 @@
           </div>
         </div>
       </div>
+      {%- comment -%} Below the body, so a tall screenshot never runs into it {%- endcomment -%}
+      {% include case-study/results-list.liquid variant="strip" %}
     </div>
   </div>
 </header>

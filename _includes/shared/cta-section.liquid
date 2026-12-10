@@ -3,15 +3,17 @@
     <div class="card cta-card">
       <header class="card__header">
         <div>
-          <h3>
-            Ready to <br>
-            <span class="cta-card__accent-text">level up</span>
+          <h2 class="h3">
+            Got a product idea? <br>
+            <span class="cta-card__accent-text">Let's map it</span>
             <br>
-            your product or team?
-          </h3>
+            and ship it together.
+          </h2>
         </div>
-        <div>
+        <div class="cta-card__actions">
           {% include shared/cta-button.liquid %}
+          {%- comment -%} Shown as text too, for visitors without a mail app. {%- endcomment -%}
+          <p class="cta-card__email">or email <a href="mailto:ryan@ryanarthurdigital.com">ryan@ryanarthurdigital.com</a></p>
         </div>
       </header>
       <div class="card__body"></div>

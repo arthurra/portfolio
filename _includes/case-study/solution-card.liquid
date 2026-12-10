@@ -1,14 +1,23 @@
+{%- comment -%}
+  Under phase headings (h3) a solution title is an h4, styled as before.
+  The image links to the full-size file so dense artifacts can be read.
+{%- endcomment -%}
+{%- assign media-alt = solution.media_alt | default: solution.title -%}
+{%- if include.phased > 0 -%}{%- assign title-tag = "h4" -%}{%- else -%}{%- assign title-tag = "h3" -%}{%- endif -%}
 <div class="solution-card">
-  <h3 class="solution-card__title">
+  <{{ title-tag }} class="h3 solution-card__title">
     {{ solution.title }}
-  </h3>
+  </{{ title-tag }}>
   <div class="solution-card__body">
     <p class="solution-card__description">{{ solution.description }}</p>
   </div>
-  {% include shared/image.liquid
-    src=solution.media
-    alt=solution.title
-    class="solution-card__image"
-    sizes="(max-width: 40em) 90vw, (max-width: 65em) 85vw, 660px"
-    max=660 %}
+  <a class="solution-card__media" href="{{ solution.media }}">
+    {% include shared/image.liquid
+      src=solution.media
+      alt=media-alt
+      class="solution-card__image"
+      sizes="(max-width: 40em) 90vw, (max-width: 65em) 85vw, 660px"
+      max=660 %}
+    <span class="solution-card__zoom">View full size</span>
+  </a>
 </div>

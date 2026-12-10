@@ -32,14 +32,20 @@
   border-radius: var(--border-radius-700);
   box-shadow: var(--box-shadow-700);
   overflow: hidden;
-  transition: all var(--transition-duration) var(--transition-timing-function);
+  transition: translate var(--transition-duration) var(--ease-out-quart);
 
   @include mq(small) {
     aspect-ratio: 10 / 9;
   }
 
-  &:hover {
-    translate: 0 calc(var(--space-050) * -1);
+  // Hover answers: the tile lifts and its art tilts toward you. Arrivals ease
+  // out and take a little longer than the return. With reduced motion only
+  // the shadows and border change.
+  @media (prefers-reduced-motion: no-preference) {
+    &:hover,
+    &:focus-visible {
+      translate: 0 calc(var(--space-050) * -1);
+    }
   }
 
   &:active {
@@ -86,7 +92,9 @@
     position: absolute;
     top: 1rem;
     left: calc(var(--space-300) * -1);
-    transition: all 0.4s var(--transition-timing-function);
+    transition-property: rotate, scale, filter;
+    transition-duration: 300ms;
+    transition-timing-function: var(--ease-out-quart);
 
     @include mq(medium) {
       scale: 75%;
@@ -112,12 +120,17 @@
       left: -4rem;
     }
 
-    .case-study-card:hover & {
-      rotate: -5deg;
-      scale: 1.15;
+    .case-study-card:hover &,
+    .case-study-card:focus-visible & {
       filter: drop-shadow(0 0.25rem 1.5rem hsla(0, 0%, 0%, 0.1))
         drop-shadow(0 0.25rem 0.5rem hsla(0, 0%, 0%, 0.05));
-      transition: all 0.8s var(--transition-timing-function);
+      transition-duration: 600ms;
+      transition-timing-function: var(--ease-out-expo);
+
+      @media (prefers-reduced-motion: no-preference) {
+        rotate: -5deg;
+        scale: 1.15;
+      }
     }
   }
 
@@ -129,7 +142,9 @@
     border: var(--border-width) var(--border-style) var(--color-cool-gray-050);
     border-radius: var(--border-radius-700);
     box-shadow: var(--box-shadow-700);
-    transition: all 0.5s var(--transition-timing-function);
+    transition-property: rotate, scale, border-color, box-shadow;
+    transition-duration: 350ms;
+    transition-timing-function: var(--ease-out-quart);
 
     @include mq(medium) {
       scale: 85%;
@@ -196,19 +211,37 @@
       }
     }
 
-    .case-study-card:hover & {
-      transition: all 1s var(--transition-timing-function);
-      rotate: 25deg;
-      scale: 1.1;
-      border-color: #fff;
+    .case-study-card:hover &,
+    .case-study-card:focus-visible & {
+      transition-duration: 700ms;
+      transition-timing-function: var(--ease-out-expo);
+      border-color: var(--color-white);
+
+      @media (prefers-reduced-motion: no-preference) {
+        rotate: 25deg;
+        scale: 1.1;
+      }
       box-shadow: 0 2rem 5rem hsla(0, 0%, 0%, 0.75),
         0 0.5rem 3rem hsla(0, 0%, 0%, 0.3),
         0 0.25rem 1.5rem hsla(0, 0%, 0%, 0.2),
         0 0.25rem 0.5rem hsla(0, 0%, 0%, 0.1);
     }
 
-    .case-study-card--featured:hover & {
-      rotate: -25deg;
+    .case-study-card--featured:hover &,
+    .case-study-card--featured:focus-visible & {
+      @media (prefers-reduced-motion: no-preference) {
+        rotate: -25deg;
+      }
+    }
+  }
+
+  // Phones pair consecutive small cards two to a row. A small card with no
+  // small neighbor spans the row instead, so it doesn't leave an empty cell
+  // (or let `dense` pull a later card up into it, out of keyboard order).
+  &--small:not(.case-study-card--small + &):not(:has(+ .case-study-card--small)):not(.case-study-card-container--see-more *) {
+    @include mq(small) {
+      grid-column: span 2;
+      aspect-ratio: 5 / 2.1;
     }
   }
 
@@ -233,7 +266,7 @@
     }
 
     .case-study-card__title {
-      color: #fff;
+      color: var(--color-white);
 
       @include mq(small) {
         max-width: 15ch;
@@ -264,7 +297,7 @@
   }
 
   &:not(&--small) {
-    border: var(--border-width) var(--border-style) #fff;
+    border: var(--border-width) var(--border-style) var(--color-white);
     box-shadow: var(--inset-shadow-700), var(--box-shadow-700);
   }
 
@@ -283,7 +316,7 @@
         // so small tag text clears 4.5:1 on white.
         .tag {
           color: var(--color-#{$color}-400);
-          background-color: #fff;
+          background-color: var(--color-white);
         }
       }
     }
@@ -307,7 +340,7 @@
       line-height: 0.9;
       text-align: start;
       text-shadow: var(--text-shadow-700);
-      color: #fff;
+      color: var(--color-white);
 
       @include mq(small) {
         font-size: min(var(--fs-800), 19cqi);

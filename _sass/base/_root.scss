@@ -17,11 +17,14 @@ html {
       --color-#{$color}-#{$prop}: #{$value};
     }
   }
+
+  // Cards, text on the purple band, and the borders that frame screenshots.
+  --color-white: #fff;
 }
 
 // Typogaphy
 :root {
-  --base-fs: 16px;
+  --base-fs: 100%; // follows the visitor's browser font-size setting
 
   @each $scale, $size in $type-scale {
     --fs-#{$scale}: #{$size};

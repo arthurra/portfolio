@@ -1,6 +1,21 @@
+{%- comment -%}
+  With page.featured_case_study set, the section opens with that study as a
+  featured card and the grid shows the rest. Otherwise it opens with the list
+  of titles (the branding page).
+{%- endcomment -%}
+{% assign featured = nil %}
+{% if page.featured_case_study %}
+  {% assign featured = site.case-studies | where: "slug", page.featured_case_study | first %}
+{% endif %}
+
 <section id="case-studies" class="section">
   <div class="container">
-    {% include service/table-of-contents.liquid %}
-    {% include service/case-study-card-grid.liquid %}
+    {% if featured %}
+      {% include service/featured-case-study.liquid case-study=featured %}
+      <h2 class="h3 u-mb-300">More case studies</h2>
+    {% else %}
+      {% include service/table-of-contents.liquid %}
+    {% endif %}
+    {% include service/case-study-card-grid.liquid exclude=featured.slug %}
   </div>
 </section>

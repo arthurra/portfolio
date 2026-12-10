@@ -1,11 +1,13 @@
 @use "../tokens/mixins" as *;
 @use "../base/typography" as *;
 
-// Dark "My role" card that leads the intro accent band, mirroring the
-// dark service line-item (.service-card) so the two read as one unit.
+// Dark card on an accent band, matching the dark service line-items: the
+// case study's Outcome card. (My role now uses the light .card as the
+// transition card under the Services band.)
 .role-card {
   @include body-text;
   position: relative;
+  z-index: 2;
   padding: var(--space-300);
   color: var(--color-cool-gray-025);
   background-color: var(--color-secondary-700);
@@ -21,7 +23,7 @@
   // nested in .role-card), so set white + shadow here for the dark card.
   &__label {
     margin-bottom: var(--space-100);
-    color: #fff;
+    color: var(--color-white);
     text-shadow: var(--text-shadow-700);
   }
 
@@ -29,5 +31,14 @@
     margin: 0;
     color: var(--color-cool-gray-025);
     text-shadow: var(--text-shadow-700);
+  }
+
+  // Outcome: leads with the results list; its paragraph isn't a __text
+  // element, so it gets the light text color here.
+  &--outcome {
+    p {
+      color: var(--color-cool-gray-025);
+      text-shadow: var(--text-shadow-700);
+    }
   }
 }

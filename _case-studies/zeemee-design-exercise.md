@@ -34,7 +34,7 @@ tags:
   - name: EdTech
 size: large
 aspect: wide
-grid_order: 1
+grid_order: 9
 visible: true
 solutions:
   - title: ux audit

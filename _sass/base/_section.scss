@@ -2,9 +2,17 @@
 
 .section {
   @include mq(small) {
-    h2 {
+    // .h3 opts out: section headings demoted visually but kept at h2 for the outline.
+    h2:not(.h3) {
       font-size: calc(1rem + 5.5vw);
     }
+  }
+
+  // A section that follows an accent band but opens with headings, not a card:
+  // the band's negative bottom margin (2 × space-600, see accent-bg) would put
+  // those headings on the purple, so clear it.
+  &--after-band {
+    padding-top: calc(var(--space-600) * 2);
   }
 
   &--accent {
@@ -18,12 +26,13 @@
       }
 
       & > :is(h1, h2, h3, h4) {
-        color: #fff;
+        color: var(--color-white);
         text-shadow: var(--text-shadow-700);
       }
 
+      // primary-050 measured 3.98:1 on the band; primary-025 clears 4.5:1.
       & > p {
-        color: var(--color-primary-050);
+        color: var(--color-primary-025);
         text-shadow: var(--text-shadow-700);
       }
     }

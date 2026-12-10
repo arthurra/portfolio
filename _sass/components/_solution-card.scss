@@ -60,27 +60,80 @@
     grid-area: body;
   }
 
+  // Body size, like the rest of the page (it was 16px against 20px body text).
   &__description {
-    @include small-text;
     text-wrap: pretty;
+  }
+
+  // Links to the full-size file so the dense artifacts can be read.
+  &__media {
+    grid-area: image;
+    // Grid items stretch to the row height by default; a wide screenshot is
+    // shorter than its row, so the link (and its label) hung below the image.
+    // Sit at the top, like the bare <img> did, and wrap the image exactly.
+    align-self: start;
+    position: relative;
+    display: block;
+    width: fit-content;
+    height: fit-content;
+    max-width: 100%;
+    margin: 0 auto var(--space-200);
+    cursor: zoom-in;
 
     @include mq(medium) {
-      font-size: var(--fs-400);
+      margin: 0 auto;
+    }
+
+    &:hover .solution-card__zoom,
+    &:focus-visible .solution-card__zoom {
+      background-color: var(--color-primary-700);
     }
   }
 
+  &__zoom {
+    position: absolute;
+    right: var(--space-100);
+    bottom: var(--space-100);
+    padding: var(--space-025) var(--space-100);
+    font-family: var(--ff-text);
+    font-size: var(--fs-300);
+    font-style: normal;
+    font-weight: 700;
+    letter-spacing: normal;
+    text-transform: none;
+    color: var(--color-white);
+    background-color: var(--color-secondary-700);
+    border-radius: var(--border-radius-100);
+    box-shadow: var(--box-shadow-400);
+    transition: background-color var(--transition-duration) var(--transition-timing-function);
+  }
+
   &__image {
-    grid-area: image;
+    display: block;
     max-height: 75vh;
-    border: var(--border-width) var(--border-style) #fff;
+    border: var(--border-width) var(--border-style) var(--color-white);
     border-radius: var(--border-radius-700);
     box-shadow: var(--box-shadow-700);
-    margin: 0 auto var(--space-200);
 
     @include mq(medium) {
-      max-height: 75vh;
-      margin: 0 auto;
       border-radius: var(--border-radius-400);
     }
   }
 }
+
+// Phase heading between groups of solution cards (only when solutions carry a phase).
+.solution-phase {
+  @include h2;
+  font-size: var(--fs-600);
+  color: var(--color-primary-400);
+  margin-top: var(--space-300);
+
+  &:first-child {
+    margin-top: 0;
+  }
+
+  @include mq(small) {
+    font-size: var(--fs-500);
+  }
+}
+

@@ -4,10 +4,10 @@
 {% endcomment %}
 <section class="section">
   <div class="container">
-    <h3 class="u-mb-300">Keep Reading</h3>
+    <h2 class="h3 u-mb-300">Keep Reading</h2>
     <div class="case-study-card-container case-study-card-container--see-more">
       {% assign cs-list = site.case-studies | where: "size", "small" | where: "category", page.category | where: "visible", true %}
-      {% assign cs-list = cs-list | where_exp: "item", "item.url != page.url" | sample: 4 %}
+      {% assign cs-list = cs-list | where_exp: "item", "item.url != page.url" | sample: 4 | sort: "grid_order" %}
       {% for case-study in cs-list %}
         {% include service/case-study-card.liquid %}
       {% endfor %}
