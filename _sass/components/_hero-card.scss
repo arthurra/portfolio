@@ -15,8 +15,27 @@
       font-size: var(--fs-400);
     }
 
+    // Card, then this box, then the button: three layers of side padding
+    // left a phone button ~150px for its label. Trim the box too.
+    .card__body {
+      padding-inline: var(--space-150);
+    }
+
     & .button {
       width: 100%;
+    }
+  }
+
+  // Below desktop the button's column is narrow (one column on phones, half
+  // the card on tablets), and "Read the case study" wrapped inside the fixed
+  // height. Slimmer sides fit it from 390px phones up; a label that still
+  // can't fit gets a taller, centered two-line button instead of cramming.
+  @include mq(medium) {
+    & .button {
+      height: auto;
+      min-height: var(--button-height);
+      padding: var(--space-050) var(--space-100);
+      text-align: center;
     }
   }
 
