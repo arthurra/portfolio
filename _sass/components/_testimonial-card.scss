@@ -1,6 +1,31 @@
 @use "../tokens/mixins" as *;
 @use "../base/typography" as *;
 
+// Hand-lettered notes in a bright marker orange. orange-400 measures 3.1:1 on
+// white, which passes only as large text (bold, 18.66px and up). The root size
+// shrinks on smaller screens, so the floor keeps notes at 19px or more.
+@mixin marker-note {
+  font-size: max(1.25rem, 19px);
+  line-height: 1.2;
+  color: var(--color-orange-400);
+}
+
+// The hand-drawn arrow, tinted to the note's color and drawn at a stroke close
+// to the lettering's. Its tail is the box's bottom-right corner: it sits just
+// left of the note's first line and the arrow pivots there to aim.
+@mixin marker-arrow($aim: 0deg) {
+  content: "";
+  position: absolute;
+  right: calc(100% + var(--space-050));
+  bottom: calc(100% - 0.8em);
+  width: 42px;
+  height: 60px;
+  background-color: currentColor;
+  mask: url(../images/arrows/arrow-note.svg) center / contain no-repeat;
+  transform-origin: 100% 100%;
+  rotate: $aim;
+}
+
 .testimonial-card {
   @include card;
   @include mq(small) {
@@ -38,6 +63,75 @@
     }
   }
 
+  // The "about" panel: left-aligned beside the cubes, read as plain facts.
+  &__testimonial--about {
+    text-align: left;
+
+    // On phones the cubes sit above the text; leave them room.
+    @include mq(small) {
+      padding-top: var(--space-200);
+    }
+  }
+
+  &__eyebrow,
+  &__description {
+    margin-left: calc(var(--space-800) + var(--space-300));
+
+    @include mq(small) {
+      margin-left: 0;
+    }
+  }
+
+  &__eyebrow {
+    @include title-base;
+    margin-bottom: var(--space-100);
+    font-size: var(--fs-300);
+    letter-spacing: 0.12em;
+    color: var(--color-primary-400);
+  }
+
+  &__testimonial--about &__heading {
+    @include mq(small) {
+      padding-top: 0;
+    }
+  }
+
+  &__description {
+    font-size: var(--fs-400);
+  }
+
+  // The hand-lettered annotation sits in the card's white space under the
+  // description, never between the name and the description, with its arrow
+  // pointing back up at the panel.
+  &__note {
+    @include h6;
+    @include marker-note;
+    position: relative;
+    display: block;
+    width: fit-content;
+    margin: var(--space-400) var(--space-200) 0 auto;
+    rotate: -3deg;
+
+    // Aimed up, back at the panel, from the first line.
+    &::before {
+      @include marker-arrow(20deg);
+    }
+
+    @include mq(small) {
+      margin-right: 0;
+    }
+  }
+
+  // On phones, leave room on the left for the arrow inside the card.
+  &__note {
+    @include mq(small) {
+      max-width: calc(100% - var(--space-400));
+    }
+  }
+
+
+
+
   &__heading {
     @include h3;
     margin-bottom: var(--space-200);
@@ -64,28 +158,26 @@
     }
   }
 
+  // A real quote's source: under the quote, its arrow pointing back up at it.
   &__attribution {
     @include h6;
-    // orange-200 measured 2.19:1 on the white card; orange-600 is about 6:1.
-    color: var(--color-orange-600);
-    display: inline-block;
-    position: absolute;
-    right: 0;
-    bottom: 0;
-    translate: 0 200%;
-    rotate: -6.9deg;
+    @include marker-note;
+    position: relative;
+    display: block;
+    width: fit-content;
+    max-width: 24ch;
+    margin: var(--space-400) var(--space-200) 0 auto;
+    text-align: left;
 
+    @include mq(small) {
+      max-width: calc(100% - var(--space-400));
+    }
+    rotate: -3deg;
+
+    // Aimed up, at the quote.
     &::before {
-      position: absolute;
-      display: block;
-      content: url(../images/arrows/arrow-attribution.svg);
-      rotate: 95deg;
-      scale: 0.8;
-      translate: calc(-100% - var(--space-100)) -55%;
-
-      @include mq(small) {
-        scale: 65%;
-      }
+      @include marker-arrow(20deg);
     }
   }
+
 }

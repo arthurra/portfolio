@@ -37,6 +37,7 @@ services:
       - name: SCSS
 testimonial: 'AddnAide, from the Council on Aging of Southwest Ohio, helps older adults and their families find and hire in-home caregivers, including caregivers paid through the Council''s programs for older adults.'
 cite: Council on Aging of Southwest Ohio
+client_note: I led their 3-week discovery
 icon: "\U0001F3E1"
 tags:
   - name: Healthcare
