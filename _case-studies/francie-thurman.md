@@ -1,7 +1,7 @@
 ---
 title: Francie Thurman Realty
 description: 'Monogram and logo system created for Francie Thurman, a real estate agent at eXp Realty'
-problem: 'Francie Thurman wanted a personal brand that felt refined for luxury listings, approachable for her clients, and worked well alongside her brokerage’s name.'
+problem: 'Francie Thurman wanted a personal brand that felt refined for luxury listings, approachable for her clients, and worked well alongside her brokerage''s name.'
 role: 'I handled the entire identity process, from initial sketches to final files. This included the ft monogram, serif and sans wordmark options, color studies, and the final logo kit.'
 outcome: 'Francie got a complete logo system with five lockups, ranging from the standalone monogram to a stacked wordmark with the eXp Realty credit. Each version came in full-color, light, and one-color options, and in SVG, PDF, PNG, and JPG formats, all using a four-color palette.'
 cover_image: /assets/images/case-studies/thumbnails/francie-thurman-realty-thumbnail.png
@@ -23,7 +23,7 @@ size: small
 visible: true
 solutions:
   - title: Monogram Explorations
-    description: 'The design began with her initials. I created a swash f and t that share a crossbar to form a ligature. I tested it inside circles, squares, pentagons, and hexagons, both outlined and filled, sometimes letting the f’s tail break out of the frame. I also explored abstract geometric marks before choosing the ligature.'
+    description: 'The design began with her initials. I created a swash f and t that share a crossbar to form a ligature. I tested it inside circles, squares, pentagons, and hexagons, both outlined and filled, sometimes letting the f''s tail break out of the frame. I also explored abstract geometric marks before choosing the ligature.'
     media: /assets/images/case-studies/francie-thurman-monogram-explorations.png
   - title: Serif or Sans
     description: 'I paired the monogram with two wordmark styles: a bold serif and a light, widely spaced sans. Each was set in five layouts, from a single line to a stacked, framed lockup. The final designs use the sans, letting the ligature provide the elegance.'
