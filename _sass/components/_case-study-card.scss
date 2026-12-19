@@ -102,22 +102,16 @@
       left: -4rem;
     }
 
+    // Sized by the card rather than in pixels, in the same spot as on desktop:
+    // near the top, bleeding off the left edge, clear of the bottom-right title.
     @include mq(small) {
-      scale: 65%;
-      transform-origin: top right;
-      top: 1rem;
-      left: -3rem;
-      width: 100px;
-      height: 100px;
+      scale: 1;
+      top: 5%;
+      left: -12%;
+      width: 54%;
+      height: 60%;
       object-fit: contain;
-    }
-
-    // On the narrowest phones the cards shrink and the title wraps higher,
-    // so a smaller illustration tucked into the corner keeps it off the title.
-    @media only screen and (max-width: 24em) {
-      scale: 50%;
-      top: 0;
-      left: -4rem;
+      object-position: left top;
     }
 
     .case-study-card:hover &,
@@ -204,10 +198,10 @@
       // color rather than on a light screenshot.
       translate: -58% -52%;
 
-      // The featured card is much shorter on phones, so the screen tucks
-      // further into the corner.
+      // Phones square the card off and bring the screen further in, so more
+      // of it shows. It may touch the end of the title.
       @include mq(small) {
-        translate: -42% -30%;
+        translate: -68% -58%;
       }
     }
 
@@ -242,14 +236,29 @@
     @include mq(small) {
       grid-column: span 2;
       aspect-ratio: 5 / 2.1;
+
+      // The strip is short and wide, so the art runs taller than the card and
+      // keeps to its left half, leaving the right half to the title.
+      .case-study-card__illustration {
+        top: 8%;
+        left: -5%;
+        width: 48%;
+        height: 125%;
+      }
     }
   }
 
   &--large {
     aspect-ratio: unset;
 
+    // On phones the tag keeps the same air above it whether the title takes
+    // one line or two: the card holds its ratio until the tag and title need
+    // more room, then grows. Clip rather than hide the overflow, so the card
+    // can grow to fit its content.
     @include mq(small) {
       aspect-ratio: 5 / 2.1;
+      overflow: clip;
+      padding-top: var(--space-250);
     }
 
     &[data-aspect="tall"] {
@@ -328,8 +337,10 @@
     // Lets the title size itself to the card (cqi units below).
     container-type: inline-size;
 
+    // Square on phones, so the screenshot has room below the title. A card
+    // with extra tags grows taller instead of squeezing them.
     @include mq(small) {
-      aspect-ratio: unset;
+      aspect-ratio: 1 / 1;
     }
 
     .case-study-card__title {
