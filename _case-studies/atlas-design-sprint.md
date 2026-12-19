@@ -22,7 +22,7 @@ tags:
   - name: Construction
 size: small
 grid_order: 3
-visible: true
+visible: false
 solutions:
   - title: user story map
     description: 'Story mapping sessions with KLH''s estimators, designers, and vendor experts broke down the Atlas concept into all the tasks the marketplace needed. Each user group had its own map, and tasks were organized into prioritized releases for the first six months of development. The map ended with 14 outcomes that defined the sprint''s success.'

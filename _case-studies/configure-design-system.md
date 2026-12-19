@@ -49,12 +49,12 @@ testimonial: >-
   connecting them with local suppliers
 cite: "Configure, Inc."
 icon: "\U0001F3A8"
-color: yellow
+color: purple
 tags:
   - name: Construction
-visible: false
-size: large
-aspect: wide
+visible: true
+size: featured
+grid_order: 3
 solutions:
   - phase: The foundations
     title: the foundations

@@ -31,7 +31,7 @@ icon: "\U0001F52D"
 tags:
   - name: Web3
 size: small
-grid_order: 6
+grid_order: 7
 visible: true
 solutions:
   - title: layout exploration

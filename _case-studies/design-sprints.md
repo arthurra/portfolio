@@ -39,7 +39,7 @@ tags:
   - name: HR Tech
   - name: Supply Chain
 size: small
-grid_order: 7
+grid_order: 1
 visible: true
 solutions:
   - title: story map

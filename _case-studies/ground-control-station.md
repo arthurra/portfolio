@@ -32,7 +32,7 @@ tags:
   - name: Aviation
   - name: <i class="fa-solid fa-trophy-star"></i> Competition Winner
 size: featured
-grid_order: 1
+grid_order: 8
 visible: true
 solutions:
   - phase: Lay out the screen

@@ -43,7 +43,7 @@ tags:
   - name: Healthcare
 size: large
 aspect: wide
-grid_order: 4
+grid_order: 2
 visible: true
 solutions:
   - phase: Map and wireframe the visit
