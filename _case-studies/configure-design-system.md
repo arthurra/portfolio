@@ -12,7 +12,8 @@ problem: >-
 role: >-
   I designed and built the system over five years as Configure's one designer, working with three
   engineers. I set the token scales, designed the components and wrote the Sass, with a usage
-  example in each partial. The team built the apps from it, first in Blazor and later in Flask.
+  example in each partial. Then I built the apps' interfaces and front end from it, first in Blazor
+  and later in Flask, while the engineers connected them to the back end.
 outcome: >-
   About 450 views and components in the apps were built from the system. When the seller portal
   moved from Blazor to Flask in 2024, it loaded the same compiled stylesheet and kept the same look,
