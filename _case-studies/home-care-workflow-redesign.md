@@ -1,8 +1,8 @@
 ---
 title: Home Care Workflow Redesign
 description: 'From January to May 2026, I updated how AddnAide''s home care aides log their visits and how those hours are reviewed. I also designed the admin areas that made the app a full platform. Most of the mockups I built were working Phoenix LiveView pages inside the product.'
-problem: 'Aides use their phones to log visits while working in the field. In AddnAide, editing a time entry would restart approval for both the aide and employer, but the app didn’t show this. Budgets didn’t work in five-week months, and location checks failed if work happened away from the client’s address, with no fallback for Medicaid. In February, the project scope expanded, and the team had eight weeks to turn the app into a multi-tenant platform, driven by Medicaid compliance.'
-role: 'I joined Launch Scout''s team on AddnAide through my practice, Ryan Arthur Digital. I built the discovery boards, wireframed for both desktop and mobile, and designed directly in the codebase using AddnAide''s design system. Between January 16 and May 1, I made 649 commits, writing 56% of the app’s HEEx template lines, 32% of its SCSS, and dozens of Phoenix LiveView mockups. The developers used my designs to build multi-tenant data separation, notification settings, the content moderation backend, and the production role switcher.'
+problem: 'Aides use their phones to log visits while working in the field. In AddnAide, editing a time entry would restart approval for both the aide and employer, but the app didn''t show this. Budgets didn''t work in five-week months, and location checks failed if work happened away from the client''s address, with no fallback for Medicaid. In February, the project scope expanded, and the team had eight weeks to turn the app into a multi-tenant platform, driven by Medicaid compliance.'
+role: 'I joined Launch Scout''s team on AddnAide through my practice, Ryan Arthur Digital. I built the discovery boards, wireframed for both desktop and mobile, and designed directly in the codebase using AddnAide''s design system. Between January 16 and May 1, I made 649 commits, writing 56% of the app''s HEEx template lines, 32% of its SCSS, and dozens of Phoenix LiveView mockups. The developers built the multi-tenant data separation and the content moderation backend. They also built the notification settings from my design and the production role switcher from my mockup.'
 outcome: 'By May 1, the redesigned visit timer, review flows, dark theme, and five admin areas were live in production. The style guide was also in the repo for future developers. When help-desk and product-owner feedback came in about the visit timer, I addressed it in August during the private-pay pilot. Now, a paused timer tells aides their hours still need to be saved.<br /> <a href="/case-studies/addnaide-private-pay-pilot.html" class="button u-mt-100">Read the Pilot Case Study</a>'
 results:
   - figure: 649 commits
@@ -53,12 +53,12 @@ solutions:
     media_alt: 'A swimlane service blueprint tracing an appointment from scheduling to submitting a time entry, with aide and employer actions on top, red issue cards for time entry approval and location tracking, and yellow opportunity cards below.'
   - phase: Map and wireframe the visit
     title: visit calendar wireframes
-    description: 'The original appointments page showed a month calendar under budget cards that didn’t make sense, and the math failed in five-week months. My first wireframes changed this to a week view with a budget report below, broken down by aide. I noted that we’d need every aide linked to a client to track remaining hours. The per-aide report was just a proposal. At our first retrospective, the developers said these wireframes helped the team understand the project, and one commented, "Having a designer is always super helpful."'
+    description: 'The original appointments page showed a month calendar under budget cards that didn''t make sense, and the math failed in five-week months. My first wireframes changed this to a week view with a budget report below, broken down by aide. I noted that we''d need every aide linked to a client to track remaining hours. The per-aide report was just a proposal. At our first retrospective, the developers said these wireframes helped the team understand the project, and one commented, "Having a designer is always super helpful."'
     media: /assets/images/case-studies/home-care-workflow-redesign-visit-calendar-wireframes.png
     media_alt: 'A grayscale wireframe of the visits page in a week view, with visits in day columns and a Weekly Budget Reports section below that breaks each client''s hours down by aide into used, pending and remaining.'
   - phase: Map and wireframe the visit
     title: visit timer wireframes
-    description: 'The aide’s dashboard shows the visit timer first, along with the verification method, a clock-out reminder, and pending visits that can be approved, edited, or denied with one tap. I designed this for both desktop and mobile since aides work in the field. From January 23 to February 4, I built these cards one by one.'
+    description: 'The aide''s dashboard shows the visit timer first, along with the verification method, a clock-out reminder, and pending visits that can be approved, edited, or denied with one tap. I designed this for both desktop and mobile since aides work in the field. From January 23 to February 4, I built these cards in code, matching the wireframes one for one.'
     media: /assets/images/case-studies/home-care-workflow-redesign-visit-timer-wireframes.png
     media_alt: 'Desktop and mobile wireframes of the aide''s dashboard: a Visit Timer card with client, clock-out reminder and verification method, a Visits card with a pending visit to approve, edit or deny, and a mobile list of upcoming visits by day.'
   - phase: Map and wireframe the visit
@@ -78,12 +78,12 @@ solutions:
     media_alt: 'A timeline of five admin areas, services, agreements, funders, fiscal management and app alerts, each going from a committed mockup route to a production LiveView in 15 to 43 days.'
   - phase: Set up the design system
     title: dark theme
-    description: 'AddnAide didn’t have a dark mode, so I built one in February 2026. It’s contained in a single SCSS file that follows the device’s color scheme and leaves all existing component files unchanged. The tokens are tuned for contrast on dark backgrounds.'
+    description: 'AddnAide didn''t have a dark mode, so I built one in February 2026. It''s contained in a single SCSS file that follows the device''s color scheme and leaves all existing component files unchanged. The tokens are tuned for contrast on dark backgrounds.'
     media: /assets/images/case-studies/home-care-workflow-redesign-dark-theme.png
     media_alt: 'The established light palette beside the dark theme''s tokens, each listed with its hex value and, for text and alert colors, its contrast ratio on the surface.'
   - phase: Set up the design system
     title: style guide
-    description: 'I wrote a 17-section design style guide for developers and AI agents working in the codebase. The guide covers tokens, components, accessibility, and dark mode, with do and don’t examples throughout. It includes an architecture decision record explaining why the app uses custom SCSS instead of Tailwind.'
+    description: 'I wrote a 17-section design style guide for developers and AI agents working in the codebase. The guide covers tokens, components, accessibility, and dark mode, with do and don''t examples throughout. It includes an architecture decision record explaining why the app uses custom SCSS instead of Tailwind.'
     media: /assets/images/case-studies/home-care-workflow-redesign-style-guide.png
     media_alt: 'The style guide''s 17-section table of contents beside sample pages: do and don''t examples for buttons, a color rule against pure black, and the decision record for custom SCSS over Tailwind.'
 ---
