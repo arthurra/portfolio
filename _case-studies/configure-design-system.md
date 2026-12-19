@@ -84,11 +84,12 @@ solutions:
   - phase: The components
     title: plain markup
     description: >-
-      A component is semantic HTML with BEM class names: the block, its parts, and its variations.
-      It needs no framework, so the same markup works in a Razor view or a Jinja template. Each
-      partial includes a usage example that engineers can copy.
+      A component is semantic HTML with BEM class names. A card is the block. Its header, body, and
+      footer are its parts, each in the HTML element that fits. It needs no framework, so the same
+      markup works in a Razor view or a Jinja template. Each partial includes a usage example that
+      engineers can copy.
     media: /assets/images/case-studies/configure-design-system-plain-markup.png
-    media_alt: 'The call-to-action buttons with their markup below: four button elements, each with the classes button, an intent modifier and button--cta.'
+    media_alt: 'A quote card on the dark app background, with its markup below: a div with the class card holding a header, a section and a footer, with the classes card__header, card__title, card__body and card__footer.'
   - phase: The system at work
     title: marketplace cart
     description: >-
