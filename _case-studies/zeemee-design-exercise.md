@@ -33,8 +33,8 @@ icon: "\U0001F393"
 tags:
   - name: EdTech
 size: large
-aspect: wide
-grid_order: 9
+aspect: tall
+grid_order: 11
 visible: true
 solutions:
   - title: ux audit

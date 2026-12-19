@@ -45,6 +45,18 @@
     // which blurs the label on the white button.
     .button {
       text-shadow: none;
+
+      // On phones these labels can't fit one line, even with no padding, so
+      // the button spans the card and grows to a centered second line instead
+      // of squeezing it into the fixed height.
+      @include mq(small) {
+        width: 100%;
+        height: auto;
+        min-height: var(--button-height);
+        padding-block: var(--space-100);
+        text-align: center;
+        text-wrap: balance;
+      }
     }
   }
 }

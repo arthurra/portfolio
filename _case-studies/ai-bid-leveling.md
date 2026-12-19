@@ -40,7 +40,7 @@ tags:
   - name: AI
 size: large
 aspect: tall
-grid_order: 2
+grid_order: 9
 visible: true
 solutions:
   - phase: Wireframe the comparison

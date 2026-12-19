@@ -26,7 +26,7 @@ icon: "\U0001F9EE"
 tags:
   - name: Healthcare
 size: small
-grid_order: 11
+grid_order: 4
 visible: true
 solutions:
   - title: Pricing List
