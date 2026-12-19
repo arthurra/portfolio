@@ -7,7 +7,7 @@ description: >-
 problem: >-
   Configure grew from the Atlas proof of concept into a construction procurement marketplace, with
   a buyer platform, supplier storefronts and seller tools. The apps were built at different times,
-  on two stacks, by one designer and three engineers. A team that small couldn't style each new
+  on two stacks, by three engineers and me. With a team that small, we couldn't style each new
   screen from scratch, and two stacks made it easy for the apps to drift apart.
 role: >-
   I designed and built the system over five years as Configure's one designer, working with three
