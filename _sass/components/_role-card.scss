@@ -40,5 +40,11 @@
       color: var(--color-cool-gray-025);
       text-shadow: var(--text-shadow-700);
     }
+
+    // A demo or follow-on link in the paragraph would inherit the shadow,
+    // which blurs the label on the white button.
+    .button {
+      text-shadow: none;
+    }
   }
 }
