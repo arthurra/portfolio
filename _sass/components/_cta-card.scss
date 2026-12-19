@@ -17,8 +17,17 @@
     }
   }
 
+  // An empty tinted panel pulled up behind the actions, so the button sits
+  // half on it and the email line sits on it.
   .card__body {
     margin-top: calc(var(--space-500) * -1);
+
+    // Stacked on phones, a fixed pull-up would cut through the email line
+    // (and more so when the address wraps), so the actions draw the panel
+    // themselves: from the middle of the button to below the email.
+    @include mq(small) {
+      display: none;
+    }
   }
 
   &__accent-text {
@@ -34,14 +43,40 @@
     }
   }
 
+  // The button is fixed-height, so its label must stay on one line.
   .button {
     padding: 0 var(--space-400);
+    white-space: nowrap;
+
+    @include mq(small) {
+      padding: 0 var(--space-200);
+    }
   }
 
   &__actions {
     display: grid;
     justify-items: center;
     gap: var(--space-100);
+
+    @include mq(small) {
+      position: relative;
+      // Keeps the panel above the card's white background.
+      isolation: isolate;
+      width: 100%;
+      padding-bottom: var(--space-150);
+
+      &::before {
+        @include card-body;
+        content: "";
+        position: absolute;
+        z-index: -1;
+        top: calc(var(--button-height, var(--space-400)) / 2);
+        right: 0;
+        bottom: 0;
+        left: 0;
+        padding: 0;
+      }
+    }
   }
 
   &__email {
