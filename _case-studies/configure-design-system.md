@@ -1,23 +1,25 @@
 ---
 title: Configure Design System
 description: >-
-  Configure's marketplace and seller tools were built on one design system: design tokens,
-  components and layouts, written in Sass and shipped as one stylesheet. It ran two apps on two
-  stacks and kept them looking like one product.
+  I built Configure's design system in code, so there was never a handoff from Figma to
+  development. One stylesheet of tokens, components and layouts ran two apps on two stacks and
+  kept them looking like one product.
 problem: >-
   Configure grew from the Atlas proof of concept into a construction procurement marketplace, with
   a buyer platform, supplier storefronts and seller tools. The apps were built at different times,
   on two stacks, by three engineers and me. With a team that small, we couldn't style each new
   screen from scratch, and two stacks made it easy for the apps to drift apart.
 role: >-
-  I designed and built the system over five years as Configure's one designer, working with three
+  I designed and built the system over five years as Configure's only designer, working with three
   engineers. I set the token scales, designed the components and wrote the Sass, with a usage
-  example in each partial. Then I built the apps' interfaces and front end from it, first in Blazor
-  and later in Flask, while the engineers connected them to the back end.
+  example in each partial. I designed and prototyped new features right in the app, then built
+  their interfaces and front end, first in Blazor and later in Flask. The engineers connected them
+  to the back end.
 outcome: >-
-  About 450 views and components in the apps were built from the system. When the seller portal
-  moved from Blazor to Flask in 2024, it loaded the same compiled stylesheet and kept the same look,
-  and the whole system is 35 KB compressed.<br /> <a href="https://arthurra.github.io/configure-design-system/" class="button u-mt-100">Browse the Design System</a>
+  About 450 views and components in the apps were built from the system. It was easy enough to
+  pick up that engineers who didn't usually build front ends could use it well. When the seller
+  portal moved from Blazor to Flask in 2024, it loaded the same compiled stylesheet and kept the
+  same look.<br /> <a href="https://arthurra.github.io/configure-design-system/" class="button u-mt-100">Browse the Design System</a>
 results:
   - figure: '208'
     label: design tokens
