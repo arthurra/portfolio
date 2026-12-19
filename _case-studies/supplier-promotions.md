@@ -32,7 +32,7 @@ tags:
   - name: E-commerce
 size: large
 aspect: wide
-grid_order: 8
+grid_order: 12
 visible: true
 solutions:
   - title: three kinds of expertise

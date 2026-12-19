@@ -27,7 +27,7 @@ tags:
   - name: Manufacturing
 size: large
 aspect: wide
-grid_order: 12
+grid_order: 6
 visible: true
 solutions:
   - title: jobs list
