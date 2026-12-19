@@ -51,7 +51,7 @@ solutions:
     description: 'Before designing the promoter dashboard, I made a list of what promoters would want to see, like views, shares, purchases, and commission revenue, and tested four layouts based on that list. We decided not to track commission revenue because it was too sensitive, so the final dashboards show views, shares, and purchases.'
     media: /assets/images/case-studies/supplier-promotions-dashboard-requirements.png
   - title: seller promotions page
-    description: 'On the seller portal, the supplier''s promotions page shows counts for the last 7 days, 30 days, or all time at the top. Each promotion has its own card below, and company-owned promotions have a badge. I wrote the templates for the page, the stats, and the cards.ds.'
+    description: 'On the seller portal, the supplier''s promotions page shows counts for the last 7 days, 30 days, or all time at the top. Each promotion has its own card below, and company-owned promotions have a badge. I wrote the templates for the page, the stats, and the cards.'
     media: /assets/images/case-studies/supplier-promotions-seller-promotions-page.png
   - title: create a promotion
     description: 'A promotion includes a name, some media, and a list of products, each with an optional lead time and promo price. Suppliers can reorder both lists using arrow buttons. I first mocked up the form in the browser, and the production version shipped the next day.'

@@ -1,7 +1,7 @@
 ---
 title: Sales Analysis Tool
 description: 'When sales associates could see data update in real time, they were able to put together the best deals possible.'
-problem: 'Omnicare provides pharmacy services to nursing homes and other long-term care facilities. Each account’s pricing is made up of contract terms: brand and generic drugs priced off AWP or WAC with a modifier and a dispense fee, set by the state, plus over-the-counter lists, compounds, and special pricing groups. Pricing was managed in spreadsheets that were emailed around the department. Files often became outdated, edits were hard to track, and sales associates didn’t have a shared place to compare pricing or see changes as they happened.'
+problem: 'Omnicare provides pharmacy services to nursing homes and other long-term care facilities. Each account''s pricing is made up of contract terms: brand and generic drugs priced off AWP or WAC with a modifier and a dispense fee, set by the state, plus over-the-counter lists, compounds, and special pricing groups. Pricing was managed in spreadsheets that were emailed around the department. Files often became outdated, edits were hard to track, and sales associates didn''t have a shared place to compare pricing or see changes as they happened.'
 role: I designed the sales analysis tool and built the production front end using Slim and Sass. I worked closely with the engineering team throughout the project.
 outcome: 'We replaced the emailed spreadsheets with a shared, audited platform where every change is backed up and easy to trace. The project lasted about nine months.'
 cover_image: /assets/images/case-studies/thumbnails/sales-analysis-tool-thumbnail.png
@@ -30,7 +30,7 @@ grid_order: 11
 visible: true
 solutions:
   - title: Pricing List
-    description: You can easily navigate a sortable list of pricing tables that everyone can access. There’s no need to email outdated files anymore. All work is backed up and stored securely in a database.
+    description: You can easily navigate a sortable list of pricing tables that everyone can access. There's no need to email outdated files anymore. All work is backed up and stored securely in a database.
     media: /assets/images/case-studies/sales-analysis-pricing-list.png
   - title: Update Pricing Form
     description: 'You can quickly update pricing tables by dragging and dropping a file. This approach, instead of manual entry or copy-pasting, greatly reduces the risk of errors.'
@@ -42,7 +42,7 @@ solutions:
     description: Sales analysts can expand any summary section to open a live worksheet. They can edit values and immediately see how those changes affect overall pricing. This helped them fine-tune prices for customers more quickly and accurately.
     media: /assets/images/case-studies/sales-analysis-pricing-summary-expanded.png
   - title: From Upload to Answer
-    description: 'The whole process happens in one go: start a pricing, upload the account’s files, adjust a modifier, and watch the variance and total update as you type. Sales associates could try out different deal structures in seconds instead of rebuilding a spreadsheet each time.'
+    description: 'The whole process happens in one go: start a pricing, upload the account''s files, adjust a modifier, and watch the variance and total update as you type. Sales associates could try out different deal structures in seconds instead of rebuilding a spreadsheet each time.'
     media: /assets/images/case-studies/sales-analysis-sales-analysis-slide.gif
   - title: Save Scenario Wireframes
     description: 'Save Scenario lets an associate keep one set of numbers while trying out another. I created a wireframe for the Save Scenario flow with numbered steps and notes for the developers: save from the report header, name the scenario, and return to the file with a confirmation.'

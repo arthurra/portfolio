@@ -35,7 +35,7 @@ grid_order: 6
 visible: true
 solutions:
   - title: layout exploration
-    description: 'Before building, I tried out layouts in Illustrator, like a navigation sidebar next to the content and a dark rail for network stats. In the final explorer, navigation moved to a top bar, which gave long hashes the full width. It also kept the colored edge that helps you quickly tell different types of transactions apart. glance.'
+    description: 'Before building, I tried out layouts in Illustrator, like a navigation sidebar next to the content and a dark rail for network stats. In the final explorer, navigation moved to a top bar, which gave long hashes the full width. It also kept the colored edge that helps you quickly tell different types of transactions apart at a glance.'
     media: /assets/images/case-studies/blockchain-explorer-layout-exploration.png
   - title: blockchain summary
     description: 'The home page is the main place for network activity. It shows key performance stats at the top, with the latest blocks and transactions listed below.'
