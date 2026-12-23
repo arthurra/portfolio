@@ -1,6 +1,9 @@
 {%- comment -%}
   Under phase headings (h3) a solution title is an h4, styled as before.
-  The image links to the full-size file so dense artifacts can be read.
+  The link opens the image in the lightbox (lightbox.liquid, lightbox.js); with no
+  script, or in a new tab, it goes to the full-size file. It sits beside the image
+  rather than around it, so a screen reader hears a short link name and the image's
+  own alt text separately, and covers it so the whole image is clickable.
 {%- endcomment -%}
 {%- assign media-alt = solution.media_alt | default: solution.title -%}
 {%- if include.phased > 0 -%}{%- assign title-tag = "h4" -%}{%- else -%}{%- assign title-tag = "h3" -%}{%- endif -%}
@@ -11,13 +14,21 @@
   <div class="solution-card__body">
     <p class="solution-card__description">{{ solution.description }}</p>
   </div>
-  <a class="solution-card__media" href="{{ solution.media }}">
+  <div class="solution-card__media">
     {% include shared/image.liquid
       src=solution.media
       alt=media-alt
       class="solution-card__image"
       sizes="(max-width: 40em) 90vw, (max-width: 65em) 85vw, 660px"
       max=660 %}
-    <span class="solution-card__zoom">View full size</span>
-  </a>
+    {%- assign media-key = solution.media | remove_first: ".." -%}
+    {%- assign media-data = site.data.images[media-key] %}
+    <a class="solution-card__link" href="{{ solution.media }}"
+      data-lightbox data-title="{{ solution.title | escape }}"
+      {%- if media-data %} data-width="{{ media-data.width }}" data-height="{{ media-data.height }}"{% endif %}
+      {%- if media-data.srcset %} data-srcset="{{ media-data.srcset }}"{% endif %}>
+      <span class="solution-card__zoom">View full size</span>
+      <span class="u-visually-hidden">{{ solution.title }}</span>
+    </a>
+  </div>
 </div>

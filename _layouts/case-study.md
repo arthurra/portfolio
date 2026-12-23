@@ -37,3 +37,7 @@ layout: shared
 {% include shared/cta-section.liquid %}
 
 </article>
+
+{% if page.solutions %}
+{% include case-study/lightbox.liquid %}
+{% endif %}

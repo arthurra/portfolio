@@ -1,0 +1,36 @@
+{%- comment -%}
+  Full-screen viewer for the solution images. A native <dialog>: showModal()
+  makes the page behind it inert, keeps Tab inside, and closes on Escape or
+  Android's back gesture. lightbox.js fills it in from the [data-lightbox] links.
+{%- endcomment -%}
+<dialog class="lightbox" aria-labelledby="lightbox-title">
+  <div class="lightbox__bar lightbox__bar--top">
+    <h2 class="lightbox__title" id="lightbox-title" tabindex="-1"></h2>
+    <button class="button button--icon" type="button" data-action="zoom-out" aria-label="Zoom out" title="Zoom out">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg>
+    </button>
+    <button class="button button--icon" type="button" data-action="zoom-in" aria-label="Zoom in" title="Zoom in">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg>
+    </button>
+    <button class="button button--icon" type="button" data-action="close" aria-label="Close" title="Close">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="lightbox__stage">
+    <img class="lightbox__image" alt="" decoding="async" draggable="false">
+    <p class="lightbox__error" hidden>This image didn't load. <a href="">Open the image file</a></p>
+  </div>
+  <div class="lightbox__bar lightbox__bar--bottom">
+    <button class="button" type="button" data-action="previous">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+      Previous
+    </button>
+    <p class="lightbox__counter"></p>
+    <button class="button" type="button" data-action="next">
+      Next
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+  </div>
+  <p class="u-visually-hidden" aria-live="polite" data-announcer></p>
+</dialog>
+<script src="/assets/js/lightbox.js" defer></script>

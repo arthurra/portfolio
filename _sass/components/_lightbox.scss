@@ -1,0 +1,220 @@
+@use "../tokens/mixins" as *;
+@use "../base/typography" as *;
+
+// Full-screen viewer for solution images (lightbox.liquid, lightbox.js). The
+// controls get their own bars, so they never cover the artwork.
+.lightbox {
+  width: 100%;
+  max-width: 100vw; // 100% follows the page if it overflows a narrow phone
+  height: 100vh;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  color: var(--color-white);
+  background-color: var(--color-cool-gray-900);
+
+  // display and overlay wait for the fade, so closing fades out too. With
+  // reduced motion the reset drops them from the list and it closes at once.
+  &,
+  &::backdrop {
+    opacity: 0;
+    transition:
+      opacity 200ms var(--ease-out-quart),
+      display 200ms allow-discrete,
+      overlay 200ms allow-discrete;
+  }
+
+  &[open] {
+    display: grid;
+    grid-template: auto minmax(0, 1fr) auto / minmax(0, 1fr);
+  }
+
+  &[open],
+  &[open]::backdrop {
+    opacity: 1;
+
+    @starting-style {
+      opacity: 0;
+    }
+  }
+
+  // Same color, for when a phone's toolbars or overscroll uncover an edge.
+  &::backdrop {
+    background-color: var(--color-cool-gray-900);
+  }
+
+  & :focus-visible {
+    outline-color: var(--color-white);
+  }
+
+  &__bar {
+    display: flex;
+    align-items: center;
+    gap: var(--space-050);
+    padding: var(--space-050) var(--space-100);
+
+    &--bottom {
+      justify-content: center;
+      gap: var(--space-100);
+
+      @media (max-width: 22em) {
+        justify-content: space-between;
+        gap: var(--space-050);
+        padding: var(--space-050);
+      }
+    }
+  }
+
+  &__title {
+    @include h4;
+    flex: 1;
+    min-width: 0;
+    color: var(--color-white);
+
+    // Takes focus when the lightbox opens, but it isn't a control: no ring.
+    &:focus {
+      outline: none;
+    }
+  }
+
+  &__counter {
+    min-width: 5em;
+    font-size: var(--fs-300);
+    font-variant-numeric: tabular-nums;
+    text-align: center;
+    color: var(--color-white);
+  }
+
+  // The site's own .button, made compact. px floor: rem shrinks below desktop,
+  // touch targets shouldn't.
+  .button {
+    --button-height: max(44px, var(--space-300));
+    flex: none;
+    min-width: 9rem;
+    padding: 0 var(--space-100);
+
+    // The narrowest phones, or a page zoomed to 400%.
+    @media (max-width: 22em) {
+      min-width: 0;
+      padding: 0 var(--space-050);
+    }
+
+    svg {
+      flex: none;
+      width: 1.5rem;
+      height: 1.5rem;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    // aria-disabled, not disabled: a disabled button would drop keyboard focus
+    // when you reach the last image or the closest zoom.
+    &[aria-disabled="true"] {
+      color: var(--color-cool-gray-200);
+      background-color: transparent;
+      border-color: var(--color-cool-gray-500);
+      box-shadow: none;
+      cursor: default;
+      translate: 0;
+
+      @media (forced-colors: active) {
+        color: GrayText;
+        border-color: GrayText;
+      }
+    }
+  }
+
+  .button--icon {
+    min-width: 0;
+    padding: 0;
+
+    // The lettered tooltip sits above its button, which is off screen here;
+    // the title attribute covers it.
+    &::before,
+    &::after {
+      content: none;
+    }
+  }
+
+  // Zooming makes the image bigger than the stage and the browser scrolls it,
+  // so touch, trackpad, wheel and keyboard panning all work natively.
+  &__stage {
+    display: flex;
+    overflow: auto;
+    overscroll-behavior: contain;
+    outline-offset: -3px;
+
+    &.is-dragging {
+      cursor: grabbing;
+      user-select: none;
+    }
+  }
+
+  &__image {
+    flex: none;
+    max-width: none;
+    // Auto margins center it when it fits and collapse when it overflows, so
+    // every edge can be scrolled to.
+    margin: auto;
+    // White behind transparent artwork, as on the card.
+    background: var(--color-white) center / 100% 100% no-repeat;
+    cursor: zoom-in;
+
+    .is-zoomed & {
+      cursor: grab;
+    }
+
+    .is-dragging & {
+      cursor: grabbing;
+    }
+  }
+
+  &__error {
+    margin: auto;
+    padding: var(--space-200);
+    text-align: center;
+    color: var(--color-white);
+
+    a {
+      color: var(--color-white);
+      text-decoration: underline;
+    }
+  }
+
+  // display: flex above beats the hidden attribute's own style.
+  [hidden] {
+    display: none;
+  }
+
+  // Short, wide screens (a phone on its side): one row of controls, so the
+  // image keeps most of the height.
+  @media (max-height: 30em) and (min-width: 40em) {
+    &[open] {
+      grid-template: auto minmax(0, 1fr) / minmax(0, 1fr) auto;
+    }
+
+    &__stage {
+      grid-area: 2 / 1 / 3 / 3;
+    }
+
+    &__bar--bottom {
+      grid-area: 1 / 2;
+    }
+
+    &__bar--top {
+      grid-area: 1 / 1;
+    }
+  }
+}
+
+// The page behind stays put while the lightbox is open.
+html:has(.lightbox[open]) {
+  overflow: hidden;
+  scrollbar-gutter: stable;
+}
