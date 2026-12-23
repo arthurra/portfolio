@@ -65,12 +65,12 @@
     text-wrap: pretty;
   }
 
-  // Links to the full-size file so the dense artifacts can be read.
+  // Holds the image and the link that opens it in the lightbox.
   &__media {
     grid-area: image;
     // Grid items stretch to the row height by default; a wide screenshot is
-    // shorter than its row, so the link (and its label) hung below the image.
-    // Sit at the top, like the bare <img> did, and wrap the image exactly.
+    // shorter than its row, so the label hung below the image. Sit at the top
+    // and wrap the image exactly.
     align-self: start;
     position: relative;
     display: block;
@@ -78,10 +78,21 @@
     height: fit-content;
     max-width: 100%;
     margin: 0 auto var(--space-200);
-    cursor: zoom-in;
 
     @include mq(medium) {
       margin: 0 auto;
+    }
+  }
+
+  // Covers the whole image; the label sits in its corner.
+  &__link {
+    position: absolute;
+    inset: 0;
+    border-radius: var(--border-radius-700);
+    cursor: zoom-in;
+
+    @include mq(medium) {
+      border-radius: var(--border-radius-400);
     }
 
     &:hover .solution-card__zoom,
