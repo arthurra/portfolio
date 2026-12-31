@@ -28,6 +28,7 @@ services:
     tags:
       - name: LiveView Mockups
       - name: Usability-Test Prototype
+      - name: Hotjar
   - name: Web Development
     timeline: 7 weeks
     tags:
@@ -76,6 +77,11 @@ solutions:
     description: 'The multi-tenant platform needed admin areas for funders, services, fiscal management providers, agreements, and system alerts. I created wireframes in two rounds, then built each as a developer-only LiveView mockup route. This let the team click through real pages before any data was available. On March 18 and 19, I committed mockups for five areas, and each became a production page between April 3 and May 1, two to six weeks later.'
     media: /assets/images/case-studies/home-care-workflow-redesign-mockup-to-production.png
     media_alt: 'A timeline of five admin areas, services, agreements, funders, fiscal management and app alerts, each going from a committed mockup route to a production LiveView in 15 to 43 days.'
+  - phase: Test and ship the platform
+    title: feedback after release
+    description: 'After the redesign went live, users and customer-service staff told us some aides were pausing the timer and forgetting, or not realizing, that they still had to submit their hours to get paid for them. An open visit also blocked them from starting the next one. I wireframed a fix that explains what pausing does, then built it in August. A paused timer now says the hours are recorded but the visit still isn''t saved, and the aide gets a reminder. After the product owner''s review, I changed the button to "Save Visit."'
+    media: /assets/images/case-studies/home-care-workflow-redesign-timer-fix-wireframe.png
+    media_alt: 'A wireframe of a visit in progress: an orange prompt says a visit from Tuesday is still open and has to be ended before starting a new one, and a note under the Pause button explains that pausing does not save the time entry.'
   - phase: Set up the design system
     title: dark theme
     description: 'AddnAide didn''t have a dark mode, so I built one in February 2026. It''s contained in a single SCSS file that follows the device''s color scheme and leaves all existing component files unchanged. The tokens are tuned for contrast on dark backgrounds.'
